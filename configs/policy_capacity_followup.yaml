@@ -1,0 +1,14 @@
+# Exploratory follow-up after inspecting v1. No changes to v1 models, splits or thresholds.
+# segment_wide has the same MAXIMUM feature budget as context (24000), not equal learned dimensions.
+corpora: [mapp, opp115]
+seeds: [42, 43, 44]
+variants: [segment_wide]
+outer_folds: 5
+inner_folds: 5
+tuning_folds: 3
+split_seed: 42
+C_grid: [0.1, 1.0, 10.0]
+max_features: 12000
+costs: {fn: 5, fp: 1}
+analysis_status: exploratory_after_v1
+reference_run: real-policies-20261214-v1

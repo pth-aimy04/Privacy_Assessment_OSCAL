@@ -1,0 +1,137 @@
+{
+  "kind": "public_pia_evidence_collection",
+  "completed": false,
+  "synthetic_records": 0,
+  "sources": [
+    {
+      "id": "intune-visibility",
+      "url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/data-visibility",
+      "format": "html",
+      "publisher": "Microsoft",
+      "system_provider": "Microsoft",
+      "deployment_entity": null,
+      "document_type": "vendor_documentation",
+      "document_version": "Web page, verify fetched metadata",
+      "domains": [
+        "byod"
+      ],
+      "rights": "Microsoft documentation terms apply; snapshot and extracted text local only",
+      "resolved_url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/data-visibility",
+      "snapshot_file": "intune-visibility.html",
+      "sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+      "bytes": 52536,
+      "content_type": "text/html",
+      "collected_utc": "2026-12-14T14:45:40.221693+00:00",
+      "extracted_metadata": {
+        "description": "Microsoft Intune enrollment shares only specific device information with your organization. Review what IT admins can and can't access on personal and work devices.",
+        "ms.date": "2026-10-30T00:00:00Z",
+        "decoded_encoding": "utf-8"
+      },
+      "units": 49
+    },
+    {
+      "id": "onedrive-privacy",
+      "url": "https://learn.microsoft.com/en-us/sharepoint/onedrive-privacy-security-overview",
+      "format": "html",
+      "publisher": "Microsoft",
+      "system_provider": "Microsoft",
+      "deployment_entity": null,
+      "document_type": "vendor_documentation",
+      "document_version": "Web page, verify fetched metadata",
+      "domains": [
+        "cloud_storage"
+      ],
+      "rights": "Microsoft documentation terms apply; snapshot and extracted text local only",
+      "resolved_url": "https://learn.microsoft.com/en-us/sharepoint/onedrive-privacy-security-overview",
+      "snapshot_file": "onedrive-privacy.html",
+      "sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+      "bytes": 51907,
+      "content_type": "text/html",
+      "collected_utc": "2026-12-14T14:45:40.582701+00:00",
+      "extracted_metadata": {
+        "description": "Learn about privacy, security, and compliance in Microsoft OneDrive.",
+        "ms.date": "2026-05-18T00:00:00Z",
+        "decoded_encoding": "utf-8"
+      },
+      "units": 21
+    },
+    {
+      "id": "zoom-privacy",
+      "url": "https://www.zoom.com/en/trust/privacy/privacy-statement/",
+      "format": "html",
+      "publisher": "Zoom",
+      "system_provider": "Zoom",
+      "deployment_entity": null,
+      "document_type": "vendor_policy",
+      "document_version": "Web page; not assumed equal to previously observed December 7 2026 version",
+      "domains": [
+        "video_meeting"
+      ],
+      "rights": "Vendor copyright/terms; snapshot and extracted text local only",
+      "resolved_url": "https://www.zoom.com/en/trust/privacy/privacy-statement/?cms_guid=false",
+      "snapshot_file": "zoom-privacy.html",
+      "sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+      "bytes": 510935,
+      "content_type": "text/html; charset=utf-8",
+      "collected_utc": "2026-12-14T14:45:43.985264+00:00",
+      "extracted_metadata": {
+        "description": "The latest Zoom Privacy Statement describes the personal data we collect and/or process to provide products and services offered directly by Zoom.",
+        "decoded_encoding": "utf-8"
+      },
+      "units": 161
+    },
+    {
+      "id": "dropbox-privacy",
+      "url": "https://www.dropbox.com/privacy",
+      "format": "html",
+      "publisher": "Dropbox",
+      "system_provider": "Dropbox",
+      "deployment_entity": null,
+      "document_type": "vendor_policy",
+      "document_version": "Web page; effective and future policy dates must be distinguished",
+      "domains": [
+        "cloud_storage"
+      ],
+      "rights": "Vendor copyright/terms; snapshot and extracted text local only",
+      "resolved_url": "https://www.dropbox.com/privacy",
+      "snapshot_file": "dropbox-privacy.html",
+      "sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+      "bytes": 434685,
+      "content_type": "text/html; charset=utf-8",
+      "collected_utc": "2026-12-14T14:45:45.566994+00:00",
+      "extracted_metadata": {
+        "description": "Read the most recent Dropbox privacy policy here.",
+        "decoded_encoding": "utf-8"
+      },
+      "units": 55
+    }
+  ],
+  "failed_sources": [
+    {
+      "source_id": "ftc-m365-2025-11",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source_id": "dol-cloud-pia",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "registry_sha256": "43b888756a8a2bbb7f6807c0261be8601630362c9a6b5a0d8115113f553ee3be",
+  "records_sha256": "7f0c1b9c269b8c512703a8ce6148769094dffa3d1e2fc6dee511f223f0544ab4",
+  "records": 286,
+  "unique_text_units": 277,
+  "providers": [
+    "Dropbox",
+    "Microsoft",
+    "Zoom"
+  ],
+  "independently_reviewed": 0,
+  "supervised_risk_labels": 0,
+  "limitations": [
+    "Non-random convenience source selection",
+    "Vendor assertions are not runtime observations",
+    "PDF pages and HTML paragraphs have different granularity",
+    "No claim of complete semantic deduplication or clean/noiseless annotations",
+    "No train/test split: this is a descriptive evidence collection, not a labeled benchmark"
+  ]
+}

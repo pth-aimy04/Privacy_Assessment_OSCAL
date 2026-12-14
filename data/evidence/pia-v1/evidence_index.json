@@ -1,0 +1,3434 @@
+[
+  {
+    "id": "intune-visibility:0001",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 1",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "3f22f23528464c2130868ffc878ab719216b5194b7865330b91770148686c83f",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "3f22f23528464c2130868ffc878ab719216b5194b7865330b91770148686c83f"
+  },
+  {
+    "id": "intune-visibility:0002",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 2",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "9806cc329a13b248a3b231feee87f3597d1c7a13571637bcef1882fd5b155298",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "9806cc329a13b248a3b231feee87f3597d1c7a13571637bcef1882fd5b155298"
+  },
+  {
+    "id": "intune-visibility:0003",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 8",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "2f99f9fd5998121de2e9f95c5fd9199e0f22d7500bd540bef61d568076d4febb",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "2f99f9fd5998121de2e9f95c5fd9199e0f22d7500bd540bef61d568076d4febb"
+  },
+  {
+    "id": "intune-visibility:0004",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 9",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "aec90ae6ab362f6f59be252efbf42483c992128b7211e988aca1c42519f75562",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "aec90ae6ab362f6f59be252efbf42483c992128b7211e988aca1c42519f75562"
+  },
+  {
+    "id": "intune-visibility:0005",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 10",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "40a0fbae47ebc0f273943a0c0c373aeb0ca1f9c9287dc750f551a7e95861bc57",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "40a0fbae47ebc0f273943a0c0c373aeb0ca1f9c9287dc750f551a7e95861bc57"
+  },
+  {
+    "id": "intune-visibility:0006",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 11",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "0c27af4cb7e97c8543fea6d6f8c05aa53ab1e72fcc031a444da9fe339e706fe1",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "0c27af4cb7e97c8543fea6d6f8c05aa53ab1e72fcc031a444da9fe339e706fe1"
+  },
+  {
+    "id": "intune-visibility:0007",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 12",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "c0df8a3651e42ff07385499cc95ffdde9e9650f84bb5533fdef7fcb3a2fd689d",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "c0df8a3651e42ff07385499cc95ffdde9e9650f84bb5533fdef7fcb3a2fd689d"
+  },
+  {
+    "id": "intune-visibility:0008",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 13",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "7a782db7a674c89ef8df656acbdf835e28abe480c0671e68dd7db9b941cb8dc3",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "7a782db7a674c89ef8df656acbdf835e28abe480c0671e68dd7db9b941cb8dc3"
+  },
+  {
+    "id": "intune-visibility:0009",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 14",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "2331dcba7106cc270405b26292445e63c3e0bd11ec416d52a94fce98730a4747",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "2331dcba7106cc270405b26292445e63c3e0bd11ec416d52a94fce98730a4747"
+  },
+  {
+    "id": "intune-visibility:0010",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 15",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "da17934723592c948145961d9f7a4b3a44caa0de10680b3481ddf880d10e7b2d",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "da17934723592c948145961d9f7a4b3a44caa0de10680b3481ddf880d10e7b2d"
+  },
+  {
+    "id": "intune-visibility:0011",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 19",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "db05343beca674959ddbd0ae62c443a13bb146490e6104bbd67ee1da7c06123d",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "db05343beca674959ddbd0ae62c443a13bb146490e6104bbd67ee1da7c06123d"
+  },
+  {
+    "id": "intune-visibility:0012",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 20",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "265a7499e6fb8f284a36401ae0631ba077462a760269123e851ed0a80fa89b29",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "265a7499e6fb8f284a36401ae0631ba077462a760269123e851ed0a80fa89b29"
+  },
+  {
+    "id": "intune-visibility:0013",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 21",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "a1ab76651784ab9fffb81901f8fbcd1d012a71426d49bd61a91495e66951fef4",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "a1ab76651784ab9fffb81901f8fbcd1d012a71426d49bd61a91495e66951fef4"
+  },
+  {
+    "id": "intune-visibility:0014",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 22",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "3f898583efe14577bd7dbc1e7c82ac8c66137dfbdaed71612d4371e260e9ac92",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "3f898583efe14577bd7dbc1e7c82ac8c66137dfbdaed71612d4371e260e9ac92"
+  },
+  {
+    "id": "intune-visibility:0015",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 23",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "a9ee58ea01556afde8608fffff03de2f2feebcecb52e1ad532bd960b34c18a09",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "a9ee58ea01556afde8608fffff03de2f2feebcecb52e1ad532bd960b34c18a09"
+  },
+  {
+    "id": "intune-visibility:0016",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 24",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "155106be1173d7573d45e29f95a38e17bc3ce399535654f159ef4dd5a99e33ba",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "155106be1173d7573d45e29f95a38e17bc3ce399535654f159ef4dd5a99e33ba"
+  },
+  {
+    "id": "intune-visibility:0017",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 25",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "27fccbdd9c67c9b5915c585232b6794c10fc68201d1ed6766be23afecbe96e6e",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "27fccbdd9c67c9b5915c585232b6794c10fc68201d1ed6766be23afecbe96e6e"
+  },
+  {
+    "id": "intune-visibility:0018",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 26",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "13d33854cee35849a8fcbe6885c94bb3b61dc8136347906af1cc06201c63fd2a",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "13d33854cee35849a8fcbe6885c94bb3b61dc8136347906af1cc06201c63fd2a"
+  },
+  {
+    "id": "intune-visibility:0019",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 27",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "727163de0c7545ff787b7366f80f306ff3b0fdd39ae3d3882f934da4dc74a689",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "727163de0c7545ff787b7366f80f306ff3b0fdd39ae3d3882f934da4dc74a689"
+  },
+  {
+    "id": "intune-visibility:0020",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 28",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "fba7e7bd0760fd69da9e65e4887bf5b3b3c67c6cb14ab85fd8fd59c01cade947",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "fba7e7bd0760fd69da9e65e4887bf5b3b3c67c6cb14ab85fd8fd59c01cade947"
+  },
+  {
+    "id": "intune-visibility:0021",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 29",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "4af8697b96ce9cf5875e0b37b853891c334d8c8c63e8442e7fee05224717ebf5",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "4af8697b96ce9cf5875e0b37b853891c334d8c8c63e8442e7fee05224717ebf5"
+  },
+  {
+    "id": "intune-visibility:0022",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 30",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "8e09dac56dec0b90153095a36166f57dfaf1a93bf8edad65f947515524ea8a4f",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "8e09dac56dec0b90153095a36166f57dfaf1a93bf8edad65f947515524ea8a4f"
+  },
+  {
+    "id": "intune-visibility:0023",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 31",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "1113c09a582f01587e1d3642be3a9a5e6520c6667a9f3f5204f4b91f51155aaa",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "1113c09a582f01587e1d3642be3a9a5e6520c6667a9f3f5204f4b91f51155aaa"
+  },
+  {
+    "id": "intune-visibility:0024",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 32",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "306f1bb20677a622fc38185239e89a940f6c1727e440a2b359d7d0e1bf600644",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "306f1bb20677a622fc38185239e89a940f6c1727e440a2b359d7d0e1bf600644"
+  },
+  {
+    "id": "intune-visibility:0025",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 33",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "c3f7405ebc3f439a5ba7de041cbfc395e902e03f37098b97a9872e4895cd1c8f",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "c3f7405ebc3f439a5ba7de041cbfc395e902e03f37098b97a9872e4895cd1c8f"
+  },
+  {
+    "id": "intune-visibility:0026",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 34",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "9aae1a30911cce231e1d94398b0e68c82aaa98abb64e177e5618a56cf34ada01",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "9aae1a30911cce231e1d94398b0e68c82aaa98abb64e177e5618a56cf34ada01"
+  },
+  {
+    "id": "intune-visibility:0027",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 35",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "ba5996c5f1446ced789a4abc4c65e7d8d3ca49c23283af83b6af0568a88f56ea",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "ba5996c5f1446ced789a4abc4c65e7d8d3ca49c23283af83b6af0568a88f56ea"
+  },
+  {
+    "id": "intune-visibility:0028",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 37",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "1786960f95920132ef90bc009bed28b09b05191f5d029732226c4a562fabbe51",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "1786960f95920132ef90bc009bed28b09b05191f5d029732226c4a562fabbe51"
+  },
+  {
+    "id": "intune-visibility:0029",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 38",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "beb5be4c3df835dcdc3492c56d4aefefc4d8640d5ce4657c2af1867984ee83b7",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "beb5be4c3df835dcdc3492c56d4aefefc4d8640d5ce4657c2af1867984ee83b7"
+  },
+  {
+    "id": "intune-visibility:0030",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 39",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "0e355a00337208d78186c6e668f60552186b341ae22f4c6a6af1272bf0113468",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "0e355a00337208d78186c6e668f60552186b341ae22f4c6a6af1272bf0113468"
+  },
+  {
+    "id": "intune-visibility:0031",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 40",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "d633fbc6283f683944b2385059b9013a29cc58ccc2783e66a0028507f3cde4c6",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "d633fbc6283f683944b2385059b9013a29cc58ccc2783e66a0028507f3cde4c6"
+  },
+  {
+    "id": "intune-visibility:0032",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 41",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "c695098c66e9a6f713de02536da58a1fb2a396aae54ea6949285f6e8f6cf977b",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "c695098c66e9a6f713de02536da58a1fb2a396aae54ea6949285f6e8f6cf977b"
+  },
+  {
+    "id": "intune-visibility:0033",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 43",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "54cc98f46aba56411267f2ac16638164119471d7c12d9ea9879b9dd325ba6f0e",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "54cc98f46aba56411267f2ac16638164119471d7c12d9ea9879b9dd325ba6f0e"
+  },
+  {
+    "id": "intune-visibility:0034",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 44",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "43385a3c57647f1910cac69a5951ba12fee66914c63cfcbdc4563c696237e6c6",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "43385a3c57647f1910cac69a5951ba12fee66914c63cfcbdc4563c696237e6c6"
+  },
+  {
+    "id": "intune-visibility:0035",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 45",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "b6a84f260f0275ff4b77b7ab4df10b91a5f20f235f13c03bc471f1cf41cab7ea",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "b6a84f260f0275ff4b77b7ab4df10b91a5f20f235f13c03bc471f1cf41cab7ea"
+  },
+  {
+    "id": "intune-visibility:0036",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 46",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "7e07c5e75c261908e4f0dc4714f665fb4559356ca804bd154c1dd363ed160645",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "7e07c5e75c261908e4f0dc4714f665fb4559356ca804bd154c1dd363ed160645"
+  },
+  {
+    "id": "intune-visibility:0037",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 48",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "36e1e716b4a7572faaea65217231f86509acf8d1c8d64fb9455a109790162d02",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "36e1e716b4a7572faaea65217231f86509acf8d1c8d64fb9455a109790162d02"
+  },
+  {
+    "id": "intune-visibility:0038",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 49",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "84436d4300a3c3fdc3cf057dbdc2fdda47cf1ef3ab671674e81d93d948cc9cd6",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "84436d4300a3c3fdc3cf057dbdc2fdda47cf1ef3ab671674e81d93d948cc9cd6"
+  },
+  {
+    "id": "intune-visibility:0039",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 50",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "35cd8271a59e0b527be454e51da5e0d0b83bb7b5f2dce49c580efbea16cc1c18",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "35cd8271a59e0b527be454e51da5e0d0b83bb7b5f2dce49c580efbea16cc1c18"
+  },
+  {
+    "id": "intune-visibility:0040",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 51",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "a348a91d4e5edf1bfa21ef78569647d8b6b8422833853b9b48b6b420b94fe540",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "a348a91d4e5edf1bfa21ef78569647d8b6b8422833853b9b48b6b420b94fe540"
+  },
+  {
+    "id": "intune-visibility:0041",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 52",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "af7f69913b241f88b6f3377873bd33cc9428cfd76ab468ec59b4ae8ecab39b53",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "af7f69913b241f88b6f3377873bd33cc9428cfd76ab468ec59b4ae8ecab39b53"
+  },
+  {
+    "id": "intune-visibility:0042",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 53",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "466ec10b7d42f80eb7719611cc14c0250780c6dcd84194709fa4f2c3fe797c9a",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "466ec10b7d42f80eb7719611cc14c0250780c6dcd84194709fa4f2c3fe797c9a"
+  },
+  {
+    "id": "intune-visibility:0043",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 54",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "24bdb07b32e77f3e23fb77ca5529973abe26f157fdcf87c64879201119a3a464",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "24bdb07b32e77f3e23fb77ca5529973abe26f157fdcf87c64879201119a3a464"
+  },
+  {
+    "id": "intune-visibility:0044",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 55",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "074e46edd19c5fa34715b994d3a7a1af08ed8b60cfcee41351431614e8fb3c32",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "074e46edd19c5fa34715b994d3a7a1af08ed8b60cfcee41351431614e8fb3c32"
+  },
+  {
+    "id": "intune-visibility:0045",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 56",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "b7e07ef14f5da174e4b194a98cbfd684ad7623d75e35fb3926a848939c2bc9c3",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "b7e07ef14f5da174e4b194a98cbfd684ad7623d75e35fb3926a848939c2bc9c3"
+  },
+  {
+    "id": "intune-visibility:0046",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 57",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "182926ba8b3a210053bd3ec4f761da15ba215df93d268746d39e58b3a6acf470",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "182926ba8b3a210053bd3ec4f761da15ba215df93d268746d39e58b3a6acf470"
+  },
+  {
+    "id": "intune-visibility:0047",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 58",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "9df3fd0132d8425541da63d890a643cf8c07ccac9f99d61a9e1f1e589a382d83",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "9df3fd0132d8425541da63d890a643cf8c07ccac9f99d61a9e1f1e589a382d83"
+  },
+  {
+    "id": "intune-visibility:0048",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 59",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "3abe27c7b5ca0eca8dddd32e07521c40cbd3a55cf5e8e241ebf24e88ec5ede70",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "3abe27c7b5ca0eca8dddd32e07521c40cbd3a55cf5e8e241ebf24e88ec5ede70"
+  },
+  {
+    "id": "intune-visibility:0049",
+    "source_id": "intune-visibility",
+    "locator": "main/article block 60",
+    "source_sha256": "d27e227572d40250e9b5497a3cddd159c9d931c7094c5565843b5217084bb524",
+    "text_sha256": "3ccdfd2f379b3dbc74dff65dc32617f5461c14f21a34ed033e28fb4e4a3cb91d",
+    "domains": [
+      "byod"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "3ccdfd2f379b3dbc74dff65dc32617f5461c14f21a34ed033e28fb4e4a3cb91d"
+  },
+  {
+    "id": "onedrive-privacy:0001",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 1",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "8093968d119f69a1076c2f24de61d1a770c2fa795bffdc1040c2edb4996945fa",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "8093968d119f69a1076c2f24de61d1a770c2fa795bffdc1040c2edb4996945fa"
+  },
+  {
+    "id": "onedrive-privacy:0002",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 2",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "0e6f4779956b82c95cdf2a579c6f3e343d1fd425f22a093fd474761cc8736d82",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "0e6f4779956b82c95cdf2a579c6f3e343d1fd425f22a093fd474761cc8736d82"
+  },
+  {
+    "id": "onedrive-privacy:0003",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 3",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "42a755f19e16a35bed66e1952c36a3d7f38189484b13fee3a4f9acb6a86fc7e8",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "42a755f19e16a35bed66e1952c36a3d7f38189484b13fee3a4f9acb6a86fc7e8"
+  },
+  {
+    "id": "onedrive-privacy:0004",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 4",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "0d7351cfd8631f576018f2250a61e48f2ab75620668467ec8e3857354c9b67ad",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "0d7351cfd8631f576018f2250a61e48f2ab75620668467ec8e3857354c9b67ad"
+  },
+  {
+    "id": "onedrive-privacy:0005",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 5",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "f95ea59620d79b8757c020deeb6c7bdb66c4f0f7d3aaa7cb86abc39534bc6941",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "f95ea59620d79b8757c020deeb6c7bdb66c4f0f7d3aaa7cb86abc39534bc6941"
+  },
+  {
+    "id": "onedrive-privacy:0006",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 7",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "ef0af42fe4538442cece0758ac1654b2fc62470822524b9d6fddf2d0975cc424",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "ef0af42fe4538442cece0758ac1654b2fc62470822524b9d6fddf2d0975cc424"
+  },
+  {
+    "id": "onedrive-privacy:0007",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 8",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "643343f31b29b313a2e515f55fc82d93cb9485634711457f35ae5b8aacca55a3",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "643343f31b29b313a2e515f55fc82d93cb9485634711457f35ae5b8aacca55a3"
+  },
+  {
+    "id": "onedrive-privacy:0008",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 9",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "f67cf0e5de35a068955298426ec44d8694471dec4ac9a0379f28d3b2a6d8b83b",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "f67cf0e5de35a068955298426ec44d8694471dec4ac9a0379f28d3b2a6d8b83b"
+  },
+  {
+    "id": "onedrive-privacy:0009",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 10",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "41ae3a21cf71f65d18ee038134c088d8ca1c4d7cf9f2f3f4c92817f42e4199b0",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "41ae3a21cf71f65d18ee038134c088d8ca1c4d7cf9f2f3f4c92817f42e4199b0"
+  },
+  {
+    "id": "onedrive-privacy:0010",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 11",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "4ab08acdfacd0a694f9908ac10ac30b1235f4b8fcdcc62029b95c9e52cea5334",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "4ab08acdfacd0a694f9908ac10ac30b1235f4b8fcdcc62029b95c9e52cea5334"
+  },
+  {
+    "id": "onedrive-privacy:0011",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 12",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "6e92464384c0cec0c783ab63643471e1958966d935148121a9467c67a38cc17e",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "6e92464384c0cec0c783ab63643471e1958966d935148121a9467c67a38cc17e"
+  },
+  {
+    "id": "onedrive-privacy:0012",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 13",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "093cd9ec1668ecbadd0c5c63825ad03d28472df44e60d248bcf6cca7edced586",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "093cd9ec1668ecbadd0c5c63825ad03d28472df44e60d248bcf6cca7edced586"
+  },
+  {
+    "id": "onedrive-privacy:0013",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 15",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "4d8cce7f2b5915c35046563fcb360e860b030a66f904d7df08c7b90d713341ae",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "4d8cce7f2b5915c35046563fcb360e860b030a66f904d7df08c7b90d713341ae"
+  },
+  {
+    "id": "onedrive-privacy:0014",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 17",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "f931f382e5ee2eae29e4d4871bf6d4212fda5702a9f1d7d0471f7cfdf01651cb",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "f931f382e5ee2eae29e4d4871bf6d4212fda5702a9f1d7d0471f7cfdf01651cb"
+  },
+  {
+    "id": "onedrive-privacy:0015",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 18",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "5006da2161939936290ef919008a3af89f3ca4b1c3bb06d36eb224fcf3abaf78",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "5006da2161939936290ef919008a3af89f3ca4b1c3bb06d36eb224fcf3abaf78"
+  },
+  {
+    "id": "onedrive-privacy:0016",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 19",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "0d2397644f1198b8ab901c22875970441d4a723f43ad8acd5ff6a90041f89e8a",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "0d2397644f1198b8ab901c22875970441d4a723f43ad8acd5ff6a90041f89e8a"
+  },
+  {
+    "id": "onedrive-privacy:0017",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 20",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "e20c6db5b6ac015d274effceac96b485e846a7b2ce044cdd01f710f636300d89",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "e20c6db5b6ac015d274effceac96b485e846a7b2ce044cdd01f710f636300d89"
+  },
+  {
+    "id": "onedrive-privacy:0018",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 21",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "89298c29a7b096f7d851027f1e4a271f44445a54c0724b0b866e6f911d471e67",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "89298c29a7b096f7d851027f1e4a271f44445a54c0724b0b866e6f911d471e67"
+  },
+  {
+    "id": "onedrive-privacy:0019",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 22",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "f0defa97b9050447ff99829520853b8a2d4bc5619635abaaf75a2ed881825d0c",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "f0defa97b9050447ff99829520853b8a2d4bc5619635abaaf75a2ed881825d0c"
+  },
+  {
+    "id": "onedrive-privacy:0020",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 23",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "677cab3e3f9b8ae3a2177140d5bb2b8ee8a359410443fa0860cc0e3c3cffa823",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "677cab3e3f9b8ae3a2177140d5bb2b8ee8a359410443fa0860cc0e3c3cffa823"
+  },
+  {
+    "id": "onedrive-privacy:0021",
+    "source_id": "onedrive-privacy",
+    "locator": "main/article block 24",
+    "source_sha256": "ef4c73c04c45e6398bcef27353acb0ce4e9f1532e781bef81987cb1bf71fa6ee",
+    "text_sha256": "3f94bb6e9a681a7700bb214d5996d07e1701ecf29b7dcd2efc9e715b4c034779",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_documentation",
+    "evidence_group": "3f94bb6e9a681a7700bb214d5996d07e1701ecf29b7dcd2efc9e715b4c034779"
+  },
+  {
+    "id": "zoom-privacy:0001",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 1",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "c098132d0eab010d5a37409bee9c42eaf1b93d824cec1e0539334591b149721c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c098132d0eab010d5a37409bee9c42eaf1b93d824cec1e0539334591b149721c"
+  },
+  {
+    "id": "zoom-privacy:0002",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 2",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "e5e6b927936a3069c05fb6e89365b44e8d1157a1c043c0fdb3115c5e06be4dcc",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e5e6b927936a3069c05fb6e89365b44e8d1157a1c043c0fdb3115c5e06be4dcc"
+  },
+  {
+    "id": "zoom-privacy:0003",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 3",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "72d5d7313c333e5ff34f3bb3fe96f759cd2f077bfd016b1f84080bb2cdaecf81",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "72d5d7313c333e5ff34f3bb3fe96f759cd2f077bfd016b1f84080bb2cdaecf81"
+  },
+  {
+    "id": "zoom-privacy:0004",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 4",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "50cd804a45f832e8af0b3a754e545c772fbd92d70d2cff158d4debb7e1fa6f5c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "50cd804a45f832e8af0b3a754e545c772fbd92d70d2cff158d4debb7e1fa6f5c"
+  },
+  {
+    "id": "zoom-privacy:0005",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 5",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "fe0bdd8863617621c0acdfd67bf0f54eee77e0a340ebc534bb6c927a1cf96c08",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "fe0bdd8863617621c0acdfd67bf0f54eee77e0a340ebc534bb6c927a1cf96c08"
+  },
+  {
+    "id": "zoom-privacy:0006",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 6",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "62f20d6df336002c2fcec66843bd96a24df563ee513ac79a10a23278483fc7c1",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "62f20d6df336002c2fcec66843bd96a24df563ee513ac79a10a23278483fc7c1"
+  },
+  {
+    "id": "zoom-privacy:0007",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 7",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "97d28a7e4219e92ba1dbb1a8ee42d541d6122d92ea8c6c4175b6d3d0b77eb116",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "97d28a7e4219e92ba1dbb1a8ee42d541d6122d92ea8c6c4175b6d3d0b77eb116"
+  },
+  {
+    "id": "zoom-privacy:0008",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 8",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "af41ac905a22307260828b7c21ab19bd793216249e856fb760ff97646a6a34de",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "af41ac905a22307260828b7c21ab19bd793216249e856fb760ff97646a6a34de"
+  },
+  {
+    "id": "zoom-privacy:0009",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 10",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "851b0f5eb620313800a01ae598203913a88f9b758d4327291d283ca0d49d4f86",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "851b0f5eb620313800a01ae598203913a88f9b758d4327291d283ca0d49d4f86"
+  },
+  {
+    "id": "zoom-privacy:0010",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 12",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "91af0c92ebfd3bca1d1550ca134dc29932788d2be750922aa90e3e33870b411d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "91af0c92ebfd3bca1d1550ca134dc29932788d2be750922aa90e3e33870b411d"
+  },
+  {
+    "id": "zoom-privacy:0011",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 13",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "7749ddfdd734b1e4047799f30d1cfc5200550de746dd9f632320c8e30ef64185",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "7749ddfdd734b1e4047799f30d1cfc5200550de746dd9f632320c8e30ef64185"
+  },
+  {
+    "id": "zoom-privacy:0012",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 14",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "9161677eeee1dfe22d8f4a325681cff660a9bb67d3a4365c4774d4bcda35f7be",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "9161677eeee1dfe22d8f4a325681cff660a9bb67d3a4365c4774d4bcda35f7be"
+  },
+  {
+    "id": "zoom-privacy:0013",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 15",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "5c4859aad7a44dd83191d092775bb05307205be56be752e71414c0781b560ce6",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5c4859aad7a44dd83191d092775bb05307205be56be752e71414c0781b560ce6"
+  },
+  {
+    "id": "zoom-privacy:0014",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 16",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "50cd804a45f832e8af0b3a754e545c772fbd92d70d2cff158d4debb7e1fa6f5c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "50cd804a45f832e8af0b3a754e545c772fbd92d70d2cff158d4debb7e1fa6f5c"
+  },
+  {
+    "id": "zoom-privacy:0015",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 17",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "bce2cc1b2e397f1a2c241fd87860b3d3df73fe287854b24e06076acf5b363176",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "bce2cc1b2e397f1a2c241fd87860b3d3df73fe287854b24e06076acf5b363176"
+  },
+  {
+    "id": "zoom-privacy:0016",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 18",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "e0de2c4fa3d13f8cde2670b7ac60f1a2d44957a3ead77c0e2980a2db1981af4d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e0de2c4fa3d13f8cde2670b7ac60f1a2d44957a3ead77c0e2980a2db1981af4d"
+  },
+  {
+    "id": "zoom-privacy:0017",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 19",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "a4994f816f5e6f7c9122c997bb387c7360cda08e530b5c35d23adff4a2c2a67c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "a4994f816f5e6f7c9122c997bb387c7360cda08e530b5c35d23adff4a2c2a67c"
+  },
+  {
+    "id": "zoom-privacy:0018",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 20",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "60e9d8f9ef23f13cfe9882ba8d61f8e3d4051155b2cfb5e0b682fae9f524d801",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "60e9d8f9ef23f13cfe9882ba8d61f8e3d4051155b2cfb5e0b682fae9f524d801"
+  },
+  {
+    "id": "zoom-privacy:0019",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 21",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "5bc872823d90ed7e59904821e8d0c8b8d504fbb4f1aafa5d09722b15268c0791",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5bc872823d90ed7e59904821e8d0c8b8d504fbb4f1aafa5d09722b15268c0791"
+  },
+  {
+    "id": "zoom-privacy:0020",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 22",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "dd15c9ea7990cedec1867ddab1be453d9a61bd2f410a7048845107ecd5c6a1b8",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "dd15c9ea7990cedec1867ddab1be453d9a61bd2f410a7048845107ecd5c6a1b8"
+  },
+  {
+    "id": "zoom-privacy:0021",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 23",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "15f2820cba846e78954c89a2409db7670875ed22dbae88de15b4b11e005e3837",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "15f2820cba846e78954c89a2409db7670875ed22dbae88de15b4b11e005e3837"
+  },
+  {
+    "id": "zoom-privacy:0022",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 24",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "78395b5565a36567be592b6b6ea1c6139ccaacc0c7650d36a44ffda71e70ad8c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "78395b5565a36567be592b6b6ea1c6139ccaacc0c7650d36a44ffda71e70ad8c"
+  },
+  {
+    "id": "zoom-privacy:0023",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 25",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "ff5c1572fe77d7d7d6dcb9d0fe700aab1cc3efe6d230580772fb4da2a7f8fd3a",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "ff5c1572fe77d7d7d6dcb9d0fe700aab1cc3efe6d230580772fb4da2a7f8fd3a"
+  },
+  {
+    "id": "zoom-privacy:0024",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 26",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "2933b4f56798c6b9c64c41f509988019eab0fb716a8f8259bdf7f9da065af1b5",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "2933b4f56798c6b9c64c41f509988019eab0fb716a8f8259bdf7f9da065af1b5"
+  },
+  {
+    "id": "zoom-privacy:0025",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 27",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "b96131b0d3412b4b618456d7009e3ccb30d695ce0afb4612b2e0b7ac45c22fa4",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "b96131b0d3412b4b618456d7009e3ccb30d695ce0afb4612b2e0b7ac45c22fa4"
+  },
+  {
+    "id": "zoom-privacy:0026",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 28",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "5db3d37c31184d0d98bcdabc9fdb63530eb04b9953cbf286a19a81dbbda4946d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5db3d37c31184d0d98bcdabc9fdb63530eb04b9953cbf286a19a81dbbda4946d"
+  },
+  {
+    "id": "zoom-privacy:0027",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 29",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "5cf120ad370584f4b1d56822580d0a30b15a246c969508642366429b470312a8",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5cf120ad370584f4b1d56822580d0a30b15a246c969508642366429b470312a8"
+  },
+  {
+    "id": "zoom-privacy:0028",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 30",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "deda6e18f6e8eef87cc0090fc2e6441ae4162d529c9fe02ba599aef9fc4db2be",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "deda6e18f6e8eef87cc0090fc2e6441ae4162d529c9fe02ba599aef9fc4db2be"
+  },
+  {
+    "id": "zoom-privacy:0029",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 31",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "fe0bdd8863617621c0acdfd67bf0f54eee77e0a340ebc534bb6c927a1cf96c08",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "fe0bdd8863617621c0acdfd67bf0f54eee77e0a340ebc534bb6c927a1cf96c08"
+  },
+  {
+    "id": "zoom-privacy:0030",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 32",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0998c924937ed1efa5dbd4d4da370b309ff05db1f31f187a94b5e1a8a7a5284c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0998c924937ed1efa5dbd4d4da370b309ff05db1f31f187a94b5e1a8a7a5284c"
+  },
+  {
+    "id": "zoom-privacy:0031",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 33",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "a030f88612b277181e1560ef9470cc6b0d786af0282334a5a4ffa01754f12d35",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "a030f88612b277181e1560ef9470cc6b0d786af0282334a5a4ffa01754f12d35"
+  },
+  {
+    "id": "zoom-privacy:0032",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 34",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "30f7fd31fc98f1527c5aad6f834a5a74773857c125fb580918ffc0e1c4e81f10",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "30f7fd31fc98f1527c5aad6f834a5a74773857c125fb580918ffc0e1c4e81f10"
+  },
+  {
+    "id": "zoom-privacy:0033",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 35",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "eb97e43720529cff4432f75690a7fd6258d0f8886df2351b95acf57a62a50cea",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "eb97e43720529cff4432f75690a7fd6258d0f8886df2351b95acf57a62a50cea"
+  },
+  {
+    "id": "zoom-privacy:0034",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 36",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "d30440afdd3c777dddd28ea57a77cc43e08f7d7bb1675ab9a160d7ed9cff061f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "d30440afdd3c777dddd28ea57a77cc43e08f7d7bb1675ab9a160d7ed9cff061f"
+  },
+  {
+    "id": "zoom-privacy:0035",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 37",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "5d036d978366603e5ba25c1bf793c80b07fbf4947ef3fdf8838df6b48fb65e6b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5d036d978366603e5ba25c1bf793c80b07fbf4947ef3fdf8838df6b48fb65e6b"
+  },
+  {
+    "id": "zoom-privacy:0036",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 38",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "622c750004fe8a53e0de583522d6a21e2e62505d13cfa1c6fe80801a0944f22d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "622c750004fe8a53e0de583522d6a21e2e62505d13cfa1c6fe80801a0944f22d"
+  },
+  {
+    "id": "zoom-privacy:0037",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 39",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "2f58e495010b47c56495f48cce0ac63bdb8514897fa6b235a8f05dbf697e558d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "2f58e495010b47c56495f48cce0ac63bdb8514897fa6b235a8f05dbf697e558d"
+  },
+  {
+    "id": "zoom-privacy:0038",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 40",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "e72e881e5f0e0bf80148906f4e2eda210e87526fb9fec05b17e74a57ad8a85b1",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e72e881e5f0e0bf80148906f4e2eda210e87526fb9fec05b17e74a57ad8a85b1"
+  },
+  {
+    "id": "zoom-privacy:0039",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 41",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "fbed1121508ef766384d8166d56a5998034112d242e5cc8738a08ae94859ce12",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "fbed1121508ef766384d8166d56a5998034112d242e5cc8738a08ae94859ce12"
+  },
+  {
+    "id": "zoom-privacy:0040",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 42",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "753cb3f75060a0426158d9bd2d7f9551f0e71b8df6c271e9c0e9c1cca2631360",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "753cb3f75060a0426158d9bd2d7f9551f0e71b8df6c271e9c0e9c1cca2631360"
+  },
+  {
+    "id": "zoom-privacy:0041",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 43",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "62f20d6df336002c2fcec66843bd96a24df563ee513ac79a10a23278483fc7c1",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "62f20d6df336002c2fcec66843bd96a24df563ee513ac79a10a23278483fc7c1"
+  },
+  {
+    "id": "zoom-privacy:0042",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 44",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "6f03c79041a6ccd4deaf95b2fbf8f6f51cfafd5b9ef1d18f49893d4412fa45c3",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "6f03c79041a6ccd4deaf95b2fbf8f6f51cfafd5b9ef1d18f49893d4412fa45c3"
+  },
+  {
+    "id": "zoom-privacy:0043",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 45",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "a65ec59e68cfd1aac8e03954935f9138a3fd3ad72d114c461c002c329b551fb9",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "a65ec59e68cfd1aac8e03954935f9138a3fd3ad72d114c461c002c329b551fb9"
+  },
+  {
+    "id": "zoom-privacy:0044",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 46",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "5f9bb3109354373323f549c9779c26fc2d4792b5e04acfb96023fe8a4da0d44d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5f9bb3109354373323f549c9779c26fc2d4792b5e04acfb96023fe8a4da0d44d"
+  },
+  {
+    "id": "zoom-privacy:0045",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 47",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "05746ec2e4097c3ba14409cff2b3137eaf8fa31ad97dda42dec02081dec5739f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "05746ec2e4097c3ba14409cff2b3137eaf8fa31ad97dda42dec02081dec5739f"
+  },
+  {
+    "id": "zoom-privacy:0046",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 48",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "33cbed5e9dffccc5d992f68fbaf216ff6fc81bd930fe69447c6de39983e1f42d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "33cbed5e9dffccc5d992f68fbaf216ff6fc81bd930fe69447c6de39983e1f42d"
+  },
+  {
+    "id": "zoom-privacy:0047",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 49",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "69febafcec5db0d0f672c18a02ea977508b0e2c9e3883232e6b9d6a345b88b34",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "69febafcec5db0d0f672c18a02ea977508b0e2c9e3883232e6b9d6a345b88b34"
+  },
+  {
+    "id": "zoom-privacy:0048",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 50",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "a7b2957d923a40a35b0c9493ac4e699159478cc84f0379c3370673df4bb5745d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "a7b2957d923a40a35b0c9493ac4e699159478cc84f0379c3370673df4bb5745d"
+  },
+  {
+    "id": "zoom-privacy:0049",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 51",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "635cb5eee60e4bd7ee4eb01d1bc10a09a4eaaf8ee654ac8f7255b94b837daf60",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "635cb5eee60e4bd7ee4eb01d1bc10a09a4eaaf8ee654ac8f7255b94b837daf60"
+  },
+  {
+    "id": "zoom-privacy:0050",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 52",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "649a7a974360609372d0628834beda17711bb3cd4d2fa7484ce49847c810e676",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "649a7a974360609372d0628834beda17711bb3cd4d2fa7484ce49847c810e676"
+  },
+  {
+    "id": "zoom-privacy:0051",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 53",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "1dc29a950044f383f7d0567bdbc7734f4b3f6c340d6da3408206adcda781a9da",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "1dc29a950044f383f7d0567bdbc7734f4b3f6c340d6da3408206adcda781a9da"
+  },
+  {
+    "id": "zoom-privacy:0052",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 54",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "431b3ce6f09302cb3a6ca943f505b38f5e8b5d3a96b2aefd79fddf3c4eb6ace8",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "431b3ce6f09302cb3a6ca943f505b38f5e8b5d3a96b2aefd79fddf3c4eb6ace8"
+  },
+  {
+    "id": "zoom-privacy:0053",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 55",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "e314a368a790b16174ff2da33e71cbaa7c505b27c4e55fe96f4871d09a5ff0af",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e314a368a790b16174ff2da33e71cbaa7c505b27c4e55fe96f4871d09a5ff0af"
+  },
+  {
+    "id": "zoom-privacy:0054",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 56",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "771cc91585bd4ba323a1c2554da8e7c6ef8b7ce28b3623ca4cce0a0e1ea89ad5",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "771cc91585bd4ba323a1c2554da8e7c6ef8b7ce28b3623ca4cce0a0e1ea89ad5"
+  },
+  {
+    "id": "zoom-privacy:0055",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 57",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "39b7c3ac725ea1ce8ad06518c3ace92949eb3a34c35f3a84fa0dd4cd05bcce3c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "39b7c3ac725ea1ce8ad06518c3ace92949eb3a34c35f3a84fa0dd4cd05bcce3c"
+  },
+  {
+    "id": "zoom-privacy:0056",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 58",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "487bee7791314a1abfbd23c94b4fdeaf8e4f265e7c541375eb7adb4d9986ed6b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "487bee7791314a1abfbd23c94b4fdeaf8e4f265e7c541375eb7adb4d9986ed6b"
+  },
+  {
+    "id": "zoom-privacy:0057",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 59",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "c733be0176b419fd3134caafe6ad8859089cb736102e1900943aebad7d018144",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c733be0176b419fd3134caafe6ad8859089cb736102e1900943aebad7d018144"
+  },
+  {
+    "id": "zoom-privacy:0058",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 60",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "fd2727194bca3ca043b7e338b5f7f81af02a023ad6423074bf33850b0c2a2392",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "fd2727194bca3ca043b7e338b5f7f81af02a023ad6423074bf33850b0c2a2392"
+  },
+  {
+    "id": "zoom-privacy:0059",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 61",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "c503d1e2036131c4e0e539988dfc3bbaafb92f5cb1ecbc2faee76597182ed876",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c503d1e2036131c4e0e539988dfc3bbaafb92f5cb1ecbc2faee76597182ed876"
+  },
+  {
+    "id": "zoom-privacy:0060",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 62",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "696f4463b0a1139843739ae18618c0abf291e22c25085dbc362252270fe0dc57",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "696f4463b0a1139843739ae18618c0abf291e22c25085dbc362252270fe0dc57"
+  },
+  {
+    "id": "zoom-privacy:0061",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 63",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "7bf081a5560863ab0c423e8f008911a5f32ce56a6d02d9b63c05bb35d6cc1da0",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "7bf081a5560863ab0c423e8f008911a5f32ce56a6d02d9b63c05bb35d6cc1da0"
+  },
+  {
+    "id": "zoom-privacy:0062",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 64",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "42c4b265506c75d182f0f9867bd8ef194e9849664c69d6833deb48955b9c810c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "42c4b265506c75d182f0f9867bd8ef194e9849664c69d6833deb48955b9c810c"
+  },
+  {
+    "id": "zoom-privacy:0063",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 65",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "200eb83d4d7d763132abdcd4b31f6c3b836f89025982154195c718a976e589cb",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "200eb83d4d7d763132abdcd4b31f6c3b836f89025982154195c718a976e589cb"
+  },
+  {
+    "id": "zoom-privacy:0064",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 66",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "c332261f1b8b1051b39dda1eaa0900cf4ce58c48c8cd6c9075efbf72abb33e3b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c332261f1b8b1051b39dda1eaa0900cf4ce58c48c8cd6c9075efbf72abb33e3b"
+  },
+  {
+    "id": "zoom-privacy:0065",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 67",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "dd3887823ead212c31ba22f7055027824a8bbaf7ea1b5b607922a8d4bba0159f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "dd3887823ead212c31ba22f7055027824a8bbaf7ea1b5b607922a8d4bba0159f"
+  },
+  {
+    "id": "zoom-privacy:0066",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 68",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "5e6c3b0e79f1c44811f74e7691c3b04702d476e4496b8e012fe524dd31ee1857",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5e6c3b0e79f1c44811f74e7691c3b04702d476e4496b8e012fe524dd31ee1857"
+  },
+  {
+    "id": "zoom-privacy:0067",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 69",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "bb525b39258b567ba889fb3310d98dc8bc32075040914b62c4e1dcc483a675bc",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "bb525b39258b567ba889fb3310d98dc8bc32075040914b62c4e1dcc483a675bc"
+  },
+  {
+    "id": "zoom-privacy:0068",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 70",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "2fc9914d3547694f5d3072273f8064bbaeb1bdfd2081fa5a8ab011574b9b012a",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "2fc9914d3547694f5d3072273f8064bbaeb1bdfd2081fa5a8ab011574b9b012a"
+  },
+  {
+    "id": "zoom-privacy:0069",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 71",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "4d76e0418168e3e26a7c402b7a38d7bfc11a19181c8eab1acdab5ef8a0ef2867",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "4d76e0418168e3e26a7c402b7a38d7bfc11a19181c8eab1acdab5ef8a0ef2867"
+  },
+  {
+    "id": "zoom-privacy:0070",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 72",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "f867ed5f2cb5a6c4faf490d905f69b27a069a935ad41ac6e2eff612de9dbbcbb",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "f867ed5f2cb5a6c4faf490d905f69b27a069a935ad41ac6e2eff612de9dbbcbb"
+  },
+  {
+    "id": "zoom-privacy:0071",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 73",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "b179f65fab6aab89bbab6d43d8f038abf30021c65fe57e88b4c6091529329843",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "b179f65fab6aab89bbab6d43d8f038abf30021c65fe57e88b4c6091529329843"
+  },
+  {
+    "id": "zoom-privacy:0072",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 74",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "49409c06883002b9824e09b7d156294a8a160e49b13a20d5859167bc168d271d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "49409c06883002b9824e09b7d156294a8a160e49b13a20d5859167bc168d271d"
+  },
+  {
+    "id": "zoom-privacy:0073",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 75",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "36445fba1fa5d7ff6c5c3afdb76314a9b88fa3fa59db825b986a4e4a43ca8b3a",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "36445fba1fa5d7ff6c5c3afdb76314a9b88fa3fa59db825b986a4e4a43ca8b3a"
+  },
+  {
+    "id": "zoom-privacy:0074",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 76",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "62a3fe1fe1d74823a040f466910c8a87c3fdba7e6a27bfa8621793088e33636d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "62a3fe1fe1d74823a040f466910c8a87c3fdba7e6a27bfa8621793088e33636d"
+  },
+  {
+    "id": "zoom-privacy:0075",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 77",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "24ea01b7c0843b342332a83898711e54d5f1633a1535b1fcd586e364861db86a",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "24ea01b7c0843b342332a83898711e54d5f1633a1535b1fcd586e364861db86a"
+  },
+  {
+    "id": "zoom-privacy:0076",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 78",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "e49e33d97496cebc6345b4f1420e54a5a6d90566fa29c102dd0aa3c85f0bb57a",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e49e33d97496cebc6345b4f1420e54a5a6d90566fa29c102dd0aa3c85f0bb57a"
+  },
+  {
+    "id": "zoom-privacy:0077",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 79",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "2a16cc65b957b3c3e3fe11cd34b5b7d6f9183bfb09550a748fbf5c4e702baa6e",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "2a16cc65b957b3c3e3fe11cd34b5b7d6f9183bfb09550a748fbf5c4e702baa6e"
+  },
+  {
+    "id": "zoom-privacy:0078",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 80",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "441954a9a3bd97a2d832e27e44e94fb036f813e211b19de7d04d1107c4fd599f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "441954a9a3bd97a2d832e27e44e94fb036f813e211b19de7d04d1107c4fd599f"
+  },
+  {
+    "id": "zoom-privacy:0079",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 81",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "af41ac905a22307260828b7c21ab19bd793216249e856fb760ff97646a6a34de",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "af41ac905a22307260828b7c21ab19bd793216249e856fb760ff97646a6a34de"
+  },
+  {
+    "id": "zoom-privacy:0080",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 82",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0f27f4907d14747bca91b53737c16a2c3cfe5b6810ea692f15497a4c506a9a8b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0f27f4907d14747bca91b53737c16a2c3cfe5b6810ea692f15497a4c506a9a8b"
+  },
+  {
+    "id": "zoom-privacy:0081",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 83",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "4f220d402bafb48dd591a2a4b4b931e6235e26efcde58635038afb07f676d1ef",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "4f220d402bafb48dd591a2a4b4b931e6235e26efcde58635038afb07f676d1ef"
+  },
+  {
+    "id": "zoom-privacy:0082",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 84",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "02ba7d0e1bd8455b92e339a4da2f176e8f8e2c3df00b09363dca84e12223b357",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "02ba7d0e1bd8455b92e339a4da2f176e8f8e2c3df00b09363dca84e12223b357"
+  },
+  {
+    "id": "zoom-privacy:0083",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 85",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "337bc4ee2614d0424e118aa4850f87343500e795d7661f3ecdfb352089d86317",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "337bc4ee2614d0424e118aa4850f87343500e795d7661f3ecdfb352089d86317"
+  },
+  {
+    "id": "zoom-privacy:0084",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 86",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "bef96182842aed7301668a6f24bcb4a35554f393962535f525995ca433e6d51e",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "bef96182842aed7301668a6f24bcb4a35554f393962535f525995ca433e6d51e"
+  },
+  {
+    "id": "zoom-privacy:0085",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 87",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "6cde2ff7a495be8b96c3dd9a15402044b9fe35bda89c45c7803b30ece4a401e3",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "6cde2ff7a495be8b96c3dd9a15402044b9fe35bda89c45c7803b30ece4a401e3"
+  },
+  {
+    "id": "zoom-privacy:0086",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 88",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "05fa0b60e4b8d00c8609ab54bfdd6d5c8d2087b31bcc87c65de5353cdf481e82",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "05fa0b60e4b8d00c8609ab54bfdd6d5c8d2087b31bcc87c65de5353cdf481e82"
+  },
+  {
+    "id": "zoom-privacy:0087",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 89",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "8699faf07ce4e629bf6ce0ae275cd7b42030cd68c7dff379e685969d3bda817b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "8699faf07ce4e629bf6ce0ae275cd7b42030cd68c7dff379e685969d3bda817b"
+  },
+  {
+    "id": "zoom-privacy:0088",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 91",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "2e11398990cbc1801988a2d23415c387e704f8de28cdff0d6bf1da128c7c4620",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "2e11398990cbc1801988a2d23415c387e704f8de28cdff0d6bf1da128c7c4620"
+  },
+  {
+    "id": "zoom-privacy:0089",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 92",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "a746e0d0a22e8eaf9acadf50272274cc70e46f5bb5436034dc746c6766034602",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "a746e0d0a22e8eaf9acadf50272274cc70e46f5bb5436034dc746c6766034602"
+  },
+  {
+    "id": "zoom-privacy:0090",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 93",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "851b0f5eb620313800a01ae598203913a88f9b758d4327291d283ca0d49d4f86",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "851b0f5eb620313800a01ae598203913a88f9b758d4327291d283ca0d49d4f86"
+  },
+  {
+    "id": "zoom-privacy:0091",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 94",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "3a576b0515f7a51ddc5fd03268d5993998371032b54c7b0c28b2d0e6e6daa1d9",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "3a576b0515f7a51ddc5fd03268d5993998371032b54c7b0c28b2d0e6e6daa1d9"
+  },
+  {
+    "id": "zoom-privacy:0092",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 95",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "fe303f76b0245476ece7d53220adfcc65e6df11025b9d73969031a2b6df668a0",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "fe303f76b0245476ece7d53220adfcc65e6df11025b9d73969031a2b6df668a0"
+  },
+  {
+    "id": "zoom-privacy:0093",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 96",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "a5979da20d15422d8be9a53f50dd4ddf4226075ac8aac42ad89e8ad0e705ac7b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "a5979da20d15422d8be9a53f50dd4ddf4226075ac8aac42ad89e8ad0e705ac7b"
+  },
+  {
+    "id": "zoom-privacy:0094",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 97",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "97ada61daeb8a8858b6b44b372c292eceb404274b5252a83f851db6570f8cdc3",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "97ada61daeb8a8858b6b44b372c292eceb404274b5252a83f851db6570f8cdc3"
+  },
+  {
+    "id": "zoom-privacy:0095",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 98",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0b4943cb1b472ad2728a2305ddb88e6f48922dfb1947424c59afa854fcc4e2da",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0b4943cb1b472ad2728a2305ddb88e6f48922dfb1947424c59afa854fcc4e2da"
+  },
+  {
+    "id": "zoom-privacy:0096",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 99",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "35279979cab3cd6258e49c34c60721de86c27754292b4ba90140cb0629618b81",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "35279979cab3cd6258e49c34c60721de86c27754292b4ba90140cb0629618b81"
+  },
+  {
+    "id": "zoom-privacy:0097",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 100",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "cddf0a4ff4827b672a92c7ea29c3aacf19e224b1309da35690326e67ede1ad7b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "cddf0a4ff4827b672a92c7ea29c3aacf19e224b1309da35690326e67ede1ad7b"
+  },
+  {
+    "id": "zoom-privacy:0098",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 102",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "cc964e6a0ae1c1cc4defcdcca0d7b58f6f4c3971f0a2511befebb551b6fa2946",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "cc964e6a0ae1c1cc4defcdcca0d7b58f6f4c3971f0a2511befebb551b6fa2946"
+  },
+  {
+    "id": "zoom-privacy:0099",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 103",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "bd812e7a06979043cecedc86c364bdf7da333ead9a19ac21102ec82aa51ab857",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "bd812e7a06979043cecedc86c364bdf7da333ead9a19ac21102ec82aa51ab857"
+  },
+  {
+    "id": "zoom-privacy:0100",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 104",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "ec3657db20dede0317c660b4dae1b80fa2f6894280c643458d9e589883ae1bd3",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "ec3657db20dede0317c660b4dae1b80fa2f6894280c643458d9e589883ae1bd3"
+  },
+  {
+    "id": "zoom-privacy:0101",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 105",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "e65478774bbf94763b166dc1f41ebbb6b500824f89d00320f0aac3e50133bf48",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e65478774bbf94763b166dc1f41ebbb6b500824f89d00320f0aac3e50133bf48"
+  },
+  {
+    "id": "zoom-privacy:0102",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 106",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0b8741adc235927f12807502d0d417a136ef6b9d3f0b6450ed39d714193d5f74",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0b8741adc235927f12807502d0d417a136ef6b9d3f0b6450ed39d714193d5f74"
+  },
+  {
+    "id": "zoom-privacy:0103",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 107",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "6cf41604f1c8844dd01cb04913f0be64dbdaea3ee9666fa4fef69cc48c105aa4",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "6cf41604f1c8844dd01cb04913f0be64dbdaea3ee9666fa4fef69cc48c105aa4"
+  },
+  {
+    "id": "zoom-privacy:0104",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 108",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "91af0c92ebfd3bca1d1550ca134dc29932788d2be750922aa90e3e33870b411d",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "91af0c92ebfd3bca1d1550ca134dc29932788d2be750922aa90e3e33870b411d"
+  },
+  {
+    "id": "zoom-privacy:0105",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 109",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "c8319ea41bf9923f884d891cba7b319c71e965942fcd79d9a26d793a68a0a50b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c8319ea41bf9923f884d891cba7b319c71e965942fcd79d9a26d793a68a0a50b"
+  },
+  {
+    "id": "zoom-privacy:0106",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 110",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "7a7b71ba7988716e53ce2cac348cec0a976dfd93fdebc426929ba5b2c4c89039",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "7a7b71ba7988716e53ce2cac348cec0a976dfd93fdebc426929ba5b2c4c89039"
+  },
+  {
+    "id": "zoom-privacy:0107",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 111",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0bd5ab6e9276b14b98f747db0f6ab0762bc28fe1524ab8776ec6dfdc753f4079",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0bd5ab6e9276b14b98f747db0f6ab0762bc28fe1524ab8776ec6dfdc753f4079"
+  },
+  {
+    "id": "zoom-privacy:0108",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 112",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "425ef8d41488bef76e1ed8f5ad534e2e6a6c0c0ac6a39d7dbecab86b97402347",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "425ef8d41488bef76e1ed8f5ad534e2e6a6c0c0ac6a39d7dbecab86b97402347"
+  },
+  {
+    "id": "zoom-privacy:0109",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 113",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0a59609492fe2cf267302aa09b9c4e64154c141b9b9fb37dc429d5030c11c7ee",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0a59609492fe2cf267302aa09b9c4e64154c141b9b9fb37dc429d5030c11c7ee"
+  },
+  {
+    "id": "zoom-privacy:0110",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 114",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "6d20654f6fb4dca985de399cdaa36407ee4d1c6e6999be342e79033a6b1b9983",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "6d20654f6fb4dca985de399cdaa36407ee4d1c6e6999be342e79033a6b1b9983"
+  },
+  {
+    "id": "zoom-privacy:0111",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 115",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "42bb39a58d1a3c7c61a28f373ba82ac8dc664907e7dcf357ad031449d0e31933",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "42bb39a58d1a3c7c61a28f373ba82ac8dc664907e7dcf357ad031449d0e31933"
+  },
+  {
+    "id": "zoom-privacy:0112",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 116",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "fd2d65e2f81a929ea5768986529249c06306c20a55c1a4a5f95a4602f50378cc",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "fd2d65e2f81a929ea5768986529249c06306c20a55c1a4a5f95a4602f50378cc"
+  },
+  {
+    "id": "zoom-privacy:0113",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 117",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "6d8af2e8017045185bc0cfefff4c2e0404c1bf9de4208c1e7d191f6206e9248f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "6d8af2e8017045185bc0cfefff4c2e0404c1bf9de4208c1e7d191f6206e9248f"
+  },
+  {
+    "id": "zoom-privacy:0114",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 118",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0f28ec0f438650ef106043ff920f5be1a559701f0a43288322236718881c52f9",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0f28ec0f438650ef106043ff920f5be1a559701f0a43288322236718881c52f9"
+  },
+  {
+    "id": "zoom-privacy:0115",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 119",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "ff35f8208799159cffa2f0fd4e997404ab0d062c061621bf168de916e5cee6d6",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "ff35f8208799159cffa2f0fd4e997404ab0d062c061621bf168de916e5cee6d6"
+  },
+  {
+    "id": "zoom-privacy:0116",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 120",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "300a24c2782efeb49aead84f8445c0a1fd69f8a267d7aa45cd7ce89dd8990659",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "300a24c2782efeb49aead84f8445c0a1fd69f8a267d7aa45cd7ce89dd8990659"
+  },
+  {
+    "id": "zoom-privacy:0117",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 121",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "421b4586ec6648bbf7164d30a6ae7d89f4fdcd59746f967e7d89d1080165abc0",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "421b4586ec6648bbf7164d30a6ae7d89f4fdcd59746f967e7d89d1080165abc0"
+  },
+  {
+    "id": "zoom-privacy:0118",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 122",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "f9aadecbda5109fe1a58a049518368f0347bf5253564d15811b4399bb50cb922",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "f9aadecbda5109fe1a58a049518368f0347bf5253564d15811b4399bb50cb922"
+  },
+  {
+    "id": "zoom-privacy:0119",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 123",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "2c98a4465622013a06765b678eac423c296e7d658cda1aef9e64f3000078499f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "2c98a4465622013a06765b678eac423c296e7d658cda1aef9e64f3000078499f"
+  },
+  {
+    "id": "zoom-privacy:0120",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 124",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "13b78b82074a2a2319fa58bb135f940786951a235b9a501b0fb69ad6c454fb48",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "13b78b82074a2a2319fa58bb135f940786951a235b9a501b0fb69ad6c454fb48"
+  },
+  {
+    "id": "zoom-privacy:0121",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 125",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "61b68033eeac3edaec6dce5d22e979d6f0111accc5b4851348014d6fa06586b9",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "61b68033eeac3edaec6dce5d22e979d6f0111accc5b4851348014d6fa06586b9"
+  },
+  {
+    "id": "zoom-privacy:0122",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 126",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "b61c2d98876ec4b63b73bbcc3c34e19db938b21f277467c9f3d774df25211ee3",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "b61c2d98876ec4b63b73bbcc3c34e19db938b21f277467c9f3d774df25211ee3"
+  },
+  {
+    "id": "zoom-privacy:0123",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 127",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "1eb542c24c221ef4228318f195f05dfcbe72395f06d86b6c3032ab5248b7d087",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "1eb542c24c221ef4228318f195f05dfcbe72395f06d86b6c3032ab5248b7d087"
+  },
+  {
+    "id": "zoom-privacy:0124",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 128",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "1002a1bf9b5e3546c0f2aa83586d7645a27c41e73983fc50d246c88f68d16685",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "1002a1bf9b5e3546c0f2aa83586d7645a27c41e73983fc50d246c88f68d16685"
+  },
+  {
+    "id": "zoom-privacy:0125",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 129",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "726de73928ad4b39e1d7162f123c16ea31e1ae7ba74cf84f97df881db1952949",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "726de73928ad4b39e1d7162f123c16ea31e1ae7ba74cf84f97df881db1952949"
+  },
+  {
+    "id": "zoom-privacy:0126",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 130",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "300b6610af6e5abd40e2582746c18ed2eb010d72be157bdcc0a969fd5e11d2d2",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "300b6610af6e5abd40e2582746c18ed2eb010d72be157bdcc0a969fd5e11d2d2"
+  },
+  {
+    "id": "zoom-privacy:0127",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 131",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "c9c61912842aaca04e3fe0e8e6af6c5e8c8b1c5104848d81daa313029f1fc9e8",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c9c61912842aaca04e3fe0e8e6af6c5e8c8b1c5104848d81daa313029f1fc9e8"
+  },
+  {
+    "id": "zoom-privacy:0128",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 132",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "a86c66dd774c8381ddc70970411896864b6176d1c487188ba31697013624f15a",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "a86c66dd774c8381ddc70970411896864b6176d1c487188ba31697013624f15a"
+  },
+  {
+    "id": "zoom-privacy:0129",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 133",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "ac4dbef8e25cb8e90ba4a519771c77d1a811fd681f1bf10c134adc2882f846dd",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "ac4dbef8e25cb8e90ba4a519771c77d1a811fd681f1bf10c134adc2882f846dd"
+  },
+  {
+    "id": "zoom-privacy:0130",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 134",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "bb9dd92984b0de97a75914108954858379c00ac75a98b42c440f2ebf039d95c0",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "bb9dd92984b0de97a75914108954858379c00ac75a98b42c440f2ebf039d95c0"
+  },
+  {
+    "id": "zoom-privacy:0131",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 135",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "7749ddfdd734b1e4047799f30d1cfc5200550de746dd9f632320c8e30ef64185",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "7749ddfdd734b1e4047799f30d1cfc5200550de746dd9f632320c8e30ef64185"
+  },
+  {
+    "id": "zoom-privacy:0132",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 136",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "89fe1a869c800f5430d3c2635fc32c530415cf94007212091b20412a4325e287",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "89fe1a869c800f5430d3c2635fc32c530415cf94007212091b20412a4325e287"
+  },
+  {
+    "id": "zoom-privacy:0133",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 137",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "cc0aed5eb223018f71d3ffbeaacee0ad4dcc76ae39467a2e2daff333327ebf0b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "cc0aed5eb223018f71d3ffbeaacee0ad4dcc76ae39467a2e2daff333327ebf0b"
+  },
+  {
+    "id": "zoom-privacy:0134",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 138",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "10d847a9109e9992318ca9a55dde170f0429b6864556dff18f23220a42a6430c",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "10d847a9109e9992318ca9a55dde170f0429b6864556dff18f23220a42a6430c"
+  },
+  {
+    "id": "zoom-privacy:0135",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 139",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "adc9f4afac5dfed7fb8a2d7cd785e384cbf2973b847341266f72fb702a00fccc",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "adc9f4afac5dfed7fb8a2d7cd785e384cbf2973b847341266f72fb702a00fccc"
+  },
+  {
+    "id": "zoom-privacy:0136",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 140",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "61aa8ea1d83371f61605c230a29e14f664be398537a4bbc23ef644268cfe4726",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "61aa8ea1d83371f61605c230a29e14f664be398537a4bbc23ef644268cfe4726"
+  },
+  {
+    "id": "zoom-privacy:0137",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 141",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "9161677eeee1dfe22d8f4a325681cff660a9bb67d3a4365c4774d4bcda35f7be",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "9161677eeee1dfe22d8f4a325681cff660a9bb67d3a4365c4774d4bcda35f7be"
+  },
+  {
+    "id": "zoom-privacy:0138",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 142",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "3f90b6f21103d620f3ad13221c27f60acf8bb84d5ae16cd697a777f70c082ed5",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "3f90b6f21103d620f3ad13221c27f60acf8bb84d5ae16cd697a777f70c082ed5"
+  },
+  {
+    "id": "zoom-privacy:0139",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 143",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "7a84048b4cc462157e4114b454c9b796ba0fd8e23d5ff8d522c3e801be6dab64",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "7a84048b4cc462157e4114b454c9b796ba0fd8e23d5ff8d522c3e801be6dab64"
+  },
+  {
+    "id": "zoom-privacy:0140",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 144",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "e52500f7844c05eaf3d9b19f34e52bcde09b99c616fe7d6b846214df2c152e96",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e52500f7844c05eaf3d9b19f34e52bcde09b99c616fe7d6b846214df2c152e96"
+  },
+  {
+    "id": "zoom-privacy:0141",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 145",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "51d2bd13edc71e9f795cb5d6901617b254125d916516cde69a381cd5d3f0ae4f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "51d2bd13edc71e9f795cb5d6901617b254125d916516cde69a381cd5d3f0ae4f"
+  },
+  {
+    "id": "zoom-privacy:0142",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 146",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "670e88047ff3913e82db9e0b021005cad39f49cda24b014c69bf2652cb5b12b8",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "670e88047ff3913e82db9e0b021005cad39f49cda24b014c69bf2652cb5b12b8"
+  },
+  {
+    "id": "zoom-privacy:0143",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 147",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "b4bb50294e84106653956c24d7addffe832b8f6d98af0dd82d559a9c80e0c602",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "b4bb50294e84106653956c24d7addffe832b8f6d98af0dd82d559a9c80e0c602"
+  },
+  {
+    "id": "zoom-privacy:0144",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 148",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "28212f6700bdac10488d11e625995c13820b752ba4dc7e09ce8c41579bb63b9f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "28212f6700bdac10488d11e625995c13820b752ba4dc7e09ce8c41579bb63b9f"
+  },
+  {
+    "id": "zoom-privacy:0145",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 149",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "3ca566cec9a8fa68bea4066ed0a23ed58d69e589ff72fba1c8ba321e4b38fb83",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "3ca566cec9a8fa68bea4066ed0a23ed58d69e589ff72fba1c8ba321e4b38fb83"
+  },
+  {
+    "id": "zoom-privacy:0146",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 150",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "1ee5e0348afd9d9c3bf4f8855954b27ed79dfd2fd375ad7b9d31333707813e9f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "1ee5e0348afd9d9c3bf4f8855954b27ed79dfd2fd375ad7b9d31333707813e9f"
+  },
+  {
+    "id": "zoom-privacy:0147",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 151",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0aca9a12c764b0c706f048b8632ec1140e66fb2a4b5953e933c786abd5e10b89",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0aca9a12c764b0c706f048b8632ec1140e66fb2a4b5953e933c786abd5e10b89"
+  },
+  {
+    "id": "zoom-privacy:0148",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 152",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "448f68e18ca90973cf54fd300d6f7c36a47dc420b5e8d29c0821771798a6db7b",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "448f68e18ca90973cf54fd300d6f7c36a47dc420b5e8d29c0821771798a6db7b"
+  },
+  {
+    "id": "zoom-privacy:0149",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 153",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "8f360cf97d8807b22a113bce2299d4739f9a3d7eed1f9626d8d3c58cb5a280fe",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "8f360cf97d8807b22a113bce2299d4739f9a3d7eed1f9626d8d3c58cb5a280fe"
+  },
+  {
+    "id": "zoom-privacy:0150",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 154",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "301b971930ec346286be277fab5e0511993500d37fc00680b6f81411982bc0e5",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "301b971930ec346286be277fab5e0511993500d37fc00680b6f81411982bc0e5"
+  },
+  {
+    "id": "zoom-privacy:0151",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 155",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "54b8dcfdffa009dd2a27be7266e207228ece77e2948f1275b360f1893d01c976",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "54b8dcfdffa009dd2a27be7266e207228ece77e2948f1275b360f1893d01c976"
+  },
+  {
+    "id": "zoom-privacy:0152",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 156",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "5c4859aad7a44dd83191d092775bb05307205be56be752e71414c0781b560ce6",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5c4859aad7a44dd83191d092775bb05307205be56be752e71414c0781b560ce6"
+  },
+  {
+    "id": "zoom-privacy:0153",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 157",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "0e74a3f6ebda49be6b2e1691bd01ead609f6edfa757f1c5fd066d62ecba9cc5f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0e74a3f6ebda49be6b2e1691bd01ead609f6edfa757f1c5fd066d62ecba9cc5f"
+  },
+  {
+    "id": "zoom-privacy:0154",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 158",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "8fa2ddeb2755d8ab3516e480d3af4f530d0f15efc9fff7f39fe8705a43269226",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "8fa2ddeb2755d8ab3516e480d3af4f530d0f15efc9fff7f39fe8705a43269226"
+  },
+  {
+    "id": "zoom-privacy:0155",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 159",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "b4c415e7967566ba4febef2fa47764928292b7ad62fdb6b733ab3ac155ca66c6",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "b4c415e7967566ba4febef2fa47764928292b7ad62fdb6b733ab3ac155ca66c6"
+  },
+  {
+    "id": "zoom-privacy:0156",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 160",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "dacdce273fb367e9d156a117b8192d52af72913c68ed97a1b9955cc4279db02f",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "dacdce273fb367e9d156a117b8192d52af72913c68ed97a1b9955cc4279db02f"
+  },
+  {
+    "id": "zoom-privacy:0157",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 161",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "3cf227e1b4e1958923813836d1acd08770a719f358dc2bab536596c6bca1fb75",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "3cf227e1b4e1958923813836d1acd08770a719f358dc2bab536596c6bca1fb75"
+  },
+  {
+    "id": "zoom-privacy:0158",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 162",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "294fc2829696acaa51065b3e89e75173a93ad98cf71712bbd0ac521b3391dc42",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "294fc2829696acaa51065b3e89e75173a93ad98cf71712bbd0ac521b3391dc42"
+  },
+  {
+    "id": "zoom-privacy:0159",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 163",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "6b2bed1d8a5bbc4ac6fe40c20cf745226148bd887bc85f617e7e27b68d52dfeb",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "6b2bed1d8a5bbc4ac6fe40c20cf745226148bd887bc85f617e7e27b68d52dfeb"
+  },
+  {
+    "id": "zoom-privacy:0160",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 164",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "3b13c65accc11d597475a61643ed77c1dd13c2182f6e45975f7725a88b076fa1",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "3b13c65accc11d597475a61643ed77c1dd13c2182f6e45975f7725a88b076fa1"
+  },
+  {
+    "id": "zoom-privacy:0161",
+    "source_id": "zoom-privacy",
+    "locator": "main/article block 165",
+    "source_sha256": "bffab6c766c6f9d702ea9246a91f721d4e7f2fb9783ae941debbbade4d11a79e",
+    "text_sha256": "ea077c9bdd060fedc200c7168521eb52fc30563f321bae1b26190afb530fa0fc",
+    "domains": [
+      "video_meeting"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "ea077c9bdd060fedc200c7168521eb52fc30563f321bae1b26190afb530fa0fc"
+  },
+  {
+    "id": "dropbox-privacy:0001",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 1",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "c9f63195909ad19665635803142c5ecf827486457acb0d89cadd786489188e8e",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c9f63195909ad19665635803142c5ecf827486457acb0d89cadd786489188e8e"
+  },
+  {
+    "id": "dropbox-privacy:0002",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 2",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "62a54e50bc07bea98d2150c5e7f67fba408bea9537f47789fdc20273a94de10a",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "62a54e50bc07bea98d2150c5e7f67fba408bea9537f47789fdc20273a94de10a"
+  },
+  {
+    "id": "dropbox-privacy:0003",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 3",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "59e495ad5103707fd7538ec755cab53b5957a5b4d5ed30a509b787faf5c9e9f0",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "59e495ad5103707fd7538ec755cab53b5957a5b4d5ed30a509b787faf5c9e9f0"
+  },
+  {
+    "id": "dropbox-privacy:0004",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 4",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "5e3c7d0ca6b8584899be0eb24ef05ec2e7581e30335ef27ed154e25acdc37593",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5e3c7d0ca6b8584899be0eb24ef05ec2e7581e30335ef27ed154e25acdc37593"
+  },
+  {
+    "id": "dropbox-privacy:0005",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 5",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "384fdf0259f2c98f87a24e813ac3060982afef2ea902f64c2a9be13c4c017876",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "384fdf0259f2c98f87a24e813ac3060982afef2ea902f64c2a9be13c4c017876"
+  },
+  {
+    "id": "dropbox-privacy:0006",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 6",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "abe27959cab3dcecfb51f24fbf57843f45b24c4f8c1c4560bc3d2fd6edf62fa1",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "abe27959cab3dcecfb51f24fbf57843f45b24c4f8c1c4560bc3d2fd6edf62fa1"
+  },
+  {
+    "id": "dropbox-privacy:0007",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 7",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "fcc0ba031c848e6b51ad587f8ecd84aaff20dbc5da340f721b36c35ce21edb32",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "fcc0ba031c848e6b51ad587f8ecd84aaff20dbc5da340f721b36c35ce21edb32"
+  },
+  {
+    "id": "dropbox-privacy:0008",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 8",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "bc69d12fc433c7e2f607d7e368acef52f0933c5972178af7744e2f864fb07f96",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "bc69d12fc433c7e2f607d7e368acef52f0933c5972178af7744e2f864fb07f96"
+  },
+  {
+    "id": "dropbox-privacy:0009",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 9",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "19f61f9784338527efa4e1cbc1a045128ea86e4a4fa697893f208b9c14f387cb",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "19f61f9784338527efa4e1cbc1a045128ea86e4a4fa697893f208b9c14f387cb"
+  },
+  {
+    "id": "dropbox-privacy:0010",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 10",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "ac3d7503cbc90fa4031d52d9252af6c4598ca0ec096657691e48553ccb08be1a",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "ac3d7503cbc90fa4031d52d9252af6c4598ca0ec096657691e48553ccb08be1a"
+  },
+  {
+    "id": "dropbox-privacy:0011",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 11",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "247355a221b04e3d9708217acc8f2f792ba77390ef1aafa994d228ba66cbfebb",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "247355a221b04e3d9708217acc8f2f792ba77390ef1aafa994d228ba66cbfebb"
+  },
+  {
+    "id": "dropbox-privacy:0012",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 12",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "9db634a7e082f9a6390aeff8a77421101039220232dcffd5095c21f0a4a6ac84",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "9db634a7e082f9a6390aeff8a77421101039220232dcffd5095c21f0a4a6ac84"
+  },
+  {
+    "id": "dropbox-privacy:0013",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 13",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "2d97e56eefc0d037e92e1164bb713448bc42eef2fdf5e0e3546a4d4d10af4536",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "2d97e56eefc0d037e92e1164bb713448bc42eef2fdf5e0e3546a4d4d10af4536"
+  },
+  {
+    "id": "dropbox-privacy:0014",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 14",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "31f32501a3d81b8065321d76be1d5e4b18ca4d5823fa77b98a130d7396f1a244",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "31f32501a3d81b8065321d76be1d5e4b18ca4d5823fa77b98a130d7396f1a244"
+  },
+  {
+    "id": "dropbox-privacy:0015",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 15",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "c5b95a01081cd3acd90755b7f1f21ae45458ea678346d9d8a464186242da7083",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c5b95a01081cd3acd90755b7f1f21ae45458ea678346d9d8a464186242da7083"
+  },
+  {
+    "id": "dropbox-privacy:0016",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 16",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "72ed011ddf13997e1058569538a0823478fad25621d86580ba464f32874e7e28",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "72ed011ddf13997e1058569538a0823478fad25621d86580ba464f32874e7e28"
+  },
+  {
+    "id": "dropbox-privacy:0017",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 17",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "444baf83bfc7f6ba8a374270d4d19bab3c828b13f0c7ac5c789ef1b656947375",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "444baf83bfc7f6ba8a374270d4d19bab3c828b13f0c7ac5c789ef1b656947375"
+  },
+  {
+    "id": "dropbox-privacy:0018",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 18",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "c9773f588ae34c222b7922af0b60b26cd4c11773fd7d92b6f9d9de4290e58f25",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c9773f588ae34c222b7922af0b60b26cd4c11773fd7d92b6f9d9de4290e58f25"
+  },
+  {
+    "id": "dropbox-privacy:0019",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 19",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "0e7d0f0530cca17a7bed3423a871ab45ea6e42af133e4830b696be84485e3576",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0e7d0f0530cca17a7bed3423a871ab45ea6e42af133e4830b696be84485e3576"
+  },
+  {
+    "id": "dropbox-privacy:0020",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 20",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "68f550d2a097b03395cb09944a813e618384ab1beaab82a295407a1a8c4b7942",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "68f550d2a097b03395cb09944a813e618384ab1beaab82a295407a1a8c4b7942"
+  },
+  {
+    "id": "dropbox-privacy:0021",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 21",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "c80a321d7aecc89863ccf7b8ab509b82cb0711f11cd4803ff47f5608b6e5727b",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c80a321d7aecc89863ccf7b8ab509b82cb0711f11cd4803ff47f5608b6e5727b"
+  },
+  {
+    "id": "dropbox-privacy:0022",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 22",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "71a0fe02d5329a6440172ae30bbc17a80033db61bfb0486e3773e1373bdf8184",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "71a0fe02d5329a6440172ae30bbc17a80033db61bfb0486e3773e1373bdf8184"
+  },
+  {
+    "id": "dropbox-privacy:0023",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 23",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "f5e262284e72064363e93e1d0e1b73f7f3ea325dd3f39ea5f3ca7b540271cc16",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "f5e262284e72064363e93e1d0e1b73f7f3ea325dd3f39ea5f3ca7b540271cc16"
+  },
+  {
+    "id": "dropbox-privacy:0024",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 24",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "67724ff3d7d8d33cfe0ac0ad7e67718f81b2a69a298d8b225ac01cc86413f371",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "67724ff3d7d8d33cfe0ac0ad7e67718f81b2a69a298d8b225ac01cc86413f371"
+  },
+  {
+    "id": "dropbox-privacy:0025",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 25",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "4e4b466f1df7e6193e1cb7c4ba91867a33b928928563015f759873bd1b734ba0",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "4e4b466f1df7e6193e1cb7c4ba91867a33b928928563015f759873bd1b734ba0"
+  },
+  {
+    "id": "dropbox-privacy:0026",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 26",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "8510a51ec1bfaea73af4e1ed93fdf04b7069e22dc031afde5d5705a000d7f44a",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "8510a51ec1bfaea73af4e1ed93fdf04b7069e22dc031afde5d5705a000d7f44a"
+  },
+  {
+    "id": "dropbox-privacy:0027",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 27",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "a164fe43851b93453435ce7880ecc8d52e90e74ddc000294b12ef9787c6226a8",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "a164fe43851b93453435ce7880ecc8d52e90e74ddc000294b12ef9787c6226a8"
+  },
+  {
+    "id": "dropbox-privacy:0028",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 28",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "38e7569895d6a7caea793c53ce7192049cf379e93c8edee78d43cc42f29f20d3",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "38e7569895d6a7caea793c53ce7192049cf379e93c8edee78d43cc42f29f20d3"
+  },
+  {
+    "id": "dropbox-privacy:0029",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 29",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "9c6cc3054a86fdedb1678f47ec9da2cbefc23584fab6abcc7546f247be4c39d0",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "9c6cc3054a86fdedb1678f47ec9da2cbefc23584fab6abcc7546f247be4c39d0"
+  },
+  {
+    "id": "dropbox-privacy:0030",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 30",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "44a30283bbc846ef88f41e5c2e32450575442df8673196333c58f360bfeef671",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "44a30283bbc846ef88f41e5c2e32450575442df8673196333c58f360bfeef671"
+  },
+  {
+    "id": "dropbox-privacy:0031",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 31",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "0fc35994f470296c52abdb49c027f1ba0f49b1c8f792f677c5712dac71d6aeb6",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "0fc35994f470296c52abdb49c027f1ba0f49b1c8f792f677c5712dac71d6aeb6"
+  },
+  {
+    "id": "dropbox-privacy:0032",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 32",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "67596fde48b0d8dc9456120e3f76195221dcbbcb974fe5dcea71980759133e0c",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "67596fde48b0d8dc9456120e3f76195221dcbbcb974fe5dcea71980759133e0c"
+  },
+  {
+    "id": "dropbox-privacy:0033",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 33",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "6f7773d69c40f5d4a09918a0d027dd10a498bc15733e94e7cacff0ec359a46a4",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "6f7773d69c40f5d4a09918a0d027dd10a498bc15733e94e7cacff0ec359a46a4"
+  },
+  {
+    "id": "dropbox-privacy:0034",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 34",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "9c6fee68bb29cb2097e19d55d80d10314a6a52aa13ab271eba5099405d8fad34",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "9c6fee68bb29cb2097e19d55d80d10314a6a52aa13ab271eba5099405d8fad34"
+  },
+  {
+    "id": "dropbox-privacy:0035",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 35",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "ce9a7cdc2b64edf9b495a46b15591b46502482595bb25130f1bfc51eeee7e470",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "ce9a7cdc2b64edf9b495a46b15591b46502482595bb25130f1bfc51eeee7e470"
+  },
+  {
+    "id": "dropbox-privacy:0036",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 37",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "be6f945f2867815cacc5127aef75a2168e96fead444e709269d2df4ffd4dfaec",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "be6f945f2867815cacc5127aef75a2168e96fead444e709269d2df4ffd4dfaec"
+  },
+  {
+    "id": "dropbox-privacy:0037",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 38",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "bfd9f632d2acdab8936473e8532ed1833e2904da1ef56419d7dfcaac1d0bec30",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "bfd9f632d2acdab8936473e8532ed1833e2904da1ef56419d7dfcaac1d0bec30"
+  },
+  {
+    "id": "dropbox-privacy:0038",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 39",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "9911973fe4d4683fce94d5c318a3703fdc5b055376ac3ea4d3bf01ef44a2b935",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "9911973fe4d4683fce94d5c318a3703fdc5b055376ac3ea4d3bf01ef44a2b935"
+  },
+  {
+    "id": "dropbox-privacy:0039",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 40",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "ef07de1eef1a4114936a75a16125829dbe56a0ab06af018279409cd9b0045209",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "ef07de1eef1a4114936a75a16125829dbe56a0ab06af018279409cd9b0045209"
+  },
+  {
+    "id": "dropbox-privacy:0040",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 41",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "cf91694a5e1019da7424399e7723ac0f43c4e7cecb0554aefa634835ea4807cf",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "cf91694a5e1019da7424399e7723ac0f43c4e7cecb0554aefa634835ea4807cf"
+  },
+  {
+    "id": "dropbox-privacy:0041",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 43",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "261d78a1753c2b7833d59ca425adcc3fd9cc916c236c1e5e0ba7502602d15b5c",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "261d78a1753c2b7833d59ca425adcc3fd9cc916c236c1e5e0ba7502602d15b5c"
+  },
+  {
+    "id": "dropbox-privacy:0042",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 44",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "32526fa74d9e0b256349b8c223c0c467f90e90597b3fbf0fd2a4c47e67e36151",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "32526fa74d9e0b256349b8c223c0c467f90e90597b3fbf0fd2a4c47e67e36151"
+  },
+  {
+    "id": "dropbox-privacy:0043",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 45",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "d6e72b4136aa628307e133dcbf5fa332d7a5880ae10c4f53aea2426162f7564d",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "d6e72b4136aa628307e133dcbf5fa332d7a5880ae10c4f53aea2426162f7564d"
+  },
+  {
+    "id": "dropbox-privacy:0044",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 46",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "1814f201629b36bdb967adb40385568b707c1d6b3b5621cbf713e4116fb185a8",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "1814f201629b36bdb967adb40385568b707c1d6b3b5621cbf713e4116fb185a8"
+  },
+  {
+    "id": "dropbox-privacy:0045",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 47",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "4914b0e8150178bc2057f8f03e67703e84f7c558a311b512d1f19dd84d201e77",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "4914b0e8150178bc2057f8f03e67703e84f7c558a311b512d1f19dd84d201e77"
+  },
+  {
+    "id": "dropbox-privacy:0046",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 48",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "c5ee03177de8302b3188a701a05bd928d842fc04c32a559b96bb5905d0d85c2b",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "c5ee03177de8302b3188a701a05bd928d842fc04c32a559b96bb5905d0d85c2b"
+  },
+  {
+    "id": "dropbox-privacy:0047",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 49",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "8022ac8b20f47973f20b03b7409e0fa447f1ca5340b54ecbb027fa747f43b0f5",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "8022ac8b20f47973f20b03b7409e0fa447f1ca5340b54ecbb027fa747f43b0f5"
+  },
+  {
+    "id": "dropbox-privacy:0048",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 50",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "89d885aaa751c09bbb1cfdc72e3e05635f96aa0a7aa925c6a03e7c8d56c8fb82",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "89d885aaa751c09bbb1cfdc72e3e05635f96aa0a7aa925c6a03e7c8d56c8fb82"
+  },
+  {
+    "id": "dropbox-privacy:0049",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 51",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "5263627338fd98b258a55dbca46fbe1f3393b2bcdb0b26e38f5115a78629421d",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "5263627338fd98b258a55dbca46fbe1f3393b2bcdb0b26e38f5115a78629421d"
+  },
+  {
+    "id": "dropbox-privacy:0050",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 52",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "f396f7f971b82dc644a2cc8fafdd767d614f7c1aa62ddf2be97bff2305f5567d",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "f396f7f971b82dc644a2cc8fafdd767d614f7c1aa62ddf2be97bff2305f5567d"
+  },
+  {
+    "id": "dropbox-privacy:0051",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 53",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "98ef75d5c8bacb1c90ec6164f845d66102dd5c48557187e408b2ee79a36f08c3",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "98ef75d5c8bacb1c90ec6164f845d66102dd5c48557187e408b2ee79a36f08c3"
+  },
+  {
+    "id": "dropbox-privacy:0052",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 54",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "8a7d681cb221b4ade0c200fc34323c94ca9e1b55086eed464fbd7fbeae4d2808",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "8a7d681cb221b4ade0c200fc34323c94ca9e1b55086eed464fbd7fbeae4d2808"
+  },
+  {
+    "id": "dropbox-privacy:0053",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 56",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "e8f21178f5ae55a9dff3e919be20ca8d2490e1a740f2a6a15b5e94cf63b71b18",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e8f21178f5ae55a9dff3e919be20ca8d2490e1a740f2a6a15b5e94cf63b71b18"
+  },
+  {
+    "id": "dropbox-privacy:0054",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 57",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "91a6379f55b9ad5d0b8e6cdae84b5ac21be000dbfc225cae1e87c6b355e9ef48",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "91a6379f55b9ad5d0b8e6cdae84b5ac21be000dbfc225cae1e87c6b355e9ef48"
+  },
+  {
+    "id": "dropbox-privacy:0055",
+    "source_id": "dropbox-privacy",
+    "locator": "main/article block 59",
+    "source_sha256": "4cfdeb19f694153b938d3d03956186ed99063e9d0266b1c35a9ba4520faedd70",
+    "text_sha256": "e9d4862d67397aee5f82f763a822ba1faf85703d5a6c16d4a2daf8db56a20e71",
+    "domains": [
+      "cloud_storage"
+    ],
+    "document_type": "vendor_policy",
+    "evidence_group": "e9d4862d67397aee5f82f763a822ba1faf85703d5a6c16d4a2daf8db56a20e71"
+  }
+]

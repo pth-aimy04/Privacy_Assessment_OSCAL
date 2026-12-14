@@ -1,0 +1,34 @@
+{
+  "captured_utc": "2026-12-14T14:40:55.782753+00:00",
+  "python": "3.13.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "code_sha256": {
+    "src/dt102/__init__.py": "6124019923261065f81079fdcca4bd025c4f6760ca37791ba4ce0ab7ceb32b1e",
+    "src/dt102/baselines.py": "bd45d29fb0f7c8d52caab8e4653ce45ed217627d666fa74c3b050219dc035a12",
+    "src/dt102/calibration.py": "0d9483b5665acad9cd539609f4034687730433b947a130fb41d2914b8bd54c81",
+    "src/dt102/catalog.py": "0143b0cecc2c3655a4497a05cbe3c6657c14a7363dcc8ca2056ff29970b6beb8",
+    "src/dt102/dataset.py": "64c197e34463dfcf0c1c8db08f6cff14182dbd679f9af4e38d56a4031b86089d",
+    "src/dt102/evaluation.py": "6869ca09e02dfb1ac2f5b89dff2c24ff352d17134e35247176e343ac2ec30888",
+    "src/dt102/experiments.py": "d347f315ac7bc078aa2b383601eaef74cd342e535210c90d9c137f72198858cb",
+    "src/dt102/io.py": "7cc59650454f127ca899d2cb7b5a51cf03a824b56d445a584d1b6313a994b9ba",
+    "src/dt102/models.py": "63aa1a2bc81a3ad193b1436c3b36c98cc9afa0469617871c57180b69b5ef1559",
+    "src/dt102/pia_evidence.py": "62e804ed723de21752a599f8770a72e9ee7cc7dbc5d3009ae61bf5fbab352c21",
+    "src/dt102/policy_data.py": "dca757ee79ee262a41e1a284a79f70a534e18487178b0e1fb995fc0768ad68a1",
+    "src/dt102/policy_experiments.py": "b5f00745cce0b81a833a39516dbc954c8a9a5b59d585def144b96ae6081a0b3c",
+    "src/dt102/policy_report.py": "23f6756092ab919c81f583b2bc28713d8ebe0d62b20aa5fa32a3e3b9bbfb0eaf",
+    "src/dt102/reporting.py": "46bdeff085d870fbf6f5a410bdcb3ce6a685de3797fec7db75f2523a156cc9e7",
+    "src/dt102/traceability.py": "2bd4560595fe2e5319c1d6251f7b839804c48c4d9440c70e49590351f643650b",
+    "scripts/dt102.py": "fce4e45ad872003bbf10c6d9b40d7803695c50843ba8fc9e55acf36c0447176c"
+  },
+  "dependency_lock_sha256": "899eb5bcdfc8e4810afb5171358f485a985c7b168fc814062bb6205a39df9404",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.3.3",
+    "joblib": "1.6.0",
+    "psutil": "7.2.2"
+  },
+  "cpu_logical": 4,
+  "physical_memory_bytes": 17072308224
+}

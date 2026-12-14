@@ -1,0 +1,59 @@
+{
+  "verified_utc": "2026-12-14T15:09:43.603993+00:00",
+  "review": "Author review with executable integrity/regression checks; no independent reviewer claimed",
+  "tests": {
+    "full_suite_before_last_PIA_guard_changes": {
+      "passed": 66,
+      "command": "python -m pytest -q"
+    },
+    "targeted_after_last_PIA_guard_changes": {
+      "passed": 9,
+      "command": "python -m pytest tests/test_pia_evidence.py tests/test_policy_followup.py -q"
+    }
+  },
+  "pip_check": "No broken requirements found",
+  "new_real_model_bundles": 30,
+  "total_bundles": 120,
+  "synthetic_experimental_records": 0,
+  "same_prepared_record_and_split_hashes_as_v1": true,
+  "followup_source_snapshot_hashes_verified": true,
+  "dependency_lock_matches_followup_capture": true,
+  "frozen_threshold_sensitivity_rows": 192,
+  "paired_primary_comparisons": 12,
+  "error_review_queue_items": 140,
+  "qualitative_analyst_hypotheses": 8,
+  "public_PIA_documents_downloaded": 4,
+  "PIA_extracted_units": 286,
+  "PIA_unique_text_groups": 277,
+  "PIA_independently_reviewed": 0,
+  "PIA_candidate_chains": 6,
+  "PIA_raw_snapshot_reextraction": "passed",
+  "PIA_unavailable_registered_sources": 2,
+  "new_presentation_figures": 0,
+  "new_presentation_tables": 0,
+  "code_sha256": {
+    "src/dt102/policy_experiments.py": "b5f00745cce0b81a833a39516dbc954c8a9a5b59d585def144b96ae6081a0b3c",
+    "src/dt102/pia_evidence.py": "5c465bd93f5f2a9f8af63d059120e1a2304f09a4ea50ce4b029b1a00ca29a9b4",
+    "src/dt102/policy_followup.py": "5ff95c58b0abc051015bef67c5ae71826c7f45c926616ff17c1e7e83ca906006",
+    "scripts/dt102.py": "bbf0de922101d26a64406b9020070da293d78039539433fd9982eca7952bc3cd",
+    "requirements.lock.txt": "899eb5bcdfc8e4810afb5171358f485a985c7b168fc814062bb6205a39df9404"
+  },
+  "artifact_sha256": {
+    "docs/implementation/followup-20261214/environment.json": "4c10b46e339e114b4da1536927fa40a70ce4ccd50559ab98d53ed8a573cc4375",
+    "docs/implementation/followup-20261214/followup-audit.json": "cbcf89cd002c723e714f558051d0388d234ab96b3aa4ebe95b1c34c64de16e9a",
+    "docs/implementation/followup-20261214/manifest.json": "bac80592009c6319fed3fd1bb148410f219109e7b11b121dfb0885a7e2044854",
+    "docs/implementation/followup-20261214/qualitative-error-notes.json": "dc2b3c166b7ae8d85a2f28a220d9c6c16a3257aed3934e9e3c9d46772cba1695",
+    "data/evidence/pia-v1/candidate_chains.json": "172e1b2a414f21c18c75590e7fdb381bdedbec44dc2fe387340d9ddc56c79e7e",
+    "data/evidence/pia-v1/collection_manifest.json": "5ae44ffdbe4d5ff86f6dc06a56311acee65515fb66216c149a81a6117f88c0fe",
+    "data/evidence/pia-v1/evidence_index.json": "c2c3251fd862b16e7eeb0dd5f57fe9850bb75fb1dbbe81bc79577034c6eacc95",
+    "data/evidence/pia-v1/unavailable_sources.json": "88f8ce9f284a99085a8cc9163fbae9635acedbb4de996c9d40d36c2b7de7f3b1"
+  },
+  "remaining": [
+    "Independent PIA annotation/adjudication",
+    "Expert threat/control/traceability evaluation",
+    "Usability with real participants",
+    "Complete source/parent ownership audit",
+    "Encoder and reviewed cross-corpus transfer",
+    "Literature synthesis and final report"
+  ]
+}

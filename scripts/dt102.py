@@ -45,9 +45,54 @@ def main(argv=None):
     p = sub.add_parser("policy-eda", help="Real-corpus label distribution, cooccurrence and quality audit")
     p.add_argument("--prepared", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("collect-pia", help="Collect versioned public PIA evidence; no risk labels are generated")
+    p.add_argument("--registry", type=Path, default=Path("configs/pia_sources.json"))
+    p.add_argument("--raw-output", type=Path, required=True)
+    p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("prepare-pia-review", help="Blank worksheets for two independent human reviewers")
+    p.add_argument("--collection", type=Path, required=True)
+    p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("evaluate-pia-reviews", help="Reject blank/nonindependent review; compute agreement when supplied")
+    p.add_argument("--collection", type=Path, required=True)
+    p.add_argument("--reviewer-a", type=Path, required=True)
+    p.add_argument("--reviewer-b", type=Path, required=True)
+    p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("build-pia-candidates", help="Source-anchored proposals; never validated risk/control labels")
+    p.add_argument("--collection", type=Path, required=True)
+    p.add_argument("--proposals", type=Path, default=Path("configs/pia_candidate_proposals.json"))
+    p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("audit-policy-followup", help="Audit frozen real-data capacity follow-up; no figures or test tuning")
+    p.add_argument("--reference", type=Path, required=True)
+    p.add_argument("--followup", type=Path, required=True)
+    p.add_argument("--output", type=Path, required=True)
+    p = sub.add_parser("verify-pia", help="Verify provenance and re-extract original public snapshots")
+    p.add_argument("--collection", type=Path, required=True)
+    p.add_argument("--raw-directory", type=Path, required=True)
     args = parser.parse_args(argv)
     try:
-        if args.command == "policy-eda":
+        if args.command == "verify-pia":
+            from dt102.pia_evidence import verify_pia_collection
+            result = verify_pia_collection(args.collection,args.raw_directory)
+        elif args.command == "audit-policy-followup":
+            from dt102.policy_followup import audit_policy_followup
+            result = audit_policy_followup(args.reference,args.followup,args.output)
+        elif args.command == "build-pia-candidates":
+            from dt102.pia_evidence import build_pia_candidates
+            from dt102.catalog import CATALOG_SHA256
+            result = build_pia_candidates(args.collection,args.proposals,Path('data/knowledge/oscal/catalog.json'),CATALOG_SHA256,args.output)
+        elif args.command == "collect-pia":
+            from dt102.pia_evidence import collect_pia_evidence
+            result = collect_pia_evidence(args.registry,args.raw_output,args.output)
+            if not result['completed']:
+                print(json.dumps(result['failed_sources']),file=sys.stderr)
+                return 2
+        elif args.command == "prepare-pia-review":
+            from dt102.pia_evidence import prepare_pia_review
+            result = prepare_pia_review(args.collection,args.output)
+        elif args.command == "evaluate-pia-reviews":
+            from dt102.pia_evidence import evaluate_pia_reviews
+            result = evaluate_pia_reviews(args.collection,args.reviewer_a,args.reviewer_b,args.output)
+        elif args.command == "policy-eda":
             from dt102.policy_report import build_policy_eda
             result = build_policy_eda(args.prepared,args.output)
         elif args.command == "download-policies":

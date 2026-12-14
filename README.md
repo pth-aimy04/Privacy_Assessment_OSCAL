@@ -86,6 +86,9 @@ OSCAL không là tập nhãn huấn luyện. Native benchmark chưa chứng minh
 
 ## Tài liệu
 
+- [Tiến độ khắc phục phần thiếu trước khi làm hình/bảng](docs/research_completion.md).
+- [Đối chứng capacity và audit bổ sung](docs/capacity_followup_protocol.md), [corpus PIA thực](docs/pia_evidence_protocol.md), [codebook review](docs/pia_review_codebook.md).
+
 - [Nguồn dữ liệu thật](docs/real_data_sources_2026-12-14.md), [kế hoạch](docs/superpowers/plans/2026-12-14-real-data-research-plan.md).
 - [Protocol native và giới hạn](docs/native_policy_protocol.md), [tiến độ native](docs/implementation/native-policy-progress.md).
 - [Kết quả thật và giới hạn diễn giải](docs/native_policy_results.md), [bảng/hình tổng hợp](reports/real-policies-v1/README.md).

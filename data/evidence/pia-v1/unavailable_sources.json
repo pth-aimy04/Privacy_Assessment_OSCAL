@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-12-14T15:04:59.085940+00:00",
+  "attempts": [
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/February-2025-M365-PIA.pdf",
+      "downloader_result": "HTTP 404"
+    },
+    {
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Microsoft-365-PIA.pdf",
+      "downloader_result": "HTTP 404"
+    },
+    {
+      "url": "https://www.dol.gov/agencies/oasam/centers-offices/ocio/privacy/oasam/dolcs",
+      "downloader_result": "HTTP 403"
+    },
+    {
+      "url": "https://www.sec.gov/files/pia-m365.pdf",
+      "downloader_result": "HTTP 403"
+    },
+    {
+      "url": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=153607901",
+      "downloader_result": "Timeout"
+    }
+  ],
+  "note": "Actual prior downloader attempts; recorded time is ledger creation, not request time. Web-tool text availability does not imply downloaded raw snapshot."
+}

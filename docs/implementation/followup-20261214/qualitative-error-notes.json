@@ -1,0 +1,107 @@
+{
+  "kind": "qualitative_error_analyst_hypotheses",
+  "author_role": "AI research assistant; not an independent human annotator",
+  "selection": "First queue item within each corpus/context-or-wide/FP-or-FN cell, from the seed42 frozen-error queue",
+  "annotation_changes": 0,
+  "notes": [
+    {
+      "id": "mapp:4_com.moviestarplanet.msp2:13",
+      "variant": "context",
+      "error_type": "FP",
+      "text_sha256": "5a2fe9719a16249722071d1a1e919f8f1d2d97de5993af37bab0760025838bc2",
+      "published_reference_labels": [
+        "First Party"
+      ],
+      "analyst_hypothesis": "Analytics language may resemble third-party processing even though the native reference here is First Party only. Vendor involvement is not explicit in this segment.",
+      "causal_validation": null,
+      "independent_review": null
+    },
+    {
+      "id": "mapp:70_com.todoist:1",
+      "variant": "context",
+      "error_type": "FN",
+      "text_sha256": "56481539fb17f8e3f89290f7df3c0f26eb886ddd34b3f150dcae94d87f345c1c",
+      "published_reference_labels": [
+        "First Party",
+        "Third Party"
+      ],
+      "analyst_hypothesis": "The source denies external sharing but carries a Third Party annotation. The target is a policy category, not proof that sharing occurs. Negation and navigation contamination may affect prediction.",
+      "causal_validation": null,
+      "independent_review": null
+    },
+    {
+      "id": "mapp:9_com.google.android.apps.youtube.kids:79",
+      "variant": "segment_wide",
+      "error_type": "FP",
+      "text_sha256": "4b69d2affb359810451998c9dc87252a94d3bacacc46a9524ba3a30af859cf0b",
+      "published_reference_labels": [
+        "First Party"
+      ],
+      "analyst_hypothesis": "Disclosure language is present but the native reference is First Party only. Category consolidation/scope may contribute; do not relabel from lexical intuition.",
+      "causal_validation": null,
+      "independent_review": null
+    },
+    {
+      "id": "mapp:37_net.peakgames.toonblast:35",
+      "variant": "segment_wide",
+      "error_type": "FN",
+      "text_sha256": "7a70f6f061f2775432ced5103d804c30bf50bae52c0ee36f71956b770a90856c",
+      "published_reference_labels": [
+        "First Party",
+        "Third Party"
+      ],
+      "analyst_hypothesis": "An explicit third-party collection statement appears in a long technologies/advertising paragraph. Length, feature dilution and the locked operating point are hypotheses, not measured causes.",
+      "causal_validation": null,
+      "independent_review": null
+    },
+    {
+      "id": "opp115:940_internetbrands.com:29",
+      "variant": "context",
+      "error_type": "FP",
+      "text_sha256": "88ef37a76cb41e32852af4e68e2bf04e7ebc45281adc1844d26fe344d929899d",
+      "published_reference_labels": [
+        "First Party Collection/Use"
+      ],
+      "analyst_hypothesis": "The segment describes internal purposes; surrounding partner language may contaminate the category decision. A targeted context perturbation would be needed to test that mechanism.",
+      "causal_validation": null,
+      "independent_review": null
+    },
+    {
+      "id": "opp115:1713_latinpost.com:19",
+      "variant": "context",
+      "error_type": "FN",
+      "text_sha256": "30f63a3c324acf440fd3ddab7312147992569f5ef66a7b5aa4e705c232996c19",
+      "published_reference_labels": [
+        "First Party Collection/Use",
+        "Third Party Sharing/Collection"
+      ],
+      "analyst_hypothesis": "The annotated sharing category is not explicit in this isolated account-administration clause; broader context or annotation granularity may explain the mismatch.",
+      "causal_validation": null,
+      "independent_review": null
+    },
+    {
+      "id": "opp115:883_ted.com:17",
+      "variant": "segment_wide",
+      "error_type": "FP",
+      "text_sha256": "6bec5607df078a58c330c3e2769919197e941b5b47832b5b8358c5d19ecb76a5",
+      "published_reference_labels": [
+        "First Party Collection/Use"
+      ],
+      "analyst_hypothesis": "Legal enforcement wording may correlate with third-party sharing in training, although this segment is annotated First Party. The segment-only model cannot directly use the nearby third-party clause.",
+      "causal_validation": null,
+      "independent_review": null
+    },
+    {
+      "id": "opp115:1106_allstate.com:7",
+      "variant": "segment_wide",
+      "error_type": "FN",
+      "text_sha256": "2e4e4ff2842eec1e1e1ffb516e709fe8c2a0c9da761c522aa17b7410f883733e",
+      "published_reference_labels": [
+        "Third Party Sharing/Collection"
+      ],
+      "analyst_hypothesis": "Business partners and analytics describe the annotated third-party practice without the exact third-party phrase; lexical generalization or the threshold may contribute.",
+      "causal_validation": null,
+      "independent_review": null
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "kind": "real_policy_experiment",
+  "completed": true,
+  "synthetic_records": 0,
+  "config": {
+    "corpora": [
+      "mapp",
+      "opp115"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "variants": [
+      "segment_wide"
+    ],
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "tuning_folds": 3,
+    "split_seed": 42,
+    "C_grid": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "max_features": 12000,
+    "costs": {
+      "fn": 5,
+      "fp": 1
+    },
+    "analysis_status": "exploratory_after_v1",
+    "reference_run": "real-policies-20261214-v1"
+  },
+  "config_sha256": "7ba5b86eb1e0a0847c6b72e6391aaa317a4faa214450e35e24ae6caad2041b0b",
+  "prepared_manifest_sha256": "f6dec065c430391f3c4f9e9afb822ed7dca476faeec00b75f245eb7d4ebb5db9",
+  "records_sha256": "405a49750f705bf2be74a6cde6b98859c4bc3563a795a6cc7a5a0a7879fb83b1",
+  "sources": [
+    {
+      "url": "https://www.usableprivacy.org/static/data/MAPP_Corpus.zip",
+      "version": "v1.0 / 2022-08-31",
+      "sha256": "0b512e200a04dc26b234e2dbc612c05b8d53558f2e00cbf29385dc0f41b8a0fa",
+      "citation": "Arora et al., LREC 2022, A Tale of Two Regulatory Regimes",
+      "corpus": "mapp",
+      "archive_path": "data\\raw\\external\\2026-12-14\\MAPP_Corpus.zip",
+      "archive_sha256": "0b512e200a04dc26b234e2dbc612c05b8d53558f2e00cbf29385dc0f41b8a0fa",
+      "readme_sha256": "bf242058816cde53ab4a689e995900e85956785a6f7f43fa4de81ae02b0d1dda",
+      "readme_member": "MAPP_Corpus/readme.txt",
+      "rights": "Research/teaching/scholarship; attribution/noncommercial conditions in original readme; raw not redistributed",
+      "documents": 64,
+      "records": 3976,
+      "labels": [
+        "First Party",
+        "Third Party"
+      ],
+      "label_counts": {
+        "First Party": 1202,
+        "Third Party": 544
+      },
+      "annotation_scheme": "Original English consolidation; exhaustive per-segment category lists, [] = no annotated practice in this two-label taxonomy",
+      "excluded_language": "German; not translated or included in English experiment"
+    },
+    {
+      "url": "https://www.usableprivacy.org/static/data/OPP-115_v1_0.zip",
+      "version": "v1.0 / 2016-07-10",
+      "sha256": "305ccb1dddaaab5e12f49decf8b132844eb7fd31fce284650d77213e5d3e37e2",
+      "citation": "Wilson et al., ACL 2016, The Creation and Analysis of a Website Privacy Policy Corpus",
+      "corpus": "opp115",
+      "archive_path": "data\\raw\\external\\2026-12-14\\OPP-115_v1_0.zip",
+      "archive_sha256": "305ccb1dddaaab5e12f49decf8b132844eb7fd31fce284650d77213e5d3e37e2",
+      "readme_sha256": "535b906b9babc0032668064ded538bbc70bca7ce8c9fe637e6119894c4a40379",
+      "readme_member": "OPP-115/readme.txt",
+      "rights": "Research/teaching/scholarship; attribution/noncommercial conditions in original readme; raw not redistributed",
+      "documents": 115,
+      "records": 3792,
+      "labels": [
+        "First Party Collection/Use",
+        "Third Party Sharing/Collection",
+        "User Choice/Control",
+        "User Access, Edit and Deletion",
+        "Data Retention",
+        "Data Security",
+        "Policy Change",
+        "Do Not Track",
+        "International and Specific Audiences",
+        "Other"
+      ],
+      "label_counts": {
+        "Other": 1762,
+        "Policy Change": 192,
+        "First Party Collection/Use": 1521,
+        "Data Retention": 156,
+        "International and Specific Audiences": 353,
+        "Third Party Sharing/Collection": 1186,
+        "User Choice/Control": 632,
+        "User Access, Edit and Deletion": 231,
+        "Data Security": 375,
+        "Do Not Track": 32
+      },
+      "annotation_scheme": "Union of native categories in published threshold-0.5-overlap-similarity consolidation; includes singleton practices, not majority-vote labels",
+      "span_task": "Not performed; known span-index errors do not become invented extraction labels"
+    }
+  ],
+  "group_audit": {
+    "documents": 179,
+    "groups": 174,
+    "grouping": "source host + policy URL + exact/near full-document text; corporate parents not verified",
+    "near_document_threshold": 0.95,
+    "near_document_pairs": [
+      [
+        "opp115:1164_acbj.com",
+        "opp115:144_style.com",
+        0.990161003160166
+      ],
+      [
+        "opp115:133_fortune.com",
+        "opp115:320_timeinc.com",
+        0.996391596480334
+      ],
+      [
+        "opp115:1618_sltrib.com",
+        "opp115:1683_dailynews.com",
+        0.9996378554044335
+      ]
+    ],
+    "cross_group_duplicate_texts_removed": 11,
+    "cross_group_duplicate_records_removed": 32,
+    "remaining_records": 7736
+  },
+  "splits_sha256": "0e13d68d0204bdb8361dcf0db07256d32b359b8a9552bb75168a8be61d822cb8",
+  "created_utc": "2026-12-14T14:40:55.494914+00:00",
+  "group_claim": "source host/document, not audited corporate parent",
+  "pending": [
+    "DT102-specific PIA corpus human review",
+    "expert control relevance",
+    "usability",
+    "unseen corporate-parent mapping",
+    "encoder comparison"
+  ]
+}

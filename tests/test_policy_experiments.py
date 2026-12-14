@@ -66,3 +66,17 @@ def test_synthetic_or_scenario_cannot_enter_policy_run(tmp_path):
     write_json(p / 'records.json', [{'synthetic': True, 'priority_review': 1}])
     with pytest.raises(ValueError, match='real'):
         run_policy_experiments(p, {}, tmp_path / 'result')
+
+
+def test_capacity_control_respects_budget_and_uses_only_segment(real_records):
+    from dt102.policy_experiments import _features, _frame
+    from sklearn.feature_extraction.text import TfidfVectorizer
+    rows = _frame(real_records[:80])
+    control = _features({'variant':'segment_wide', 'max_features':75})
+    x = control.fit_transform(rows)
+    assert x.shape[1] <= 150
+    assert len(control.transformers_) == 2  # segment + automatic remainder
+    changed = rows.copy()
+    changed['surrounding'] = 'THIS CONTEXT MUST NOT BECOME A FEATURE'
+    assert (control.transform(rows) != control.transform(changed)).nnz == 0
+    assert isinstance(control.named_transformers_['segment'], TfidfVectorizer)

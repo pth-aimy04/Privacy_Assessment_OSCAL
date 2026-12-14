@@ -1,19 +1,16 @@
-# Giới hạn và phần chưa hoàn tất
+# Giới hạn hiện tại
 
-**Cập nhật 14/12/2026:** đã có baseline thật trên native MAPP EN/OPP-115 (90 bundles), xem [kết quả](native_policy_results.md) và [protocol](native_policy_protocol.md). Nội dung bên dưới mô tả giới hạn giai đoạn scenario cũ; các dòng “chưa chạy OPP/MAPP/chưa có model nghiên cứu” đã được thay thế bởi kết quả native. Corpus PIA riêng, expert controls, residual risk và usability vẫn chưa có bằng chứng độc lập. Model hiện dự đoán nhãn practice, không dự đoán harm/risk.
+Cập nhật 14/12/2026: đã chạy 90 bundles native MAPP EN/OPP-115 và 30 bundles segment_wide trên 7.736 đoạn thật. Không dùng giả lập trong thực nghiệm. Xem [protocol native](native_policy_protocol.md), [đối chứng bổ sung](capacity_followup_protocol.md) và [corpus PIA](pia_evidence_protocol.md).
 
-## Có thể xác minh bằng mã
+- Dự đoán annotation category, chưa dự đoán xác suất tổn hại/sự cố/vi phạm. Corpus lịch sử chưa đại diện WFH năm 2026. Paper gốc là survey, raw participant data không công khai.
+- Bốn tài liệu tải được có 286 đơn vị trích xuất, 277 text groups chưa review. Hai nguồn agency trong registry chưa tải được. Đây là convenience collection nhỏ, chưa có nhãn rủi ro hoặc đủ provider groups để huấn luyện/test PIA classifier.
+- Sáu evidence-flow-threat-control-guidance chains là đề xuất có nguồn, chưa được chuyên gia xác nhận. Hash/locator/control-ID đúng chưa chứng minh relevance, triển khai hoặc hiệu lực. Residual risk, validated coverage và usability chưa đo.
+- Chưa có hai bộ nhãn độc lập, adjudication hoặc người tham gia usability. Workpack trống/code agreement chỉ chuẩn bị phương pháp; không tự tạo reviewer, kappa hoặc SUS.
+- Grouping theo source host/document và lexical similarity, chưa audit corporate-parent ownership, toàn bộ semantic duplicates hoặc annotation noise. Không khẳng định dữ liệu sạch tuyệt đối.
+- segment_wide cân bằng maximum feature budget với context, chưa cân bằng mọi khác biệt capacity. Context không thắng nhất quán. Chưa chạy encoder/PrivBERT, class-weight ablation hoặc external transfer có taxonomy crosswalk độc lập.
+- r* chọn trong development, khóa trước test. Sensitivity thay chi phí đánh giá, giữ nguyên r*. Chi phí FN/FP chưa đo tại tổ chức.
+- Ba seeds chủ yếu kiểm tra repeatability mô hình tuyến tính. Bootstrap source groups không refit; CI exploratory chưa điều chỉnh multiple comparisons. Follow-up thiết kế sau khi xem v1 cần holdout mới nếu muốn kết luận xác nhận.
+- Source slices chưa là demographic fairness; không suy protected attributes từ policy.
+- Runtime/RSS sau fit chưa là benchmark phần cứng chuẩn hóa hoặc peak RAM. Đã kiểm tra Windows/Python 3.13.2, chưa chứng minh đa nền tảng. Nếu thêm encoder cần audit contamination.
 
-Không còn UI; dữ liệu/quy tắc legacy được lưu ngoài project; OSCAL khóa checksum; pipeline có guard annotation/synthetic, group splits, train-only transforms, calibration, ngưỡng riêng, test read-only, run IDs, metrics, log và hình tĩnh.
-
-## Chưa có bằng chứng thực nghiệm khoa học
-
-- Chưa có pilot được người chấm độc lập, nên chưa có model huấn luyện từ dữ liệu nghiên cứu hoặc hiệu năng có thể đưa vào báo cáo kết luận.
-- Smoke fixture intentionally easy và có quan hệ template-label; điểm cao chỉ xác nhận plumbing. Không dùng nó làm bộ dữ liệu đóng góp, prevalence hoặc bằng chứng mô hình tốt.
-- Mô hình hiện là các baseline tuyến tính và biến thể context; chưa có novelty về neural architecture, encoder/multitask hoặc threat prediction học máy.
-- Chưa chạy PrivacyGLUE/OPP-115/MAPP, leave-one-domain-out, paired significance, cost sensitivity, perturbation/split stability, hoặc đánh giá công bằng nhân khẩu học.
-- Candidate controls và hướng dẫn vẫn cần chuyên gia; traceability là cấu trúc, chưa phải explanation faithfulness. Chưa có validated control coverage, residual risk, usability.
-- Auto dedup dùng nội dung/quan hệ và tương đồng lexical; không bảo đảm loại hết nhiễu hoặc semantic duplicate. Nguồn ít provider có thể không phù hợp 5-way split.
-- Có thể tồn tại contamination ở pretrained encoder nếu thêm sau này. Bộ lock môi trường hiện kiểm tra trên Windows/Python 3.13.2; chưa chứng minh đa nền tảng.
-
-Các điểm trên là phần nghiên cứu cần tiếp tục sau khi có dữ liệu. Không báo Task 3–6 hoàn tất về mặt nghiên cứu chỉ vì test phần mềm đạt.
+Những phần cần bằng chứng mới/người đánh giá thật chưa thể đánh dấu hoàn tất bằng unit tests. Tạm hoãn biểu đồ/bảng trình bày theo yêu cầu mới; giữ nguyên các hình cũ và tập trung dữ liệu, thực nghiệm, kiểm tra và protocol.

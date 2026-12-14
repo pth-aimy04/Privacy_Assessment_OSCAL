@@ -1,6 +1,6 @@
 # Kế hoạch nghiên cứu DT102 chỉ dùng dữ liệu thật
 
-**Ngày:** 14/12/2026. **Trạng thái:** kế hoạch cập nhật sau audit nguồn; chưa triển khai importer, huấn luyện hoặc push Git trong lượt này.
+**Ngày:** 14/12/2026. **Trạng thái hiện tại:** đã có importer/native training và Git; 90 bundles v1 + 30 đối chứng segment_wide, cùng collection PIA bốn tài liệu chưa review. Xem [tiến độ cập nhật](../../research_completion.md). Các câu trạng thái “chưa triển khai” bên dưới là kế hoạch lịch sử, không phản ánh tiến độ hiện tại.
 
 **Mục tiêu:** phát triển mô hình nhận diện thực hành xử lý dữ liệu từ văn bản thật, hỗ trợ hồ sơ PIA cho video meeting, BYOD và cloud storage; đánh giá công bằng, hiệu chuẩn và truy vết. Bài WFH gốc là nền tảng vấn đề; không có classifier để chạy lại và raw survey không công khai.
 

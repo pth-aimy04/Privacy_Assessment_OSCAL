@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import platform
+import shutil
 import time
 import joblib
 import numpy as np
@@ -80,6 +81,8 @@ def _frame(records):
 
 def _features(config):
     opts = dict(ngram_range=(1, 2), sublinear_tf=True, max_features=config.get('max_features', 12000))
+    if config['variant'] == 'segment_wide':
+        opts['max_features'] *= 2
     transforms = [('segment', TfidfVectorizer(**opts), 'segment')]
     if config['variant'] == 'context':
         transforms.append(('surrounding', TfidfVectorizer(**opts), 'surrounding'))
@@ -111,7 +114,7 @@ def fit_policy_bundle(fit_records, calibration_records, threshold_records, confi
     for part in (fit_records, calibration_records, threshold_records):
         _require_real(part, corpus)
     _disjoint({'fit': fit_records, 'calibration': calibration_records, 'threshold': threshold_records})
-    if config['variant'] not in ('prior', 'segment', 'context'):
+    if config['variant'] not in ('prior', 'segment', 'context', 'segment_wide'):
         raise ValueError('Unregistered native model variant')
     native = MAPP_LABELS if corpus == 'mapp' else OPP_LABELS
     if not config['labels'] or any(label not in native for label in config['labels']):
@@ -161,6 +164,8 @@ def fit_policy_bundle(fit_records, calibration_records, threshold_records, confi
     output.mkdir(parents=True)
     joblib.dump({'transform': transform, 'classifiers': classifiers, 'calibrators': calibrators}, output / 'model.joblib')
     metadata = {'kind': 'locked_real_policy_bundle', 'config': config, 'labels': labels, 'heads': heads,
+                'actual_feature_count': int(x_fit.shape[1]),
+                'feature_budget': 1 if transform is None else config['max_features'] * (2 if config['variant'] in ('context', 'segment_wide') else 1),
                 'development_hashes': {'fit': fingerprint(fit_records), 'calibration': fingerprint(calibration_records), 'threshold': fingerprint(threshold_records)},
                 'development_keys': _keys(fit_records + calibration_records + threshold_records),
                 'tuning_mean_log_loss': {c: [float(np.mean(v)) if v else None for v in values] for c, values in tune_scores.items()},
@@ -231,7 +236,7 @@ def run_policy_experiments(prepared, config, output):
     corpora = config.get('corpora', ['mapp', 'opp115'])
     if not corpora or any(c not in ('mapp','opp115') for c in corpora):
         raise ValueError('Only registered native corpora allowed')
-    if set(config['variants']) - {'prior', 'segment', 'context'}:
+    if set(config['variants']) - {'prior', 'segment', 'context', 'segment_wide'}:
         raise ValueError('Unknown variant')
     # Complete all role planning and configuration locking before starting the test matrix.
     splits = {c: make_policy_folds([r for r in records if r['corpus']==c], config['outer_folds'], config['inner_folds'], config['split_seed']) for c in corpora}
@@ -243,6 +248,23 @@ def run_policy_experiments(prepared, config, output):
                 'created_utc': datetime.now(timezone.utc).isoformat(), 'group_claim': 'source host/document, not audited corporate parent',
                 'pending': ['DT102-specific PIA corpus human review', 'expert control relevance', 'usability', 'unseen corporate-parent mapping', 'encoder comparison']}
     write_json(output / 'manifest.json', manifest); write_json(output / 'splits.json', splits)
+    # Capture the executing sources for every new run, rather than relying on a manual handoff.
+    root = Path(__file__).resolve().parents[2]
+    code_files = sorted((root/'src/dt102').glob('*.py')) + sorted((root/'scripts').glob('*.py'))
+    hashes = {}
+    for source in code_files:
+        relative = source.relative_to(root)
+        target = output/'code_snapshot'/relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, target)
+        hashes[relative.as_posix()] = digest_bytes(source.read_bytes())
+    import importlib.metadata
+    write_json(output/'environment.json', {'captured_utc': datetime.now(timezone.utc).isoformat(),
+        'python': platform.python_version(), 'platform': platform.platform(), 'code_sha256': hashes,
+        'dependency_lock_sha256': digest_bytes((root/'requirements.lock.txt').read_bytes()),
+        'packages': {name: importlib.metadata.version(name) for name in
+                     ('numpy','scipy','scikit-learn','pandas','joblib','psutil')},
+        'cpu_logical': psutil.cpu_count(), 'physical_memory_bytes': psutil.virtual_memory().total})
     index = {r['id']: r for r in records}; rows = []
     with (output / 'events.jsonl').open('w', encoding='utf-8') as log:
         for corpus in corpora:

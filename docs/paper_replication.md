@@ -23,4 +23,4 @@ Nguồn: [bài xuất bản DOI 10.1093/cybsec/tyaf010](https://doi.org/10.1093/
 
 ## Đóng góp khác của nhóm
 
-Xây nhiệm vụ dự đoán **nhãn ưu tiên rà soát PIA theo rubric** trên dữ liệu mới, kiểm tra vai trò ngữ cảnh, calibration/ngưỡng và traceability. Đây là mở rộng nghiên cứu, không phải classifier đã có trong paper. Không so F1 mô hình mới với tỷ lệ trải nghiệm/khó chịu trong paper.
+Đã thực hiện nhận diện native policy categories trên MAPP EN/OPP-115, kiểm tra context, feature budget, calibration và ngưỡng khóa từ development. Đang xây collection bằng chứng PIA và candidate traceability có nguồn. **Nhãn ưu tiên rà soát PIA chưa có gán độc lập và chưa được huấn luyện.** Đây là mở rộng nghiên cứu, không phải classifier trong paper. Không so F1 với tỷ lệ trải nghiệm/khó chịu của survey.
