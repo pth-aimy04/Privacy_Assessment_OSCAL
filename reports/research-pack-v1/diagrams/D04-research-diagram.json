@@ -1,0 +1,71 @@
+{
+  "id": "D04",
+  "title": "Provenance and artifact traceability",
+  "nodes": [
+    [
+      "a",
+      "Archive SHA + annotation locator",
+      1.6,
+      6
+    ],
+    [
+      "b",
+      "Record / document / group IDs",
+      5.8,
+      6
+    ],
+    [
+      "c",
+      "Split + model / threshold lock",
+      10,
+      6
+    ],
+    [
+      "d",
+      "Public snapshot SHA + source locator",
+      1.6,
+      2.4
+    ],
+    [
+      "e",
+      "Evidence ID + text SHA + case analysis",
+      5.8,
+      2.4
+    ],
+    [
+      "f",
+      "Tables / figures / manifest hashes",
+      10,
+      2.4
+    ]
+  ],
+  "edges": [
+    [
+      "a",
+      "b",
+      "Pinned import"
+    ],
+    [
+      "b",
+      "c",
+      "Group-disjoint development/test"
+    ],
+    [
+      "c",
+      "f",
+      "Frozen predictions and metrics"
+    ],
+    [
+      "d",
+      "e",
+      "Re-extract snapshot"
+    ],
+    [
+      "e",
+      "f",
+      "Descriptive evidence only"
+    ]
+  ],
+  "note": "Artifact hashes preserve provenance; they do not independently establish semantic correctness or deployment effectiveness.",
+  "zones": []
+}

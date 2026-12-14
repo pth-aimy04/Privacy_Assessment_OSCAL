@@ -1,0 +1,61 @@
+{
+  "id": "D07",
+  "title": "video_meeting: source-grounded analytical data flows",
+  "nodes": [
+    [
+      "a0",
+      "Meeting participant",
+      2,
+      5.8
+    ],
+    [
+      "b0",
+      "Hosts, participants and invitees",
+      10,
+      5.8
+    ],
+    [
+      "a1",
+      "Zoom account data/content",
+      2,
+      2.6999999999999997
+    ],
+    [
+      "b1",
+      "Approved applications and integrations",
+      10,
+      2.6999999999999997
+    ]
+  ],
+  "edges": [
+    [
+      "a0",
+      "b0",
+      "MEET-01: Participant identity and meeting content within the policy's conditional scope",
+      "conditional"
+    ],
+    [
+      "a1",
+      "b1",
+      "MEET-02: Personal data/content categories described by the policy",
+      "conditional"
+    ]
+  ],
+  "note": "Conditional analytical DFD, not runtime traffic. Source cases: MEET-01 / zoom-privacy:0067, MEET-02 / zoom-privacy:0075. Detailed conditions and unknowns are in T12 and the case report.",
+  "zones": [
+    [
+      0.4,
+      1.5,
+      3.2,
+      5.4,
+      "Actor / source environment"
+    ],
+    [
+      8.4,
+      1.5,
+      3.2,
+      5.4,
+      "Recipient / administrative scope"
+    ]
+  ]
+}

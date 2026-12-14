@@ -1,0 +1,17 @@
+flowchart LR
+  a["Five outer source-group folds"]
+  b["Outer development groups"]
+  c["Fit: 3 inner folds; tune C inside fit"]
+  d["Calibration: 1 inner fold"]
+  e["Threshold validation: 1 inner fold"]
+  f["Lock model / Platt / model-specific r*"]
+  g["Untouched outer test groups"]
+  h["OOF evaluation only"]
+  a -->|"Development"| b
+  b -->|"Inner group partition"| c
+  c -->|"Fit Platt separately"| d
+  d -->|"Select r* on validation"| e
+  e -->|"Freeze before test"| f
+  a -->|"Outer held-out groups"| g
+  f -->|"Locked bundle"| h
+  g -->|"Test input: no fitting / threshold search"| h

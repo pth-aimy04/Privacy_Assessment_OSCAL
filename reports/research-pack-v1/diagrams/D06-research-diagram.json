@@ -1,0 +1,61 @@
+{
+  "id": "D06",
+  "title": "byod: source-grounded analytical data flows",
+  "nodes": [
+    [
+      "a0",
+      "Enrolled device",
+      2,
+      5.8
+    ],
+    [
+      "b0",
+      "IT administrators/support with administrator access",
+      10,
+      5.8
+    ],
+    [
+      "a1",
+      "Personal device application inventory",
+      2,
+      2.6999999999999997
+    ],
+    [
+      "b1",
+      "Organization administration",
+      10,
+      2.6999999999999997
+    ]
+  ],
+  "edges": [
+    [
+      "a0",
+      "b0",
+      "BYOD-01: Device model and serial number",
+      "conditional"
+    ],
+    [
+      "a1",
+      "b1",
+      "BYOD-02: Managed application inventory; wider scope depends on configuration",
+      "conditional"
+    ]
+  ],
+  "note": "Conditional analytical DFD, not runtime traffic. Source cases: BYOD-01 / intune-visibility:0003, BYOD-02 / intune-visibility:0032. Detailed conditions and unknowns are in T12 and the case report.",
+  "zones": [
+    [
+      0.4,
+      1.5,
+      3.2,
+      5.4,
+      "Actor / source environment"
+    ],
+    [
+      8.4,
+      1.5,
+      3.2,
+      5.4,
+      "Recipient / administrative scope"
+    ]
+  ]
+}

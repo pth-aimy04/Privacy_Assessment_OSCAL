@@ -1,0 +1,66 @@
+{
+  "id": "D01",
+  "title": "Research design: two separate evidence tracks",
+  "nodes": [
+    [
+      "a",
+      "MAPP EN / OPP-115 published labels",
+      1.6,
+      6
+    ],
+    [
+      "b",
+      "Locked group CV + native models",
+      5.8,
+      6
+    ],
+    [
+      "c",
+      "OOF metrics / uncertainty / cost",
+      10,
+      6
+    ],
+    [
+      "d",
+      "Collected public document snapshots",
+      1.6,
+      2.4
+    ],
+    [
+      "e",
+      "Six descriptive PIA case studies",
+      5.8,
+      2.4
+    ],
+    [
+      "f",
+      "Source / locator / catalog integrity",
+      10,
+      2.4
+    ]
+  ],
+  "edges": [
+    [
+      "a",
+      "b",
+      "Native labels only"
+    ],
+    [
+      "b",
+      "c",
+      "Frozen test predictions"
+    ],
+    [
+      "d",
+      "e",
+      "Source-grounded analysis"
+    ],
+    [
+      "e",
+      "f",
+      "Structural checks only"
+    ]
+  ],
+  "note": "Case studies are not training labels. No harm classifier, independent mapping correctness or usability measurement.",
+  "zones": []
+}

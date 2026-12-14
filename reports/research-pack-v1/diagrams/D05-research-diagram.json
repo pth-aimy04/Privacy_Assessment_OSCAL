@@ -1,0 +1,79 @@
+{
+  "id": "D05",
+  "title": "PIA analytical chain and explicit unknowns",
+  "nodes": [
+    [
+      "a",
+      "Documented source assertion",
+      1.6,
+      6
+    ],
+    [
+      "b",
+      "Analytical flow + trust boundary",
+      5.8,
+      6
+    ],
+    [
+      "c",
+      "Conditional threat hypothesis",
+      10,
+      6
+    ],
+    [
+      "d",
+      "Missing deployment evidence / unknowns",
+      1.6,
+      2.4
+    ],
+    [
+      "e",
+      "Candidate user guidance",
+      5.8,
+      2.4
+    ],
+    [
+      "f",
+      "OSCAL candidate controls + conditions",
+      10,
+      2.4
+    ]
+  ],
+  "edges": [
+    [
+      "a",
+      "b",
+      "Evidence anchor"
+    ],
+    [
+      "b",
+      "c",
+      "Analyst reasoning",
+      "conditional"
+    ],
+    [
+      "c",
+      "f",
+      "Applicability hypothesis",
+      "conditional"
+    ],
+    [
+      "f",
+      "e",
+      "Suggested action",
+      "conditional"
+    ],
+    [
+      "e",
+      "d",
+      "Unmeasured usability"
+    ],
+    [
+      "f",
+      "d",
+      "Effectiveness / residual risk unknown"
+    ]
+  ],
+  "note": "Dashed arrows denote analyst inference, not observed harm or validated mappings. No new supervised labels are created.",
+  "zones": []
+}

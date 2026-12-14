@@ -13,8 +13,10 @@ Hiện hành: [scope](research_scope.md). Dự án dùng annotation xuất bản
 
 ## Công việc tiếp theo trong phạm vi hiện tại
 
+Đã hoàn thành [bộ trình bày từ dữ liệu thật](../reports/research-pack-v1/README.md): 27 biểu đồ, 8 sơ đồ và 20 bảng. Có source hashes, captions, source pointers, định dạng vector và lệnh tái lập; không đổi model/ngưỡng để tạo hình. [Hướng dẫn sử dụng](figures_and_tables.md).
+
 - Hoàn thiện tổng hợp literature có trạng thái đọc rõ và thảo luận kết quả; không tuyên bố đã bao quát mọi research gap.
-- Hoàn thiện báo cáo 20–30 trang, slides và các biểu đồ/bảng từ artifact thật, bao gồm kết quả context không thắng nhất quán.
+- Biên soạn báo cáo 20–30 trang và slides bằng bộ hình/bảng đã dựng, giữ cả kết quả context không thắng nhất quán.
 - Rà soát diễn giải lỗi và thống nhất terminology; analyst error notes chưa là ground truth mới.
 - Giữ các giới hạn: source parent ownership, semantic duplicates, annotation noise, historical corpora, capacity và post-hoc follow-up. Encoder hoặc external transfer chỉ là mở rộng tùy chọn, không tự thêm để thay task.
 

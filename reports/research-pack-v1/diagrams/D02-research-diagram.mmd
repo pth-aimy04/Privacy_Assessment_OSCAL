@@ -1,0 +1,12 @@
+flowchart LR
+  a["Original target segment"]
+  b["Observed previous + next segments"]
+  c["TF-IDF segment: 12k / wide: 24k max"]
+  d["TF-IDF neighbors: 12k max (context)"]
+  e["Independent L2 logistic heads"]
+  f["Raw / Platt probability + locked r*"]
+  a -->|"Train-only vocabulary"| c
+  b -->|"Same-document context"| d
+  c -->|"Segment / wide / context"| e
+  d -->|"Context branch only"| e
+  e -->|"Calibration and threshold sets"| f

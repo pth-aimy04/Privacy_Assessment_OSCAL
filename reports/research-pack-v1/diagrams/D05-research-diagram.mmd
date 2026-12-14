@@ -1,0 +1,13 @@
+flowchart LR
+  a["Documented source assertion"]
+  b["Analytical flow + trust boundary"]
+  c["Conditional threat hypothesis"]
+  d["Missing deployment evidence / unknowns"]
+  e["Candidate user guidance"]
+  f["OSCAL candidate controls + conditions"]
+  a -->|"Evidence anchor"| b
+  b -.->|"Analyst reasoning"| c
+  c -.->|"Applicability hypothesis"| f
+  f -.->|"Suggested action"| e
+  e -->|"Unmeasured usability"| d
+  f -->|"Effectiveness / residual risk unknown"| d

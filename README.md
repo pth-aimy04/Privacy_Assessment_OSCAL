@@ -59,6 +59,8 @@ Muốn thu thập snapshot mới, dùng `collect-pia --registry configs/pia_sour
 
 ## Tài liệu hiện hành
 
+- [Bộ hình/sơ đồ/bảng hoàn chỉnh](reports/research-pack-v1/README.md): 27 biểu đồ, 8 sơ đồ và 20 bảng từ frozen artifacts thật; [hướng dẫn đưa vào báo cáo](docs/figures_and_tables.md).
+
 - [Phạm vi/RQ/đóng góp](docs/research_scope.md), [protocol native](docs/native_policy_protocol.md), [data card](docs/data_card.md).
 - [PIA case protocol](docs/pia_evidence_protocol.md), [giới hạn](docs/limitations.md), [tiến độ](docs/research_completion.md).
 - [Phiếu paper WFH](docs/paper_replication.md), [ánh xạ paper](docs/paper_result_mapping.md), [literature/gaps](docs/literature_gaps.md).

@@ -7,3 +7,6 @@ requirements.lock.txt -text whitespace=cr-at-eol
 data/evidence/pia-v1/*.json -text whitespace=cr-at-eol
 docs/implementation/followup-20261214/*.json -text whitespace=cr-at-eol
 reports/pia-case-study-v1/*.json -text whitespace=cr-at-eol
+reports/research-pack-v1/** -text whitespace=cr-at-eol
+# Matplotlib emits SVG path data with intentional line-ending spaces.
+reports/research-pack-v1/**/*.svg whitespace=-blank-at-eol,cr-at-eol

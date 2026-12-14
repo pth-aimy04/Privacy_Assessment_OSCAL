@@ -1,0 +1,7 @@
+flowchart LR
+  a0["User files and related metadata"]
+  b0["Dropbox service"]
+  a1["Viewer interactions"]
+  b1["Dropbox analytics processing; content owners where analytics is available"]
+  a0 -.->|"CLOUD-01: Stored content and associated collaboration metadata"| b0
+  a1 -.->|"CLOUD-02: Viewer identity/device and interaction information"| b1

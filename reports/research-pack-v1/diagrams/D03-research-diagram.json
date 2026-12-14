@@ -1,0 +1,121 @@
+{
+  "id": "D03",
+  "title": "Nested group validation and frozen operating points",
+  "nodes": [
+    [
+      "a",
+      "Five outer source-group folds",
+      1.6,
+      6.2
+    ],
+    [
+      "b",
+      "Outer development groups",
+      5.8,
+      6.2
+    ],
+    [
+      "c",
+      "Fit: 3 inner folds; tune C inside fit",
+      10,
+      6.2
+    ],
+    [
+      "d",
+      "Calibration: 1 inner fold",
+      10,
+      3.5
+    ],
+    [
+      "e",
+      "Threshold validation: 1 inner fold",
+      5.8,
+      3.5
+    ],
+    [
+      "f",
+      "Lock model / Platt / model-specific r*",
+      5.8,
+      1
+    ],
+    [
+      "g",
+      "Untouched outer test groups",
+      1.6,
+      3.5
+    ],
+    [
+      "h",
+      "OOF evaluation only",
+      10,
+      1
+    ]
+  ],
+  "edges": [
+    [
+      "a",
+      "b",
+      "Development"
+    ],
+    [
+      "b",
+      "c",
+      "Inner group partition"
+    ],
+    [
+      "c",
+      "d",
+      "Fit Platt separately"
+    ],
+    [
+      "d",
+      "e",
+      "Select r* on validation"
+    ],
+    [
+      "e",
+      "f",
+      "Freeze before test"
+    ],
+    [
+      "a",
+      "g",
+      "Outer held-out groups"
+    ],
+    [
+      "f",
+      "h",
+      "Locked bundle"
+    ],
+    [
+      "g",
+      "h",
+      "Test input: no fitting / threshold search",
+      "",
+      [
+        3.5,
+        0.45
+      ],
+      [
+        [
+          1.6,
+          2.99
+        ],
+        [
+          1.6,
+          0.15
+        ],
+        [
+          10,
+          0.15
+        ],
+        [
+          10,
+          0.49
+        ]
+      ]
+    ]
+  ],
+  "note": "3/1/1 refers to inner group folds, not exact segment percentages. Each model/label/raw-or-Platt mode has its own development r*.",
+  "zones": []
+}

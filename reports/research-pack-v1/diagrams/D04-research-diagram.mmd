@@ -1,0 +1,12 @@
+flowchart LR
+  a["Archive SHA + annotation locator"]
+  b["Record / document / group IDs"]
+  c["Split + model / threshold lock"]
+  d["Public snapshot SHA + source locator"]
+  e["Evidence ID + text SHA + case analysis"]
+  f["Tables / figures / manifest hashes"]
+  a -->|"Pinned import"| b
+  b -->|"Group-disjoint development/test"| c
+  c -->|"Frozen predictions and metrics"| f
+  d -->|"Re-extract snapshot"| e
+  e -->|"Descriptive evidence only"| f

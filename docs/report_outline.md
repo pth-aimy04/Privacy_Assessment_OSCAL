@@ -11,3 +11,5 @@
 7. Thảo luận, ethics, giới hạn và kết luận: 2–3 trang. Không có demographic fairness/usability/control effectiveness/observed residual-risk measurements; nêu đóng góp thực và tiêu chí đề gốc chưa kiểm chứng.
 
 Gói nộp gồm mã sạch/lock/README/commands, manifests và artifact dẫn xuất hợp pháp; full raw policies/model bundles giữ local. Slides/video có thể mô tả quy trình và kết quả, không trình diễn ứng dụng. Biểu đồ/bảng xuất từ số liệu thật sau khi chốt phần nội dung, không dùng dữ liệu mô phỏng để lấp chỗ trống.
+
+Bộ hình/bảng đã dựng: [research pack](../reports/research-pack-v1/README.md), [mapping hình với chương và diễn giải kết quả](figures_and_tables.md).

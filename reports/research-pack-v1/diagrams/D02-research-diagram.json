@@ -1,0 +1,71 @@
+{
+  "id": "D02",
+  "title": "Native model architecture and feature-budget control",
+  "nodes": [
+    [
+      "a",
+      "Original target segment",
+      1.6,
+      6
+    ],
+    [
+      "b",
+      "Observed previous + next segments",
+      1.6,
+      2.4
+    ],
+    [
+      "c",
+      "TF-IDF segment: 12k / wide: 24k max",
+      5.8,
+      6
+    ],
+    [
+      "d",
+      "TF-IDF neighbors: 12k max (context)",
+      5.8,
+      2.4
+    ],
+    [
+      "e",
+      "Independent L2 logistic heads",
+      10,
+      6
+    ],
+    [
+      "f",
+      "Raw / Platt probability + locked r*",
+      10,
+      2.4
+    ]
+  ],
+  "edges": [
+    [
+      "a",
+      "c",
+      "Train-only vocabulary"
+    ],
+    [
+      "b",
+      "d",
+      "Same-document context"
+    ],
+    [
+      "c",
+      "e",
+      "Segment / wide / context"
+    ],
+    [
+      "d",
+      "e",
+      "Context branch only"
+    ],
+    [
+      "e",
+      "f",
+      "Calibration and threshold sets"
+    ]
+  ],
+  "note": "Prior uses class priors. Targets are native categories, not risk. Equal maximum budget does not guarantee equal learned dimensions.",
+  "zones": []
+}

@@ -44,11 +44,21 @@ def main(argv=None):
     p.add_argument("--proposals",type=Path,default=Path("configs/pia_candidate_proposals.json"))
     p.add_argument("--analysis",type=Path,default=Path("configs/pia_case_analysis.json"))
     p.add_argument("--output",type=Path,required=True)
+    p=sub.add_parser("build-research-pack",help="Figures, diagrams and tables from frozen real results only")
+    p.add_argument("--prepared",type=Path,required=True)
+    p.add_argument("--reference",type=Path,required=True)
+    p.add_argument("--followup",type=Path,required=True)
+    p.add_argument("--audit",type=Path,default=Path("docs/implementation/followup-20261214/followup-audit.json"))
+    p.add_argument("--case-study",type=Path,default=Path("reports/pia-case-study-v1"))
+    p.add_argument("--output",type=Path,required=True)
     args=parser.parse_args(argv)
     try:
         from dt102.research_scope import load_research_scope
         load_research_scope()
-        if args.command=="prepare-oscal":
+        if args.command=="build-research-pack":
+            from dt102.research_pack import build_research_pack
+            result=build_research_pack(args.prepared,args.reference,args.followup,args.audit,args.case_study,args.output)
+        elif args.command=="prepare-oscal":
             from dt102.catalog import prepare_oscal,COMMIT
             result=prepare_oscal(COMMIT,args.output,args.cache)
         elif args.command=="download-policies":

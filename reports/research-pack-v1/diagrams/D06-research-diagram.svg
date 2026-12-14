@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="504pt" viewBox="0 0 864 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T00:32:28.929945</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504 
+L 864 504 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.88 377.0625 
+L 263.52 377.0625 
+L 263.52 95.0475 
+L 38.88 95.0475 
+z
+" clip-path="url(#p0c01b3a0d9)" style="fill: #f6f9fb; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #7f91a0; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 600.48 377.0625 
+L 825.12 377.0625 
+L 825.12 95.0475 
+L 600.48 95.0475 
+z
+" clip-path="url(#p0c01b3a0d9)" style="fill: #f6f9fb; stroke-dasharray: 4.07,1.76; stroke-dashoffset: 0; stroke: #7f91a0; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 61.344 178.6075 
+L 241.056 178.6075 
+Q 245.97 178.6075 245.97 174.95175 
+L 245.97 130.03825 
+Q 245.97 126.3825 241.056 126.3825 
+L 61.344 126.3825 
+Q 56.43 126.3825 56.43 130.03825 
+L 56.43 174.95175 
+Q 56.43 178.6075 61.344 178.6075 
+z
+" clip-path="url(#p0c01b3a0d9)" style="fill: #e7f2f5; stroke: #267185; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 622.944 178.6075 
+L 802.656 178.6075 
+Q 807.57 178.6075 807.57 174.95175 
+L 807.57 130.03825 
+Q 807.57 126.3825 802.656 126.3825 
+L 622.944 126.3825 
+Q 618.03 126.3825 618.03 130.03825 
+L 618.03 174.95175 
+Q 618.03 178.6075 622.944 178.6075 
+z
+" clip-path="url(#p0c01b3a0d9)" style="fill: #e7f2f5; stroke: #267185; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 61.344 340.505 
+L 241.056 340.505 
+Q 245.97 340.505 245.97 336.84925 
+L 245.97 291.93575 
+Q 245.97 288.28 241.056 288.28 
+L 61.344 288.28 
+Q 56.43 288.28 56.43 291.93575 
+L 56.43 336.84925 
+Q 56.43 340.505 61.344 340.505 
+z
+" clip-path="url(#p0c01b3a0d9)" style="fill: #e7f2f5; stroke: #267185; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 622.944 340.505 
+L 802.656 340.505 
+Q 807.57 340.505 807.57 336.84925 
+L 807.57 291.93575 
+Q 807.57 288.28 802.656 288.28 
+L 622.944 288.28 
+Q 618.03 288.28 618.03 291.93575 
+L 618.03 336.84925 
+Q 618.03 340.505 622.944 340.505 
+z
+" clip-path="url(#p0c01b3a0d9)" style="fill: #e7f2f5; stroke: #267185; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #42586c" x="47.304" y="109.719844" transform="rotate(-0 47.304 109.719844)">Actor / source environment</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #42586c" x="608.904" y="109.719844" transform="rotate(-0 608.904 109.719844)">Recipient / administrative scope</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 247.670242 152.495 
+Q 431.998524 152.495 614.985165 152.495 
+" clip-path="url(#p0c01b3a0d9)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #526a7b; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 609.785165 149.895 
+L 614.985165 152.495 
+L 609.785165 155.095 
+z
+" clip-path="url(#p0c01b3a0d9)" style="fill: #526a7b; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #526a7b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 247.670242 314.3925 
+Q 431.998524 314.3925 614.985165 314.3925 
+" clip-path="url(#p0c01b3a0d9)" style="fill: none; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #526a7b; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 609.785165 311.7925 
+L 614.985165 314.3925 
+L 609.785165 316.9925 
+z
+" clip-path="url(#p0c01b3a0d9)" style="fill: #526a7b; stroke-dasharray: 4.44,1.92; stroke-dashoffset: 0; stroke: #526a7b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #173847" x="151.2" y="154.978437" transform="rotate(-0 151.2 154.978437)">Enrolled device</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #173847" transform="translate(655.723125 149.939422)">IT administrators/support</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #173847" transform="translate(654.796406 160.017453)">with administrator access</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #173847" transform="translate(89.607656 311.836922)">Personal device application</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #173847" transform="translate(129.782813 321.914953)">inventory</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #173847" x="712.8" y="316.875937" transform="rotate(-0 712.8 316.875937)">Organization administration</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start" x="10.8" y="21.6" transform="rotate(-0 10.8 21.6)">byod: source-grounded analytical data flows</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_10">
+     <path d="M 377.688281 153.989727 
+L 486.311719 153.989727 
+L 486.311719 135.332773 
+L 377.688281 135.332773 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(379.188281 142.531602)">BYOD-01: Device model and</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(405.988477 150.929961)">serial number</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_11">
+     <path d="M 384.830273 324.285586 
+L 479.169727 324.285586 
+L 479.169727 288.831914 
+L 384.830273 288.831914 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(395.85293 296.030742)">BYOD-02: Managed</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(391.011328 304.429102)">application inventory;</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(386.330273 312.827461)">wider scope depends on</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(407.125195 321.22582)">configuration</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #42586c" transform="translate(25.92 482.44175)">Conditional analytical DFD, not runtime traffic. Source cases: BYOD-01 / intune-visibility:0003, BYOD-02 / intune-visibility:0032. Detailed conditions and</text>
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #42586c" transform="translate(25.92 491.4)">unknowns are in T12 and the case report.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0c01b3a0d9">
+   <rect x="10.8" y="37.6" width="842.4" height="417.8"/>
+  </clipPath>
+ </defs>
+</svg>

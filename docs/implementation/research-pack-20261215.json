@@ -1,0 +1,28 @@
+{
+  "kind": "real_research_pack_numeric_verification",
+  "per_label_metric_rows": 288,
+  "frozen_label_decisions_checked": 1093248,
+  "bundles_checked": 120,
+  "aggregate_rows": 48,
+  "cost_sensitivity_rows": 192,
+  "figures": 27,
+  "diagrams": 8,
+  "tables": 20,
+  "new_supervised_labels": 0,
+  "synthetic_experimental_records": 0,
+  "verification": "Artifact/input pins, native labels, frozen decisions, confusion/F1/AP/Brier/cost, native aggregates and resource rows reconciled",
+  "pack_manifest_sha256": "94cd5a8100bb5a8438b8cffb79896e3ef93933645ee0495424a3c13e56aeaf6a",
+  "verifier_sha256": "0de8776ef3eb835f4ff874ecf001dc9e9463ac0d211441a3f13ad9da03f10845",
+  "tests": {
+    "full_suite_passed": 73,
+    "command": "python -m pytest -q"
+  },
+  "render_checks": {
+    "png_verified": 35,
+    "svg_parsed": 35,
+    "source_inventory_matches_case_manifest": true,
+    "navigation_links": "passed",
+    "visual_review": "Selected dense matrices, primary confusion, nested CV/DFD diagrams and paired-effect plot inspected; arrowheads and text contrast corrected"
+  },
+  "note": "Decision counts include labels, models, seeds and raw/Platt modes; they are not independent observations."
+}
