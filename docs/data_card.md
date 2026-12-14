@@ -1,14 +1,21 @@
-# Data card — native policy corpora và corpus PIA đang phát triển
+# Data card — native benchmark và tài liệu case study
 
-Cập nhật thực thi 14/12/2026: đã nhập/chạy native MAPP EN và OPP-115 trên 7.736 đoạn thật, 90 bundles; xem [kết quả](native_policy_results.md) và [protocol](native_policy_protocol.md). Corpus PIA riêng của nhóm vẫn cần nhãn độc lập. PrivacySpy mới audit, không tham gia run. Fixture/ví dụ không thuộc scientific evaluation.
+## Dữ liệu có nhãn cho học máy
 
-- Owner: nhóm DT102; chưa gán tác giả thay người dùng.
-- Phạm vi: video_meeting, byod, cloud_storage.
-- Trạng thái: native annotations công bố của tác giả cho MAPP/OPP; chưa có pilot PIA riêng được hai người chấm độc lập.
-- Đầu ra hiện tại: xác suất nhãn thực hành dữ liệu native. Nhãn ưu tiên PIA mới còn pending; không phải xác suất sự cố hay chứng nhận tuân thủ.
-- Bộ 120 fixture file và 9 pilot candidates do trợ lý tạo đã chuyển ra kho lưu ngoài project; chỉ còn stub/unit-test inputs trong tests, không tham gia native experiment.
-- Quyền phân phối: không tự cấp giấy phép thay chủ sở hữu nguồn. LICENSE của OSCAL chỉ áp dụng nguồn OSCAL; đọc điều khoản từng corpus.
-- Noise: chưa thể bảo đảm không còn nhiễu; báo schema errors, duplicates, nguồn và bất đồng thay vì nói dữ liệu hoàn toàn sạch.
-- Nhóm chia tập: document/provider/scenario-family, exact text và near duplicates đủ dài; dịch/paraphrase phải khai báo cùng family. So khớp lexical không bảo đảm phát hiện semantic paraphrase, cần rà soát con người.
-- Giới hạn: unknown bị loại khỏi supervised fitting nhưng phải báo tỷ lệ; nguồn/ngôn ngữ có thể thiên lệch; domain slice không chứng minh fairness nhân khẩu học.
-- Native run dùng nested group CV theo protocol mới; split 60/10/10/10/10 cũ chỉ thuộc scenario pipeline lịch sử, không dùng trong native run.
+MAPP EN v1.0: 64 documents, 3.976 segments, First Party/Third Party. OPP-115 v1.0: 115 documents, 3.792 segments trước lọc, 3.760 giữ lại, mười native categories trong consolidation threshold-0.5. Tổng 7.736 đoạn thật. Dùng nhãn tác giả đã công bố, không tạo priority/risk labels mới.
+
+Task là nhận diện annotation categories trong văn bản, kể cả các phát biểu có điều kiện/phủ định theo scheme gốc; không suy category đồng nghĩa hành vi đã xảy ra. Hai taxonomy dùng head/task riêng. MAPP German, PrivacySpy và PIA cases không vào train/test native.
+
+Giữ archive SHA256/CRC, locators và annotation provenance. Source-host/document grouping và exact/near document audit giảm known leakage; corporate parents/semantic paraphrases chưa được xác minh hết. Loại 32 target records lặp xuyên groups, không sửa nhãn theo dự đoán. Không khẳng định dữ liệu hết nhiễu. Native CV khác published benchmark split; không claim leaderboard reproduction.
+
+## Tài liệu không gán nhãn cho case study
+
+Bốn snapshot tải được: Intune, OneDrive, Zoom và Dropbox. 286 đơn vị trích xuất/277 text groups chỉ là evidence inventory, không là người tham gia/sự cố độc lập. Sáu case được chọn có chủ đích từ ba nguồn; OneDrive là tài liệu hỗ trợ chưa dùng trực tiếp trong sáu chuỗi. FTC/DOL không tải được được ghi rõ và loại khỏi case.
+
+Nguồn có hash, URL sau redirect, thời điểm, locator và điều khoản. Snapshot/text giữ local. Phân biệt source assertion, analytical flow, conditional threat hypothesis, candidate control và unknown; không có nhãn supervised mới hoặc số đo usability/residual risk. Byte/hash/ID checks không thay expert relevance evaluation.
+
+## Quyền và môi trường
+
+Không relicense policy/annotation của bên thứ ba. Corpus readmes quy định research/teaching/scholarship, attribution/noncommercial; raw/full-text/model artifacts không đưa lên Git. OSCAL catalog 5.2.0, schema version 1.2.2, 1.196 IDs, pin/CC0 theo manifest chỉ áp dụng knowledge reference đó. Metadata nguồn và số liệu dẫn xuất được giữ để tái lập.
+
+Môi trường Windows/Python 3.13.2 khóa requirements; source/case/split/config hashes được lưu. Stub inputs chỉ dùng trong unit tests, không thành kết quả nghiên cứu. Không có khảo sát người dùng hoặc nhãn mới từ AI.

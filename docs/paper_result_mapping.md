@@ -1,12 +1,12 @@
-# Ánh xạ kết quả với paper
+# Ánh xạ với paper và đóng góp hiện tại
 
-| Thành phần | Paper DT102 | Dự án hiện tại | Trạng thái |
-|---|---|---|---|
-| Trải nghiệm WFH | Survey người lao động | Chỉ phân tích phương pháp, không có raw participant records | Không tái lập tỷ lệ từ dữ liệu mới |
-| Audio/video/data/autonomy | Nhóm tình huống khảo sát | Nền tảng thiết kế tình huống và biến autonomy | Cần pilot |
-| BYOD/cloud/control mapping | Không phải đầu ra classifier của paper | Phạm vi mở rộng theo đề môn | Candidate mappings chưa rà soát độc lập |
-| F1/calibration/threshold | Không có classifier tương ứng | Pipeline cho nhãn ưu tiên mới | Chỉ smoke verified |
-| PrivacyGLUE baseline | Bài kỹ thuật bổ trợ khác nhiệm vụ | Dự kiến benchmark riêng | Chưa chạy; không so chéo điểm với DT102 |
-| Residual risk/usability | Không suy từ điểm mô hình | Cần evaluation độc lập | Chưa có dữ liệu |
+Paper WFH DOI 10.1093/cybsec/tyaf010 cung cấp nền tảng vấn đề/trải nghiệm privacy. Thiết kế survey và thống kê không phải category classifier; raw participant data chưa công khai. Không so F1 native với tỷ lệ trải nghiệm/khó chịu hoặc tuyên bố tái lập cá nhân khảo sát.
 
-Báo cáo cuối dự kiến 20–30 trang: mở đầu/RQ; paper và survey; dữ liệu/rubric; mô hình/loss; protocol; kết quả thật; lỗi/ablation/ổn định/chi phí; ethics/giới hạn; kết luận và đóng góp. Không tự điền kết quả khi dữ liệu chưa có.
+Dự án mở rộng theo hai tuyến khác nhau:
+
+1. MAPP/OPP-115 native category detection với nhãn công khai: prior, segment, context và segment_wide; group CV, calibration, r*, metrics và exploratory comparisons. Không đổi taxonomy hoặc dùng splits khác rồi so trực tiếp published leaderboard.
+2. Case study video meeting/BYOD/cloud với source provenance, flow/trust boundary và conditional threat/control/guidance analysis. Không có supervised risk labels mới. Hash/locator/OSCAL checks là integrity, không là expert correctness hoặc usability.
+
+Đã có 120 bundles thật và sáu case mô tả. Mô hình context không thắng nhất quán; báo cả kết quả bất lợi. Bốn tài liệu case có snapshot local; hai agency URLs không tải được được loại khỏi analysis. Cần công bố đầy đủ các giới hạn và không tự nhận neural novelty, dataset risk mới hoặc vượt paper.
+
+Bố cục/đầu ra cuối kỳ: [report outline](report_outline.md). Các tiêu chí threat/control coverage độc lập và usability của đề gốc chưa đo; phạm vi đã điều chỉnh được nêu rõ trong [research scope](research_scope.md).

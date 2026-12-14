@@ -1,3 +1,5 @@
+> Cập nhật phạm vi: dùng nhãn native công khai và PIA case study có bằng chứng; không gán nhãn PIA mới. Xem [scope hiện hành](research_scope.md). Những kế hoạch gán nhãn/nhân lực bên dưới là lịch sử, không còn là workflow hiện tại.
+
 # Nguồn dữ liệu và tri thức
 
 Cập nhật thực thi ngày 14/12/2026: MAPP EN và OPP-115 đã tải, kiểm tra và chạy baseline thật; xem [kết quả](native_policy_results.md), [audit nguồn](real_data_sources_2026-12-14.md) và [kế hoạch](superpowers/plans/2026-12-14-real-data-research-plan.md). PrivacySpy chỉ audit, không train. Bảng dưới giữ cấu trúc khảo sát ban đầu; protocol/kết quả native mới là trạng thái ưu tiên khi có khác biệt. Trạng thái truy cập không đồng nghĩa dữ liệu được cập nhật thường xuyên.

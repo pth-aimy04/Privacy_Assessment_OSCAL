@@ -1,3 +1,5 @@
+> Cập nhật phạm vi: dùng nhãn native công khai và PIA case study có bằng chứng; không gán nhãn PIA mới. Xem [scope hiện hành](../../research_scope.md). Những kế hoạch gán nhãn/nhân lực bên dưới là lịch sử, không còn là workflow hiện tại.
+
 # Kế hoạch nghiên cứu DT102 chỉ dùng dữ liệu thật
 
 **Ngày:** 14/12/2026. **Trạng thái hiện tại:** đã có importer/native training và Git; 90 bundles v1 + 30 đối chứng segment_wide, cùng collection PIA bốn tài liệu chưa review. Xem [tiến độ cập nhật](../../research_completion.md). Các câu trạng thái “chưa triển khai” bên dưới là kế hoạch lịch sử, không phản ánh tiến độ hiện tại.

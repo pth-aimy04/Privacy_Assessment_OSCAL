@@ -1,30 +1,26 @@
-# Corpus bằng chứng PIA: phạm vi thực tế
+# Protocol case study PIA có bằng chứng
 
-Đợt `pia-20261214-v2` tải được bốn tài liệu: Intune device visibility, OneDrive privacy, Zoom Privacy Statement và Dropbox Privacy Policy. Snapshot và toàn văn trích xuất giữ local, không đưa lên Git. Mỗi nguồn có URL cuối sau redirect, thời điểm UTC, SHA256, định dạng, quyền sử dụng và metadata phiên bản khi đọc được.
+Hiện dùng phương pháp mô tả: không gán nhãn mới, không huấn luyện PIA risk model, không tạo người đánh giá hoặc kappa. Xem [phạm vi](research_scope.md) và [sáu case đã dựng](../reports/pia-case-study-v1/README.md).
 
-Có 286 đơn vị trích xuất, 277 chuỗi khác nhau, ba nhà cung cấp. Đây là đoạn/heading/list item từ tài liệu, **chưa phải 277 tình huống được gán nhãn, người lao động hoặc sự cố độc lập**. Cùng nhà cung cấp vẫn là cùng lineage. Bốn tài liệu không đủ để huấn luyện/test classifier PIA có khả năng khái quát đáng tin cậy. Chưa chia train/test hoặc chuyển nhãn MAPP/OPP thành risk labels.
+## Nguồn và chất lượng
 
-Hai nguồn institutional PIA trong registry chưa tải được: FTC trả HTTP 404, DOL trả HTTP 403. Nguồn SEC/Reginfo thay thế lần lượt trả 403/timeout khi kiểm tra downloader. Công cụ web đọc được nguồn không đồng nghĩa đã có snapshot local. `completed: false` phản ánh việc chưa tải đủ registry; workpack phần đã tải kèm danh sách nguồn thiếu. Không dựng nội dung thay thế.
+Đợt pia-20261214-v2 tải bốn tài liệu Intune visibility, OneDrive privacy, Zoom Privacy Statement và Dropbox Privacy Policy. Có 286 đơn vị trích xuất, 277 chuỗi khác nhau, ba providers. Đây là inventory để đọc nguồn, không là benchmark rủi ro hoặc 277 tình huống độc lập.
 
-FTC có bản [Reviewed November 2025](https://www.ftc.gov/system/files/ftc_gov/pdf/Microsoft-365-PIA.pdf), khác URL February 2025 cũ. [PIA SEC](https://www.sec.gov/files/pia-m365.pdf) chỉ là nguồn đã đọc qua web, chưa đưa vào corpus local.
+Registry còn FTC/DOL chưa tải được (404/403); SEC/Reginfo thay thế đã gặp 403/timeout. Web-tool đọc được nội dung không có nghĩa downloader đã lấy được snapshot. Collection completed=false phản ánh chưa tải đủ registry; sáu case chỉ dùng snapshot có thật, không đòi phục dựng nguồn thiếu. OneDrive được giữ làm nguồn hỗ trợ, chưa dùng trực tiếp trong sáu case.
 
-## Tái lập
+HTML parser lấy vùng nội dung, bỏ scripts/navigation; Learn dùng div.content. Giữ heading/list items và context để tránh hiểu ngược phủ định/điều kiện. UTF-8 hoặc Windows-1252 fallback được ghi metadata. Exact text nhóm theo SHA; vẫn giữ appearances và locators. Không khẳng định semantic dedup hoặc noise bằng zero.
+
+## Phân tích và kiểm tra
+
+Hai case cho mỗi miền được chọn có chủ đích theo proposal/analysis config. Mỗi case tách documented statement, analytical flow/trust boundary/điều kiện, conditional threat hypotheses, candidate controls với rationale/evidence needed, guidance và unknown. Không chuyển chúng thành category labels hoặc numeric risk targets.
+
+Builder re-extract snapshot, so byte/source/text hashes, kiểm tra anchor khớp duy nhất, domain và catalog control ID/title. Phải có reason cho từng threat, điều kiện và open questions; thiếu thì từ chối. Các checks xác nhận structural integrity, chưa xác nhận expert correctness, comprehensive threat/control coverage hoặc hiệu lực triển khai.
 
 ```powershell
-.venv/Scripts/python.exe scripts/dt102.py collect-pia --registry configs/pia_sources.json --raw-output data/raw/external/pia-NEW --output data/processed/pia-NEW
 .venv/Scripts/python.exe scripts/dt102.py verify-pia --collection data/processed/pia-20261214-v2 --raw-directory data/raw/external/pia-20261214-v2
-.venv/Scripts/python.exe scripts/dt102.py prepare-pia-review --collection data/processed/pia-20261214-v2 --output data/processed/pia-review-NEW
-.venv/Scripts/python.exe scripts/dt102.py build-pia-candidates --collection data/processed/pia-20261214-v2 --output data/processed/pia-candidates-NEW.json
+.venv/Scripts/python.exe scripts/dt102.py build-pia-case-study --collection data/processed/pia-20261214-v2 --raw-directory data/raw/external/pia-20261214-v2 --output reports/pia-case-study-NEW
 ```
 
-`collect-pia` trả exit code 2 khi thiếu nguồn, giữ snapshot thành công và manifest lỗi. Website thay đổi thì lần tải sau là snapshot mới; không giả định hash cũ. Không ghi đè collection. `verify-pia` kiểm tra byte snapshot, trích xuất lại và đối chiếu locator/text hash.
+Output bất biến gồm README, case_study.json và manifest hash inputs/code/artifacts. Không công khai toàn văn policy. Snapshot web thay đổi thì tải thành version mới; không sửa checksum cũ. Lệnh collect-pia có bounds và trả code 2 nếu một nguồn thất bại, giữ snapshot thành công/manifest lỗi.
 
-Parser bỏ scripts/navigation. Microsoft Learn dùng vùng `div.content` để loại toolbar/thông báo quyền truy cập; giữ list item ngắn về loại dữ liệu. Decode UTF-8 hoặc fallback Windows-1252 có metadata. Trùng chính xác nhóm theo text hash, vẫn giữ mọi appearance gốc. Chưa loại semantic duplicates; heading, boilerplate và đoạn không liên quan cần triage, không mặc nhiên là bằng chứng hợp lệ.
-
-## Mức kết luận
-
-Sáu đề xuất trong `configs/pia_candidate_proposals.json` trỏ đến đoạn thật bằng anchor khớp duy nhất. Artifact chứa evidence ID, source/text hash, locator, luồng dữ liệu, điều kiện, trust boundary, threat/control và hướng dẫn ứng viên. ID/title controls đối chiếu catalog OSCAL đã khóa hash.
-
-Đây là `analyst_proposal_unreviewed`. Policy là tuyên bố nhà cung cấp, chưa chứng minh runtime. Không gán vi phạm pháp luật hay hiệu lực control từ ID tồn tại. Residual risk, validated coverage và usability đều null.
-
-Nguồn trực tiếp: [Intune](https://learn.microsoft.com/en-us/intune/user-help/enrollment/data-visibility), [OneDrive](https://learn.microsoft.com/en-us/sharepoint/onedrive-privacy-security-overview), [Zoom](https://www.zoom.com/en/trust/privacy/privacy-statement/), [Dropbox](https://www.dropbox.com/privacy). Dropbox thông báo bản mới hiệu lực 01/01/2027; không dùng bản sắp hiệu lực như chính sách hiện hành ngày 14/12/2026. Cấu hình/điều khoản tổ chức cần được kiểm tra riêng.
+Không có human agreement, usability study, observed deployment controls hoặc residual-risk scores. Các mục đó được ghi chưa đánh giá theo phạm vi hiện tại; không phải lý do tạo nhãn giả hoặc tự gọi analyst hypotheses là gold standard.

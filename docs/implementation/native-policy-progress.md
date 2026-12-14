@@ -1,3 +1,5 @@
+> Cập nhật phạm vi: dùng nhãn native công khai và PIA case study có bằng chứng; không gán nhãn PIA mới. Xem [scope hiện hành](../research_scope.md). Những kế hoạch gán nhãn/nhân lực bên dưới là lịch sử, không còn là workflow hiện tại.
+
 # Native real-policy execution — plan 2026-12-14-real-data-research-plan.md
 
 - Authorized: MAPP and OPP-115, no synthetic experimental records. Existing scenario fixtures remain isolated unit tests/history, never native experiments.

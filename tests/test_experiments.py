@@ -20,13 +20,9 @@ def test_runner_outputs_locked_artifacts_and_static_report(tmp_path):
         run_experiments([make_record(i) for i in range(120)], config, output, smoke=True)
 
 
-def test_cli_unlabelled_data_returns_actionable_failure(tmp_path):
-    from dt102.io import write_json, read_json
-    r = make_record(priority_review=None, synthetic=False, annotation_status="unreviewed")
-    p = tmp_path / "input.json"
-    write_json(p, [r])
-    result = subprocess.run([sys.executable, "scripts/dt102.py", "prepare-data", "--input", str(p),
+def test_cli_rejects_retired_risk_training_workflow(tmp_path):
+    result = subprocess.run([sys.executable, "scripts/dt102.py", "prepare-data", "--input", "unused.json",
                              "--output", str(tmp_path / "prepared")], capture_output=True, text=True)
     assert result.returncode == 2
-    assert "annotation" in result.stderr.lower()
-    assert read_json(tmp_path / "prepared/quality.json")["errors"]
+    assert "invalid choice" in result.stderr.lower()
+    assert not (tmp_path / "prepared").exists()

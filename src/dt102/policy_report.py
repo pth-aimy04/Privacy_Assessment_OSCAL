@@ -229,7 +229,7 @@ Neighbor context is original text from the same held-out policy, not another pol
 
 OOF predictions give one held-out prediction per segment/model/seed. Paired CIs resample source groups with frozen predictions; no test refitting, calibration or threshold search. Primary-label comparisons are exploratory, unadjusted percentile intervals conditional on positive support; no confirmatory p-value or population harm claim is made. Bootstrap does not capture full training/data-collection uncertainty.
 
-errors.csv includes all evaluated errors with IDs and provenance, not selected examples. Runtime and RSS after training are in fold_metrics.csv; RSS is not peak memory. Full-text raw/processed data and model artifacts stay local under the original corpus terms. Expert controls, residual risk, usability, corporate-parent generalization and encoder improvements remain pending.
+errors.csv includes all evaluated errors with IDs and provenance, not selected examples. Runtime and RSS after training are in fold_metrics.csv; RSS is not peak memory. Full-text raw/processed data and model artifacts stay local under the original corpus terms. PIA is a separate descriptive evidence case study, not a new labeled benchmark. Expert mapping/control effectiveness, residual risk and usability are not evaluated. Corporate-parent generalization and encoder comparisons are outside the demonstrated results.
 '''
     (output/'README.md').write_text(note,encoding='utf-8')
     result={'kind':'real_policy_report','synthetic_records':0,'figures':figures,'label_metric_rows':len(labels),

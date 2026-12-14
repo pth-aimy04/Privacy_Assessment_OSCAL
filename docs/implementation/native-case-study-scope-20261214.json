@@ -1,0 +1,42 @@
+{
+  "verified_utc": "2026-12-14T16:55:27.533460+00:00",
+  "scope_version": "native-labels-evidence-case-study-v1",
+  "supervised_targets": "Published MAPP EN / OPP-115 native categories only",
+  "new_supervised_labels": 0,
+  "pia_method": "Source-grounded descriptive case study",
+  "manual_annotation_workflow": "retired; source/docs preserved in Git history/archive and local backup",
+  "old_local_workpacks": "moved to external backup, not deleted",
+  "native_model_bundles_unchanged": 120,
+  "frozen_native_prediction_and_lock_pins_verified": 240,
+  "native_rerun": "not needed: no fitted parameters/splits/thresholds or experimental outcomes changed",
+  "pia_case_count": 6,
+  "available_case_documents": 4,
+  "documents_used_in_six_chains": 3,
+  "domains": [
+    "video_meeting",
+    "byod",
+    "cloud_storage"
+  ],
+  "case_raw_snapshot_reextraction": "passed",
+  "case_artifact_and_code_hashes": "passed",
+  "current_navigation_links": "passed",
+  "tests": {
+    "command": "python -m pytest -q",
+    "passed": 70
+  },
+  "pip_check": "No broken requirements found",
+  "not_evaluated": [
+    "independent_mapping_correctness",
+    "validated_threat_recall",
+    "validated_control_effectiveness",
+    "observed_residual_risk",
+    "usability"
+  ],
+  "review": "Author integrity/regression checks; no independent expert validation claimed",
+  "input_and_case_sha256": {
+    "configs/research_scope.json": "5cb3ae2e5b9527fa8cd1da8af304c9e64714c462412582b09dbe410b89df66d7",
+    "configs/pia_case_analysis.json": "aa094bdcf993731749cc894a95766e4f8d22385b156080ac2c80a85b4a0b105a",
+    "reports/pia-case-study-v1/manifest.json": "b0f8f6dd9b541ce5a611326a7178187543a808feb91a9afbe8ada7fec00e23c0",
+    "reports/pia-case-study-v1/case_study.json": "cff28ea11044f086e7bb1c49cb98e63fb6393f28032511d11ffdb72611df836c"
+  }
+}

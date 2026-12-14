@@ -1,9 +1,7 @@
-# Public PIA evidence metadata
+# Public source metadata for descriptive PIA case studies
 
-This directory contains source/version/hash metadata, text-free evidence locators and six **unreviewed analyst proposals**. Full downloaded HTML and extracted text remain in ignored local data directories. This is not a labeled risk benchmark.
+Four downloaded documents from three providers; 286 extracted units / 277 unique text groups. This is an evidence inventory, not a labeled risk benchmark. Full snapshots/text remain local. Two registered institutional PIA sources were not downloaded; collection_manifest.json preserves completed=false and errors.
 
-Four documents downloaded, three providers, 286 extracted units and 277 unique text groups. Two registered institutional PIA sources were not downloadable; collection_manifest.json retains `completed: false` and the errors. See unavailable_sources.json for additional actual availability checks. Browser/search text is not substituted for missing downloaded snapshots.
+Current output: [six descriptive case studies](../../../reports/pia-case-study-v1/README.md), [scope](../../../docs/research_scope.md), [collection/case protocol](../../../docs/pia_evidence_protocol.md). Source links and catalog identifiers are checked; analyst hypotheses and guidance are not independent reference labels. Residual risk/usability/effectiveness are not measured.
 
-Candidate links have verified anchors and OSCAL IDs, not validated threat/control relevance or measured mitigation. Independent review, residual risk and usability fields remain null. Review worksheets are blank and local. See [collection protocol](../../../docs/pia_evidence_protocol.md) and [codebook](../../../docs/pia_review_codebook.md).
-
-`review_plan.json` fixes a label-blind 20-unit pilot and 257-unit main partition before annotation. Readable blank forms/full source text stay local under `data/processed/pia-review-guided-v1/`. See [step-by-step instructions](../../../docs/independent_annotation_walkthrough.md). Primary agreement excludes discussed pilot units; no human reviews have been supplied.
+candidate_chains.json is the earlier unreviewed analyst proposal artifact. review_plan.json and annotation instructions belong to the retired workflow; no human labels were supplied and the plan is not used by the current CLI or analysis. Blank local workpacks were preserved in an external backup. Historical instructions are under docs/archive/annotation-workflow; do not run their retired commands.

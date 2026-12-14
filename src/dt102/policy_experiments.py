@@ -223,6 +223,8 @@ def evaluate_policy_bundle(bundle, test_records, output):
 
 
 def run_policy_experiments(prepared, config, output):
+    from .research_scope import load_research_scope
+    scope=load_research_scope()
     prepared, output = Path(prepared), Path(output)
     if output.exists():
         raise FileExistsError(output)
@@ -246,12 +248,20 @@ def run_policy_experiments(prepared, config, output):
                 'records_sha256': source_manifest['records_sha256'], 'sources': source_manifest['sources'],
                 'group_audit': source_manifest['group_audit'], 'splits_sha256': fingerprint(splits),
                 'created_utc': datetime.now(timezone.utc).isoformat(), 'group_claim': 'source host/document, not audited corporate parent',
-                'pending': ['DT102-specific PIA corpus human review', 'expert control relevance', 'usability', 'unseen corporate-parent mapping', 'encoder comparison']}
+                'research_scope_version':scope['version'], 'research_scope_sha256':fingerprint(scope),
+                'pia_role':'Descriptive case study only; no new labels or supervised PIA risk target',
+                'not_evaluated':scope['pia']['not_evaluated'],
+                'limitations':['Unseen corporate-parent ownership not audited','No encoder comparison']}
     write_json(output / 'manifest.json', manifest); write_json(output / 'splits.json', splits)
     # Capture the executing sources for every new run, rather than relying on a manual handoff.
     root = Path(__file__).resolve().parents[2]
     code_files = sorted((root/'src/dt102').glob('*.py')) + sorted((root/'scripts').glob('*.py'))
     hashes = {}
+    scope_source=root/'configs/research_scope.json'
+    scope_target=output/'code_snapshot/configs/research_scope.json'
+    scope_target.parent.mkdir(parents=True,exist_ok=True)
+    shutil.copyfile(scope_source,scope_target)
+    hashes['configs/research_scope.json']=digest_bytes(scope_source.read_bytes())
     for source in code_files:
         relative = source.relative_to(root)
         target = output/'code_snapshot'/relative

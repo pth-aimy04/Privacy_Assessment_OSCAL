@@ -1,0 +1,23 @@
+{
+  "kind": "pia_case_study_manifest",
+  "training_data": false,
+  "new_supervised_labels": 0,
+  "input_sha256": {
+    "collection_manifest": "5ae44ffdbe4d5ff86f6dc06a56311acee65515fb66216c149a81a6117f88c0fe",
+    "proposals": "04c38212964adcb8d0d8b91dcb147c56c21828306f25a087359e2c154a7bd2e6",
+    "analysis": "aa094bdcf993731749cc894a95766e4f8d22385b156080ac2c80a85b4a0b105a",
+    "catalog": "01f37cf90ea99d92242c936cbfbdebcc338eef1f71454e2acac36cc56e9bc062",
+    "scope": "190b82a12e7f748ed88dbc624d6f96519db7be457a656cb8ad4008c18c9384a2"
+  },
+  "code_sha256": {
+    "pia_case_study.py": "342a1da6dea0d9bbca21b86f96d96ea56c239b3f85eb61f900621cb71eaf47b6",
+    "pia_evidence.py": "61d14785f1ce0301d385cc90f7d182a1e1bf06c97cdf5fc55f3751370d2b6f66",
+    "research_scope.py": "8de1a5874b46babb35f97cf0b1854c2365c1103b47f1b81c11fcc5f4aed8b493"
+  },
+  "artifact_sha256": {
+    "case_study.json": "cff28ea11044f086e7bb1c49cb98e63fb6393f28032511d11ffdb72611df836c",
+    "README.md": "366a84a6f67eacf85bb59d6b781627844d1f6f66779e80a7f653c7445d35dc70"
+  },
+  "case_count": 6,
+  "raw_snapshot_reextraction": true
+}

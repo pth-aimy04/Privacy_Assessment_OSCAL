@@ -23,4 +23,4 @@ Nguồn: [bài xuất bản DOI 10.1093/cybsec/tyaf010](https://doi.org/10.1093/
 
 ## Đóng góp khác của nhóm
 
-Đã thực hiện nhận diện native policy categories trên MAPP EN/OPP-115, kiểm tra context, feature budget, calibration và ngưỡng khóa từ development. Đang xây collection bằng chứng PIA và candidate traceability có nguồn. **Nhãn ưu tiên rà soát PIA chưa có gán độc lập và chưa được huấn luyện.** Đây là mở rộng nghiên cứu, không phải classifier trong paper. Không so F1 với tỷ lệ trải nghiệm/khó chịu của survey.
+Đã thực hiện nhận diện native policy categories trên MAPP EN/OPP-115, kiểm tra context, feature budget, calibration và ngưỡng khóa từ development. Phần PIA là sáu case mô tả có nguồn và conditional threat/control/guidance analysis. **Không tự tạo nhãn PIA hoặc huấn luyện priority/risk classifier.** Hash/locator/OSCAL integrity không là expert correctness hoặc usability. Đây là mở rộng nghiên cứu, không phải classifier trong paper. Không so F1 với tỷ lệ trải nghiệm/khó chịu của survey.

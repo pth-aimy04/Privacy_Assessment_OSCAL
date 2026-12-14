@@ -1,3 +1,5 @@
+> Cập nhật phạm vi: dùng nhãn native công khai và PIA case study có bằng chứng; không gán nhãn PIA mới. Xem [scope hiện hành](research_scope.md). Những kế hoạch gán nhãn/nhân lực bên dưới là lịch sử, không còn là workflow hiện tại.
+
 # Rà soát nguồn dữ liệu thật — 14/12/2026
 
 **Cập nhật sau audit:** đã hoàn tất tải/import OPP-115 và MAPP EN, chạy native group CV. Các trạng thái “chưa nhập/chưa tải xong” dưới đây mô tả thời điểm lập kế hoạch; xem [kết quả thực thi](native_policy_results.md) và [manifest source](../reports/real-policies-v1/source_manifest.json) cho trạng thái mới. PolicyIE/PI-Extract/PrivacySpy không tham gia training run.

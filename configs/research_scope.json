@@ -1,0 +1,21 @@
+{
+  "kind": "dt102_research_scope",
+  "version": "native-labels-evidence-case-study-v1",
+  "title": "Nhận diện thực hành dữ liệu từ chính sách quyền riêng tư và case study hỗ trợ PIA trong làm việc từ xa",
+  "supervised": {
+    "corpora": ["mapp", "opp115"],
+    "targets": "published_native_practice_categories",
+    "new_labels_allowed": false,
+    "synthetic_experiments_allowed": false,
+    "variants": ["prior", "segment", "context", "segment_wide"]
+  },
+  "pia": {
+    "method": "source_grounded_descriptive_case_study",
+    "domains": ["video_meeting", "byod", "cloud_storage"],
+    "training_data": false,
+    "new_labels_allowed": false,
+    "evaluated": ["snapshot_integrity", "source_locator_integrity", "catalog_identifier_integrity", "explicit_conditions_and_unknowns"],
+    "not_evaluated": ["independent_mapping_correctness", "validated_threat_recall", "validated_control_effectiveness", "observed_residual_risk", "usability"]
+  },
+  "claims_excluded": ["harm_probability", "legal_compliance_certification", "demographic_fairness", "exact_WFH_survey_replication", "superiority_to_paper", "human_annotation_agreement"]
+}

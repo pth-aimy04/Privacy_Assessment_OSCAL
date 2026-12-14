@@ -1,3 +1,5 @@
+> Phạm vi hiện hành: [native labels + evidence case study](research_scope.md). Không tạo nhãn PIA mới.
+
 # Protocol thực nghiệm thật: MAPP EN và OPP-115
 
 ## Nhiệm vụ và nhãn
@@ -24,7 +26,7 @@ Không dùng thêm nhãn tự tạo, nhãn control/risk heuristic, bản dịch/
 
 Original MAPP TRAIN/TEST giữ trong metadata để truy vết nhưng run dùng nested CV mới, không tự nhận exact benchmark reproduction. Không chọn split bằng kết quả test.
 
-Prior, segment TF-IDF + independent L2 logistic heads, và segment + original previous/next segment TF-IDF. Head model dùng BCE/logistic loss với L2 điều khiển bởi C. Grid [0.1,1,10], chọn mean inner log loss. Seeds 42/43/44, không lấy seed tốt nhất. Max features 12.000 mỗi text branch; context có hai branches nên capacity/compute cao hơn. Kết quả context không tách hoàn toàn lợi ích ngữ cảnh khỏi capacity; capacity-matched encoder/text-wide ablation còn pending.
+Prior, segment TF-IDF + independent L2 logistic heads, và segment + original previous/next segment TF-IDF. Head model dùng BCE/logistic loss với L2 điều khiển bởi C. Grid [0.1,1,10], chọn mean inner log loss. Seeds 42/43/44, không lấy seed tốt nhất. Max features 12.000 mỗi text branch; context có hai branches nên capacity/compute cao hơn. Kết quả context không tách hoàn toàn lợi ích ngữ cảnh khỏi capacity; Đã chạy segment_wide trần 24.000 ở follow-up exploratory để kiểm soát maximum budget; chưa cô lập mọi khác biệt capacity và chưa chạy encoder. Xem [follow-up](capacity_followup_protocol.md).
 
 Platt chỉ fit trên calibration. FN:FP=5:1 là giả định chọn trước, chưa phải chi phí thực tế đo ở tổ chức. Raw và Platt có r* riêng, chọn trên threshold-validation, tie-break cost nhỏ nhất → recall cao nhất → threshold nhỏ nhất. Model/calibrator/threshold bundle khóa trước outer test, không overwrite. Nếu thiếu hai lớp ở calibration/threshold thì status thiếu hỗ trợ, không tạo xác suất calibrated/ngưỡng giả.
 
@@ -36,7 +38,7 @@ Platt chỉ fit trên calibration. FN:FP=5:1 là giả định chọn trước, 
 - Primary label: Third Party ở MAPP và Third Party Sharing/Collection ở OPP. Paired group bootstrap 500 resamples, frozen predictions, matched records; CI unadjusted/exploratory, conditional positive reference support. Không có confirmatory p-value hoặc claim vượt paper.
 - Seed std chỉ là thay đổi training, không đại diện population uncertainty. Group bootstrap trên predicted held-out observations không refit model và không đo đầy đủ training uncertainty.
 - `run_resources.csv`: một dòng mỗi bundle; training time và RSS sau fit, không phải peak RAM. Không cộng lặp runtime theo label/mode trong fold_metrics.
-- Case PIA cho video meeting/BYOD/cloud, expert controls, user guidance evaluation, residual risk, usability, demographic fairness, encoder baseline và cross-corpus label crosswalk vẫn cần bước riêng. Không suy ra chúng từ F1 policy classification.
+- PIA hiện là [case study mô tả có bằng chứng](../reports/pia-case-study-v1/README.md), không tạo nhãn mới hoặc risk classifier. Expert mapping/control effectiveness, guidance usability, residual risk và demographic fairness không được đánh giá; encoder/validated cross-corpus transfer là mở rộng tùy chọn. Không suy các kết quả đó từ F1 policy classification.
 
 ## Reproducibility và source scope
 
