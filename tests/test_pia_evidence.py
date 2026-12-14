@@ -79,3 +79,48 @@ def test_verify_rejects_text_tampering_even_when_file_exists(tmp_path):
     write_json(tmp_path/'records.json',records)
     with pytest.raises(ValueError,match='checksum'):
         verify_pia_collection(tmp_path)
+
+
+def test_guided_review_is_blank_reproducible_and_separates_pilot(tmp_path):
+    import csv
+    from pathlib import Path
+    from dt102.pia_evidence import prepare_guided_pia_review
+    from dt102.io import read_json
+    collection=Path('data/processed/pia-20261214-v2')
+    if not collection.exists():pytest.skip('Collect public documents separately')
+    first=prepare_guided_pia_review(collection,tmp_path/'first')
+    prepare_guided_pia_review(collection,tmp_path/'second')
+    a=read_json(tmp_path/'first/review_plan.json');b=read_json(tmp_path/'second/review_plan.json')
+    assert first['completed_annotations']==0
+    assert a['pilot_ids']==b['pilot_ids'] and a['main_ids']==b['main_ids']
+    assert len(a['pilot_ids'])==20 and len(a['main_ids'])==257
+    assert not set(a['pilot_ids']) & set(a['main_ids'])
+    with (tmp_path/'first/reviewer-a-main.csv').open(encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
+    assert len(rows)==257 and all(r['text'] and r['locator'] for r in rows)
+    assert all(not r['reviewer_id'] and not r['priority_review'] for r in rows)
+    with pytest.raises(ValueError,match='Blank'):
+        evaluate_pia_reviews(collection,tmp_path/'first/reviewer-a-main.csv',tmp_path/'first/reviewer-b-main.csv',tmp_path/'score.json',tmp_path/'first/review_plan.json','main')
+    with pytest.raises(ValueError,match='frozen review plan'):
+        evaluate_pia_reviews(collection,tmp_path/'first/reviewer-a-main.csv',tmp_path/'first/reviewer-b-main.csv',tmp_path/'score.json',phase='main')
+    with pytest.raises(FileExistsError):prepare_guided_pia_review(collection,tmp_path/'first')
+
+
+def test_phase_agreement_unknowns_are_not_counted_as_binary_labels(tmp_path):
+    # QA-only stub judgments on real source rows, confined to pytest tmp_path.
+    # These are not human annotations and never enter research artifacts.
+    import csv
+    from pathlib import Path
+    from dt102.pia_evidence import prepare_guided_pia_review
+    collection=Path('data/processed/pia-20261214-v2')
+    if not collection.exists():pytest.skip('Collect public documents separately')
+    prepare_guided_pia_review(collection,tmp_path/'forms')
+    for person in ('a','b'):
+        p=tmp_path/'forms'/f'reviewer-{person}-main.csv'
+        with p.open(encoding='utf-8-sig',newline='') as f:
+            reader=csv.DictReader(f);fields=reader.fieldnames;rows=list(reader)
+        for r in rows:r.update(reviewer_id=f'QA_STUB_{person}',source_supported='unknown',priority_review='unknown',locator_checked='yes',rationale='Unit-test stub, not human annotation',codebook_version='QA_ONLY')
+        with p.open('w',encoding='utf-8-sig',newline='') as f:
+            writer=csv.DictWriter(f,fieldnames=fields);writer.writeheader();writer.writerows(rows)
+    out=evaluate_pia_reviews(collection,tmp_path/'forms/reviewer-a-main.csv',tmp_path/'forms/reviewer-b-main.csv',tmp_path/'score.json',tmp_path/'forms/review_plan.json','main')
+    assert out['units']==257 and out['phase']=='main'
+    assert out['both_known']==0 and out['kappa'] is None and out['agreement_known'] is None

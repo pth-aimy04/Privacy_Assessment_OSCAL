@@ -56,6 +56,8 @@ def main(argv=None):
     p.add_argument("--collection", type=Path, required=True)
     p.add_argument("--reviewer-a", type=Path, required=True)
     p.add_argument("--reviewer-b", type=Path, required=True)
+    p.add_argument("--review-plan", type=Path)
+    p.add_argument("--phase", choices=['all','pilot','main'], default='all')
     p.add_argument("--output", type=Path, required=True)
     p = sub.add_parser("build-pia-candidates", help="Source-anchored proposals; never validated risk/control labels")
     p.add_argument("--collection", type=Path, required=True)
@@ -68,9 +70,15 @@ def main(argv=None):
     p = sub.add_parser("verify-pia", help="Verify provenance and re-extract original public snapshots")
     p.add_argument("--collection", type=Path, required=True)
     p.add_argument("--raw-directory", type=Path, required=True)
+    p = sub.add_parser("prepare-guided-pia-review", help="Readable blank forms with frozen pilot/main split")
+    p.add_argument("--collection", type=Path, required=True)
+    p.add_argument("--output", type=Path, required=True)
     args = parser.parse_args(argv)
     try:
-        if args.command == "verify-pia":
+        if args.command == "prepare-guided-pia-review":
+            from dt102.pia_evidence import prepare_guided_pia_review
+            result = prepare_guided_pia_review(args.collection,args.output)
+        elif args.command == "verify-pia":
             from dt102.pia_evidence import verify_pia_collection
             result = verify_pia_collection(args.collection,args.raw_directory)
         elif args.command == "audit-policy-followup":
@@ -91,7 +99,7 @@ def main(argv=None):
             result = prepare_pia_review(args.collection,args.output)
         elif args.command == "evaluate-pia-reviews":
             from dt102.pia_evidence import evaluate_pia_reviews
-            result = evaluate_pia_reviews(args.collection,args.reviewer_a,args.reviewer_b,args.output)
+            result = evaluate_pia_reviews(args.collection,args.reviewer_a,args.reviewer_b,args.output,args.review_plan,args.phase)
         elif args.command == "policy-eda":
             from dt102.policy_report import build_policy_eda
             result = build_policy_eda(args.prepared,args.output)

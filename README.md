@@ -87,6 +87,7 @@ OSCAL không là tập nhãn huấn luyện. Native benchmark chưa chứng minh
 ## Tài liệu
 
 - [Tiến độ khắc phục phần thiếu trước khi làm hình/bảng](docs/research_completion.md).
+- [Hướng dẫn gán nhãn độc lập: 20 pilot, 257 main](docs/independent_annotation_walkthrough.md).
 - [Đối chứng capacity và audit bổ sung](docs/capacity_followup_protocol.md), [corpus PIA thực](docs/pia_evidence_protocol.md), [codebook review](docs/pia_review_codebook.md).
 
 - [Nguồn dữ liệu thật](docs/real_data_sources_2026-12-14.md), [kế hoạch](docs/superpowers/plans/2026-12-14-real-data-research-plan.md).

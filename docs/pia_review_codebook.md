@@ -2,6 +2,8 @@
 
 Trạng thái: chuẩn bị cho pilot độc lập, chưa chốt bằng agreement người đánh giá. Không có người tham gia hoặc nhãn chuyên gia nào được tạo thay dữ liệu thật.
 
+Hướng dẫn thao tác và bộ 20 pilot/257 main: [walkthrough](independent_annotation_walkthrough.md). Ưu tiên bộ guided để đọc được text/context và báo agreement main riêng; lệnh không có review plan bên dưới chỉ dành cho quy trình all-unit cũ, không dùng để gộp pilot đã thảo luận vào điểm main.
+
 Hai người làm riêng với snapshot và worksheet riêng, chưa xem output classifier/candidate mappings. Triage mỗi đơn vị: có nội dung xử lý dữ liệu được nguồn hỗ trợ (`yes`), không phù hợp (`no`), hoặc thiếu ngữ cảnh (`unknown`). Kiểm tra locator, thời điểm, ownership/cấu hình và điều kiện. Heading, boilerplate, mẩu câu thiếu chủ thể không mặc nhiên là bằng chứng.
 
 `reviewer_id`, `rationale`, `codebook_version`, `locator_checked` do người thật điền. Hai worksheet trống chỉ là workpack. Mã kiểm tra metadata/consistency; không xác thực được danh tính và sự độc lập thực tế.

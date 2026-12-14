@@ -1,0 +1,23 @@
+{
+  "verified_utc": "2026-12-14T15:35:35.231022+00:00",
+  "tests": {
+    "command": "python -m pytest -q",
+    "passed": 69
+  },
+  "pilot": 20,
+  "main": 257,
+  "selection_seed": 42,
+  "pilot_units_per_source": 5,
+  "split_before_annotation": true,
+  "human_annotations_completed": 0,
+  "all_forms_blank_verified": true,
+  "full_text_forms_git_ignored": true,
+  "review_plan_sha256": "0caa073f05ff0d3962744824d07b5064a0777b182ff4c320dbcaed2282ffb345",
+  "primary_agreement_scope": "main only, excludes discussed pilot",
+  "agreement_support": "priority only; source/threat/control agreement and adjudication remain separate",
+  "source_code_sha256": {
+    "src/dt102/pia_evidence.py": "0b31baed2acbad981e6a7ec831381dfd53045fb797843b410daca233a92bcbb5",
+    "scripts/dt102.py": "62017d9881cbbc20ef1e708b7fc4b13fdf9d6d3efca1f3d14c13bc660bd2393e",
+    "tests/test_pia_evidence.py": "61c3c724ac5cdeadc1e3d6dd124ef6987f75ec55d7bbcbd51612b1b4f8911891"
+  }
+}
