@@ -1,0 +1,13 @@
+# Real policy experiment report
+
+Only published MAPP English and OPP-115 annotations are used. No generated scenario, translated augmentation or smoke fixture is included. These historical corpora measure practice-label detection, not harm, breach incidence, deployment effectiveness or WFH worker sentiment.
+
+Protocol: 5 outer source-group folds; within each outer-train, five development folds allocate 3 to model fitting/tuning, 1 to Platt fitting, 1 to cost-threshold selection. C tuning uses separate group CV inside the fit partition. Seeds are repeated training settings, not independent samples or datasets. All variants use the same outer/development groups. Original corpus splits are preserved as metadata but this protocol differs from published benchmark splits, so scores cannot be directly compared with paper leaderboard numbers.
+
+Each model/label has separate raw and calibrated operating points locked before outer test. Rare labels without both classes in development are explicitly unavailable; oof_by_label.csv reports coverage. Aggregate metrics include only fully covered labels and disclose the number versus native label count. They are not an all-label paper benchmark when coverage is incomplete. Binary macro-F1 by label differs from multilabel macro positive-class F1 in the native aggregate table.
+
+Neighbor context is original text from the same held-out policy, not another policy's annotation or inferred device configuration. Grouping uses source host/URL and document similarity; corporate parent ownership and all semantic paraphrases are not independently verified. Documents sharing source groups stay together. Exact repeated segment targets across groups were excluded without looking at labels. Future cross-corpus transfer needs a separately validated taxonomy crosswalk and overlap audit.
+
+OOF predictions give one held-out prediction per segment/model/seed. Paired CIs resample source groups with frozen predictions; no test refitting, calibration or threshold search. Primary-label comparisons are exploratory, unadjusted percentile intervals conditional on positive support; no confirmatory p-value or population harm claim is made. Bootstrap does not capture full training/data-collection uncertainty.
+
+errors.csv includes all evaluated errors with IDs and provenance, not selected examples. Runtime and RSS after training are in fold_metrics.csv; RSS is not peak memory. Full-text raw/processed data and model artifacts stay local under the original corpus terms. Expert controls, residual risk, usability, corporate-parent generalization and encoder improvements remain pending.

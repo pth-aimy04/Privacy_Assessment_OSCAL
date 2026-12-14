@@ -1,0 +1,13 @@
+# Locked before viewing any real-data test metrics. New task: native practice labels, not harm.
+corpora: [mapp, opp115]
+seeds: [42, 43, 44]
+variants: [prior, segment, context]
+outer_folds: 5
+inner_folds: 5
+tuning_folds: 3
+split_seed: 42
+C_grid: [0.1, 1.0, 10.0]
+max_features: 12000
+costs:
+  fn: 5
+  fp: 1

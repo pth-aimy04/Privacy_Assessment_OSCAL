@@ -1,0 +1,4 @@
+method: platt
+costs:
+  fn: 5
+  fp: 1

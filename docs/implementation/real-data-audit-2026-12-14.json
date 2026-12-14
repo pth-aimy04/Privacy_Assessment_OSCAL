@@ -1,0 +1,82 @@
+{
+  "audit_date": "2026-12-14",
+  "scope": "Real-source planning audit, not a training dataset. Public availability does not imply redistribution rights.",
+  "sources": [
+    {
+      "id": "opp115",
+      "url": "https://www.usableprivacy.org/static/data/OPP-115_v1_0.zip",
+      "audit_date": "2026-12-14",
+      "not_imported_into_training": true,
+      "status": "downloaded_and_inspected",
+      "note": "Completed during native-corpus implementation after earlier planning audit; real archive, not generated data",
+      "local_path": "data/raw/external/2026-12-14/OPP-115_v1_0.zip",
+      "sha256": "305ccb1dddaaab5e12f49decf8b132844eb7fd31fce284650d77213e5d3e37e2",
+      "bytes": 99101239,
+      "verified_utc": "2026-12-14T13:39:53.490428+00:00",
+      "zip_crc_valid": true
+    },
+    {
+      "id": "mapp",
+      "url": "https://www.usableprivacy.org/static/data/MAPP_Corpus.zip",
+      "audit_date": "2026-12-14",
+      "not_imported_into_training": true,
+      "status": "downloaded_and_inspected",
+      "local_path": "data/raw/external/2026-12-14/MAPP_Corpus.zip",
+      "bytes": 2293746,
+      "sha256": "0b512e200a04dc26b234e2dbc612c05b8d53558f2e00cbf29385dc0f41b8a0fa",
+      "local_mtime_utc": "2026-12-14T11:59:09.630254+00:00",
+      "archive_file_count": 640,
+      "zip_integrity_error": null
+    },
+    {
+      "id": "policyie",
+      "url": "https://raw.githubusercontent.com/wasiahmad/PolicyIE/main/data/sanitized_split.zip",
+      "audit_date": "2026-12-14",
+      "not_imported_into_training": true,
+      "status": "official_link_verified_full_download_not_completed",
+      "note": "Initial batch audit stopped after slow/stalled downloads; no claim that source is unavailable or downloaded"
+    },
+    {
+      "id": "privacyspy_index",
+      "url": "https://privacyspy.org/api/v2/index.json",
+      "audit_date": "2026-12-14",
+      "not_imported_into_training": true,
+      "status": "downloaded_and_inspected",
+      "local_path": "data/raw/external/2026-12-14/privacyspy_index.json",
+      "bytes": 64820,
+      "sha256": "e986d0a8a7b5c87f60513c98b8adf1ffa027c8b8adca7b517e7d8fa129017ded",
+      "local_mtime_utc": "2026-12-14T11:59:11.837527+00:00",
+      "root_type": "list",
+      "root_count": 269,
+      "top_keys": []
+    },
+    {
+      "id": "privacyspy_rubric",
+      "url": "https://privacyspy.org/api/v2/rubric.json",
+      "audit_date": "2026-12-14",
+      "not_imported_into_training": true,
+      "status": "downloaded_and_inspected",
+      "local_path": "data/raw/external/2026-12-14/privacyspy_rubric.json",
+      "bytes": 8581,
+      "sha256": "8993c39507bd98b6ec34fe106496b70d8a85ad69770c303a3c4dfd93c2bae0a4",
+      "local_mtime_utc": "2026-12-14T11:59:12.993999+00:00",
+      "root_type": "list",
+      "root_count": 12,
+      "top_keys": []
+    },
+    {
+      "id": "privacyspy_products",
+      "url": "https://privacyspy.org/api/v2/products.json",
+      "audit_date": "2026-12-14",
+      "not_imported_into_training": true,
+      "status": "downloaded_and_inspected",
+      "local_path": "data/raw/external/2026-12-14/privacyspy_products.json",
+      "bytes": 4992064,
+      "sha256": "a51db8f4ad0e0ffb5ce5e351c92e517faeff5c54879ced9ede262e90c0d1ed13",
+      "local_mtime_utc": "2026-12-14T11:59:26.649926+00:00",
+      "root_type": "list",
+      "root_count": 269,
+      "top_keys": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14",
+  "records_by_corpus": {
+    "mapp": 3976,
+    "opp115": 3760
+  },
+  "synthetic_experimental_records": 0,
+  "locked_model_bundles": 90,
+  "outer_folds_per_corpus": 5,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "all_role_source_keys_disjoint": true,
+  "one_outer_test_prediction_per_record_per_model_seed": true,
+  "model_lock_and_development_test_hash_checks": "passed",
+  "training_code_snapshot_matches_captured_hashes": true,
+  "paired_rows_seed_metadata": "42/43/44 model seeds, bootstrap_seed=42, no duplicates",
+  "source_rights": "raw/full-text/model artifacts remain local; only numeric aggregates, source manifests and plots in Git",
+  "review": "author self-review plus regression tests; prior skill review file no longer installed, no new independent-review claim",
+  "pending": [
+    "PIA-specific independent labels",
+    "expert control effectiveness",
+    "usability",
+    "encoder/capacity matched experiments",
+    "corporate-parent source audit"
+  ],
+  "tests": {
+    "command": "python -m pytest -q --tb=short",
+    "passed": 57,
+    "exit_code": 0
+  },
+  "pip_check": "No broken requirements found.",
+  "figures": {
+    "model_report": 6,
+    "data_eda": 4
+  }
+}

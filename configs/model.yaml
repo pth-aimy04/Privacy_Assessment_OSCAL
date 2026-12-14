@@ -1,0 +1,4 @@
+method: text_context
+seed: 42
+C_grid: [0.1, 1.0, 10.0]
+include_autonomy: true

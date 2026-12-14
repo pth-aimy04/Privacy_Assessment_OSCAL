@@ -1,0 +1,24 @@
+{
+  "captured_utc": "2026-12-14T13:37:02.338803+00:00",
+  "python": "3.13.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "dependency_lock_sha256": "718554328747528ef95dca4c04d044bd21b437bb63031f4dee540418635620d7",
+  "code_sha256": {
+    "src/dt102/__init__.py": "6124019923261065f81079fdcca4bd025c4f6760ca37791ba4ce0ab7ceb32b1e",
+    "src/dt102/baselines.py": "bd45d29fb0f7c8d52caab8e4653ce45ed217627d666fa74c3b050219dc035a12",
+    "src/dt102/calibration.py": "0d9483b5665acad9cd539609f4034687730433b947a130fb41d2914b8bd54c81",
+    "src/dt102/catalog.py": "0143b0cecc2c3655a4497a05cbe3c6657c14a7363dcc8ca2056ff29970b6beb8",
+    "src/dt102/dataset.py": "64c197e34463dfcf0c1c8db08f6cff14182dbd679f9af4e38d56a4031b86089d",
+    "src/dt102/evaluation.py": "6869ca09e02dfb1ac2f5b89dff2c24ff352d17134e35247176e343ac2ec30888",
+    "src/dt102/experiments.py": "d347f315ac7bc078aa2b383601eaef74cd342e535210c90d9c137f72198858cb",
+    "src/dt102/io.py": "7cc59650454f127ca899d2cb7b5a51cf03a824b56d445a584d1b6313a994b9ba",
+    "src/dt102/models.py": "63aa1a2bc81a3ad193b1436c3b36c98cc9afa0469617871c57180b69b5ef1559",
+    "src/dt102/policy_data.py": "9d69c67c1dd52f583e852dca9d31a7ba478f6a415b669fcd7ad104ee373dc091",
+    "src/dt102/policy_experiments.py": "153747b16c81c326c54efa63db38e875ae10f3fa3926beea446109f89b70b91c",
+    "src/dt102/policy_report.py": "f9fdf9ac2e5221c1a52b40c9126248769ffe4815449760c19c9665ca8d292792",
+    "src/dt102/reporting.py": "46bdeff085d870fbf6f5a410bdcb3ce6a685de3797fec7db75f2523a156cc9e7",
+    "src/dt102/traceability.py": "2bd4560595fe2e5319c1d6251f7b839804c48c4d9440c70e49590351f643650b"
+  },
+  "command": "python scripts/dt102.py run-policies --prepared data/processed/policies-v1 --config configs/policy_experiments.yaml --output results/real-policies-20261214-v1",
+  "scope": "Only pinned MAPP EN and OPP-115 native annotations; no generated experimental records"
+}

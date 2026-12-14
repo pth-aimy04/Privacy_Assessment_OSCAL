@@ -1,0 +1,202 @@
+{
+  "status": "unreviewed",
+  "origin": "legacy student demo; not independent annotations",
+  "content": {
+    "RULES": {
+      "CL01": {
+        "label": "Public access exposes private file",
+        "linddun": "Disclosure of information",
+        "controls": [
+          "AC-3",
+          "AC-21"
+        ],
+        "keywords": [
+          "access",
+          "information sharing",
+          "permission"
+        ]
+      },
+      "CL02": {
+        "label": "Retention beyond approved policy",
+        "linddun": "Non-compliance",
+        "controls": [
+          "SI-12"
+        ],
+        "keywords": [
+          "retention",
+          "information management"
+        ]
+      },
+      "CL03": {
+        "label": "External collaborator accesses PII",
+        "linddun": "Disclosure of information",
+        "controls": [
+          "AC-3",
+          "AC-21"
+        ],
+        "keywords": [
+          "access",
+          "information sharing"
+        ]
+      },
+      "VM01": {
+        "label": "Recording available to unauthorized participants",
+        "linddun": "Disclosure of information",
+        "controls": [
+          "AC-3",
+          "AC-6"
+        ],
+        "keywords": [
+          "access",
+          "privilege"
+        ]
+      },
+      "VM02": {
+        "label": "Recording begins without clear notice",
+        "linddun": "Unawareness",
+        "controls": [
+          "PT-5"
+        ],
+        "keywords": [
+          "privacy notice"
+        ]
+      },
+      "BY01": {
+        "label": "Unmanaged app can access work data",
+        "linddun": "Disclosure of information",
+        "controls": [
+          "AC-3",
+          "AC-4"
+        ],
+        "keywords": [
+          "access",
+          "information flow"
+        ]
+      },
+      "BY02": {
+        "label": "Employee personal/work telemetry can be linked",
+        "linddun": "Linkability",
+        "controls": [
+          "PT-2"
+        ],
+        "keywords": [
+          "personally identifiable",
+          "authority"
+        ]
+      }
+    },
+    "PIA_META": {
+      "CL01": {
+        "asset": "Tệp cá nhân/nội bộ",
+        "flow": "CL-F03: Cloud → người nhận liên kết",
+        "boundary": "Cloud → bên nhận ngoài phạm vi được ủy quyền",
+        "trigger": "permission_type=anyone và sensitivity khác public",
+        "reason": "AC-3 thực thi quyền truy cập; AC-21 hỗ trợ hạn chế chia sẻ thông tin",
+        "remaining": "Người đã có quyền hoặc bản sao cũ vẫn có thể tiết lộ tệp."
+      },
+      "CL02": {
+        "asset": "Tệp cá nhân/nhạy cảm và thời hạn lưu",
+        "flow": "CL-F02: Ứng dụng cloud → kho tài liệu",
+        "boundary": "Chính sách lưu giữ tổ chức → kho do nhà cung cấp quản lý",
+        "trigger": "retention_days > policy_retention_days và sensitivity thuộc personal/sensitive",
+        "reason": "SI-12 liên quan đến quản lý và lưu giữ thông tin",
+        "remaining": "Bản sao lưu, bản xuất hay nghĩa vụ pháp lý có thể làm dữ liệu vẫn tồn tại."
+      },
+      "CL03": {
+        "asset": "Dữ liệu định danh cá nhân (PII)",
+        "flow": "CL-F03: Cloud → cộng tác viên ngoài tổ chức",
+        "boundary": "Tổ chức → đối tác ngoài tổ chức",
+        "trigger": "external_collaborator=True và sensitivity thuộc personal/sensitive",
+        "reason": "AC-3 giới hạn quyền; AC-21 hỗ trợ quản trị chia sẻ",
+        "remaining": "Đối tác hợp lệ vẫn có thể lưu bản sao hoặc chuyển tiếp dữ liệu."
+      },
+      "VM01": {
+        "asset": "Bản ghi cuộc họp",
+        "flow": "VM-F03: Kho bản ghi → người xem",
+        "boundary": "Kho bản ghi của dịch vụ → người có đường liên kết",
+        "trigger": "recording_shared=True và permission_type=anyone",
+        "reason": "AC-3 giới hạn quyền truy cập; AC-6 nhấn mạnh đặc quyền tối thiểu",
+        "remaining": "Người được cấp quyền vẫn có thể ghi/chụp hoặc tải nội dung."
+      },
+      "VM02": {
+        "asset": "Hình ảnh/giọng nói trong bản ghi",
+        "flow": "VM-F02: Ứng dụng họp → kho bản ghi",
+        "boundary": "Người dự họp → hệ thống ghi và lưu bản ghi",
+        "trigger": "recording_shared=True và notice_given=False",
+        "reason": "PT-5 hỗ trợ thông báo quyền riêng tư cho chủ thể liên quan",
+        "remaining": "Đã thông báo không đồng nghĩa mọi người hiểu rõ hay đồng ý hợp lệ."
+      },
+      "BY01": {
+        "asset": "Dữ liệu công việc trên thiết bị cá nhân",
+        "flow": "BY-F02: Thiết bị cá nhân → ứng dụng công việc",
+        "boundary": "Không gian cá nhân → vùng dữ liệu công việc",
+        "trigger": "unmanaged_app=True; đây là chỉ báo nguy cơ, chưa chứng minh ứng dụng truy cập dữ liệu",
+        "reason": "AC-3 và AC-4 hỗ trợ quyền truy cập và kiểm soát luồng thông tin",
+        "remaining": "Quyền cấp quá rộng và lỗ hổng của ứng dụng được quản lý vẫn có thể tồn tại."
+      },
+      "BY02": {
+        "asset": "Telemetry cá nhân và công việc",
+        "flow": "BY-F02: Thiết bị cá nhân → ứng dụng công việc",
+        "boundary": "Dữ liệu sinh hoạt cá nhân → hệ thống giám sát công việc",
+        "trigger": "personal_work_telemetry=True",
+        "reason": "PT-2 liên quan đến thẩm quyền xử lý PII; cần thêm kiểm soát tối thiểu hóa phù hợp ngữ cảnh",
+        "remaining": "Có thể liên kết gián tiếp qua định danh khác ngay cả khi đã tách một nguồn telemetry."
+      }
+    },
+    "CAUSES": {
+      "CL01": "Tài liệu không công khai được chia sẻ cho bất kỳ ai có liên kết.",
+      "CL02": "Thời gian giữ tài liệu vượt quy định mô phỏng.",
+      "CL03": "Cộng tác viên ngoài công ty có quyền với dữ liệu cá nhân.",
+      "VM01": "Bản ghi cuộc họp được chia sẻ cho bất kỳ ai có liên kết.",
+      "VM02": "Bản ghi có thể được tạo khi người dự chưa nhận thông báo.",
+      "BY01": "Ứng dụng không được quản lý hiện diện trên thiết bị có dữ liệu công việc.",
+      "BY02": "Dữ liệu hoạt động cá nhân và công việc đang được thu thập chung."
+    },
+    "GUIDES": {
+      "CL01": "Đổi chế độ chia sẻ thành chỉ người được chỉ định; thu hồi liên kết công khai, rà soát nhật ký truy cập.",
+      "CL02": "Kiểm tra nghĩa vụ lưu giữ, xóa hoặc ẩn danh dữ liệu đã quá hạn theo chính sách.",
+      "CL03": "Xác minh đối tác có thẩm quyền, giới hạn quyền, thiết lập hết hạn chia sẻ và rà soát.",
+      "VM01": "Giới hạn người xem bản ghi, tắt liên kết công khai, kiểm tra quyền tải xuống.",
+      "VM02": "Thông báo trước khi ghi hình, yêu cầu xác nhận và cho phép lựa chọn phù hợp.",
+      "BY01": "Đưa dữ liệu công việc vào vùng quản lý riêng, giới hạn quyền ứng dụng và kiểm tra danh sách ứng dụng.",
+      "BY02": "Tách telemetry cá nhân/công việc; giảm dữ liệu thu thập, minh bạch chính sách giám sát."
+    },
+    "CONTROL_EXPLANATIONS": {
+      "AC-3": [
+        "Kiểm soát quyền truy cập",
+        "Chỉ người được cấp phép mới có thể mở hoặc thao tác trên dữ liệu.",
+        "Đặt quyền tệp thành “Chỉ người được chỉ định”; thử mở từ tài khoản không được cấp quyền."
+      ],
+      "AC-21": [
+        "Kiểm soát việc chia sẻ thông tin",
+        "Xem xét ai được phép nhận và sử dụng tài liệu trước khi chia sẻ.",
+        "Rà soát danh sách người nhận, thu hồi liên kết công khai, đặt ngày hết hạn chia sẻ nếu có."
+      ],
+      "SI-12": [
+        "Quản lý và lưu giữ thông tin",
+        "Đặt và thực thi thời gian lưu thông tin theo chính sách hợp lệ.",
+        "Kiểm tra thời hạn, xóa/ẩn danh đúng quy định và lưu bằng chứng thực hiện."
+      ],
+      "AC-6": [
+        "Nguyên tắc đặc quyền tối thiểu",
+        "Mỗi người chỉ có quyền tối thiểu để hoàn thành công việc.",
+        "Chỉ cho phép người cần thiết xem hoặc tải bản ghi cuộc họp."
+      ],
+      "PT-5": [
+        "Thông báo về quyền riêng tư",
+        "Cung cấp thông báo về việc xử lý thông tin cá nhân theo bối cảnh áp dụng.",
+        "Thông báo rõ việc ghi hình, mục đích, người có quyền xem và thời gian lưu trước khi bắt đầu."
+      ],
+      "AC-4": [
+        "Kiểm soát luồng thông tin",
+        "Hạn chế đường đi của dữ liệu giữa ứng dụng, thiết bị và hệ thống.",
+        "Tách vùng dữ liệu công việc; chặn ứng dụng chưa được phép đọc hoặc chuyển dữ liệu công việc."
+      ],
+      "PT-2": [
+        "Thẩm quyền xử lý thông tin cá nhân",
+        "Xác định căn cứ/thẩm quyền cho các hoạt động xử lý thông tin định danh cá nhân.",
+        "Xác định rõ cơ sở thu thập telemetry và loại bỏ hoạt động không có căn cứ phù hợp."
+      ]
+    }
+  }
+}

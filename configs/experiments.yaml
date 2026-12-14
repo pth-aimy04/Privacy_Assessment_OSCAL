@@ -1,0 +1,8 @@
+seeds: [42, 43, 44]
+split_seed: 42
+n_folds: 10
+variants: [majority, text, text_context, no_autonomy, uncalibrated]
+C_grid: [0.1, 1.0, 10.0]
+costs:
+  fn: 5
+  fp: 1

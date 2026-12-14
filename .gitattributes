@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png -text
+# Byte-pinned upstream artifacts must survive Windows checkout unchanged.
+data/knowledge/oscal/* -text whitespace=cr-at-eol
+data/knowledge/oscal/catalog.json -diff
+requirements.lock.txt -text whitespace=cr-at-eol

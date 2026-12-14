@@ -1,0 +1,96 @@
+{
+  "products": 269,
+  "rubric_dimensions": 12,
+  "product_fields": [
+    "updates",
+    "children",
+    "sources",
+    "parent",
+    "contributors",
+    "hostnames",
+    "lastUpdated",
+    "name",
+    "description",
+    "slug",
+    "rubric",
+    "icon",
+    "score"
+  ],
+  "selected_target_products": [
+    {
+      "name": "Dropbox",
+      "slug": "dropbox",
+      "parent": null,
+      "lastUpdated": "March 28, 2021",
+      "score": 7.3,
+      "sources": [
+        "https://www.dropbox.com/privacy",
+        "https://help.dropbox.com/accounts-billing/security/privacy-policy-faq"
+      ]
+    },
+    {
+      "name": "Google",
+      "slug": "google",
+      "parent": null,
+      "lastUpdated": "December 17, 2021",
+      "score": 4.9,
+      "sources": [
+        "https://policies.google.com/privacy"
+      ]
+    },
+    {
+      "name": "Mega",
+      "slug": "mega",
+      "parent": null,
+      "lastUpdated": "March 1, 2021",
+      "score": 8.8,
+      "sources": [
+        "https://mega.nz/privacy"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "slug": "microsoft",
+      "parent": null,
+      "lastUpdated": "June 24, 2020",
+      "score": 4.4,
+      "sources": [
+        "https://privacy.microsoft.com/en-us/privacystatement"
+      ]
+    },
+    {
+      "name": "Notion",
+      "slug": "notion",
+      "parent": null,
+      "lastUpdated": "June 24, 2020",
+      "score": 6.2,
+      "sources": [
+        "https://www.notion.so/3468d120cf614d4c9014c09f6adc9091"
+      ]
+    },
+    {
+      "name": "Slack",
+      "slug": "slack",
+      "parent": null,
+      "lastUpdated": "June 24, 2020",
+      "score": 4.3,
+      "sources": [
+        "https://slack.com/privacy-policy"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "slug": "zoom",
+      "parent": null,
+      "lastUpdated": "May 26, 2021",
+      "score": 3.5,
+      "sources": [
+        "https://zoom.us/privacy"
+      ]
+    }
+  ],
+  "parseable_last_updated_count": 269,
+  "oldest_last_updated": "2020-06-23T00:00:00",
+  "newest_last_updated": "2025-01-11T00:00:00",
+  "note": "Community policy ratings; inspect criterion evidence and freshness. General Google/Microsoft records do not independently label Meet/Teams/Intune. Contributor fields excluded from modelling and redistribution."
+}

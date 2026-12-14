@@ -1,0 +1,51 @@
+{
+  "policies_by_language": {
+    "en": 64,
+    "de": 91
+  },
+  "annotation_files": 155,
+  "other_files": [
+    "MAPP_Corpus/.DS_Store",
+    "MAPP_Corpus/readme.txt",
+    "MAPP_Corpus/documentation/Annotation scheme.xlsx",
+    "MAPP_Corpus/documentation/manual.txt"
+  ],
+  "first_annotation_file": "MAPP_Corpus/German_consolidation/95_de.stocard.stocard.csv",
+  "first_annotation_rows": 33,
+  "first_annotation_columns": 8,
+  "first_annotation_schema_preview": [
+    "policy id",
+    "segment_id",
+    "category name",
+    "attribute name",
+    "value name",
+    "policy_type",
+    "privacy_policy_link"
+  ],
+  "counts": {
+    "en": {
+      "policies": 64,
+      "annotation_rows_not_instances": 3976,
+      "unique_policy_segment_pairs_with_annotations": 3976
+    },
+    "de": {
+      "policies": 91,
+      "annotation_rows_not_instances": 6871,
+      "unique_policy_segment_pairs_with_annotations": 6871
+    }
+  },
+  "categories": {
+    "en": {
+      "[]": 2409,
+      "['First Party']": 1023,
+      "['First Party', 'Third Party']": 179,
+      "['Third Party']": 365
+    },
+    "de": {
+      "[]": 4180,
+      "['First Party']": 1894,
+      "['First Party', 'Third Party']": 296,
+      "['Third Party']": 501
+    }
+  }
+}
